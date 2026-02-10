@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --parimary: #7B584F;
+  --light: #7B7B7B;
+  --dark: #0F1010;
+  --background: #F5F1EF;
+  --background2: #F5F1EF;
+}
+
+@theme inline {
+  --color-primary: #7B584F;
+  --color-light: #7B7B7B;
+  --color-dark: #0F1010;
+  --color-background: #E9E7E2;
+  --color-background2: #F5F1EF;
+}
+
+
+body {
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+.primary-font {
+  font-family: var(--font-cormorant), sans-serif;
+}
