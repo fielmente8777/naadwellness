@@ -11,10 +11,10 @@ const OurPackagesCard: FC<packagesNaadType["packagesData"][0]> = ({
   cta,
 }) => {
   return (
-    <div className="bg-white md:py-17 py-10 box-shadow md:px-12 px-4 rounded-3xl">
+    <div className="bg-white md:py-17 py-5 box-shadow md:px-12 px-4 rounded-3xl">
       <div className="grid grid-cols-1 md:grid-cols-5 items-center gap-6">
-        <div className="grid grid-cols-1 max-md:gap-6 md:grid-cols-2 md:col-span-4 md:divide-x-[0.5px] max-md:divide-y-[0.5px]  divide-primary items-center">
-          <div className="flex  justify-center items-center gap-3">
+        <div className="grid grid-cols-1 max-md:gap-6 md:grid-cols-7 md:col-span-4 md:divide-x-[0.5px] max-md:divide-y-[0.5px]  divide-primary items-center">
+          <div className="flex  justify-center items-center gap-3 col-span-4  max-md:pb-4">
             <div className="w-15 md:w-20 aspect-square bg-primary rounded-full flex justify-center items-center">
               <div className="w-8 aspect-square relative">
                 <Image
@@ -32,7 +32,7 @@ const OurPackagesCard: FC<packagesNaadType["packagesData"][0]> = ({
               <p className="text-light md:text-lg mt-3">{duration}</p>
             </div>
           </div>
-          <div className="md:pl-6 max-md:pt-4">
+          <div className="md:pl-6 max-md:pt-1.5 col-span-3">
             <p className="text-light md:text-lg">{description}</p>
           </div>
         </div>

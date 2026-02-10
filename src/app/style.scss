@@ -167,13 +167,16 @@ input:focus {
   }
 }
 
-.line{
-  h1,h2,h3,h4{
-    i{
+.line {
+  h1,
+  h2,
+  h3,
+  h4 {
+    i {
       position: relative;
       overflow-y: auto;
-      padding-bottom: .6rem;
-      &::before{
+      padding-bottom: 0.6rem;
+      &::before {
         content: "";
         position: absolute;
         // border: 1px solid black;
@@ -181,11 +184,26 @@ input:focus {
         left: 0;
         width: 100%;
         height: 12px;
-        background: url('/line.png');
+        background: url("/line.png");
         background-size: cover;
         background-repeat: no-repeat;
 
         z-index: 1;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .line {
+    h1,
+    h2,
+    h3,
+    h4 {
+      i {
+        &::before {
+          height: 7px;
+        }
       }
     }
   }

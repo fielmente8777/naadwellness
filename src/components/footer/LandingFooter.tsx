@@ -29,9 +29,10 @@ const LandingFooter = () => {
             <LinkButton
               href={footerData.cta.href}
               label={footerData.cta.label}
-              className="w-fit text-white rounded-full max-md:mx-auto"
+              className="md:w-fit w-full flex justify-center text-white rounded-full max-md:mx-auto"
             />
           </div>
+
           {footerData.lists.map((list, index) => (
             <div
               className={`${index === 1 ? "lg:w-fit lg:ml-auto" : ""} flex flex-col gap-4 md:gap-6`}
@@ -45,7 +46,7 @@ const LandingFooter = () => {
 
                 <div className="w-28 h-0.5 bg-primary" />
               </div>
-              <ul className={`flex flex-col gap-2`}>
+              <ul className={`flex flex-col md:gap-2 gap-4`}>
                 {list.links.map((item, suIndex) => (
                   <li
                     className={`flex gap-2 ${suIndex === 1 ? "flex-wrap" : ""}`}
@@ -61,7 +62,7 @@ const LandingFooter = () => {
                       {item.icon}
                       <span className="sr-only">{item.label}</span>
                     </span>
-                    {item.title && (
+                    {/* {item.title && (
                       <span
                         className={`${
                           index === 1
@@ -71,7 +72,7 @@ const LandingFooter = () => {
                       >
                         {item.title}
                       </span>
-                    )}
+                    )} */}
                     <Link
                       target="_blank"
                       rel="noopener noreferrer"
@@ -94,7 +95,7 @@ const LandingFooter = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                         href={item.href2}
-                        className="flex gap-2 max-md:ml-7"
+                        className="flex gap-2 max-md:ml-0"
                       >
                         <span
                           className={`${
@@ -112,6 +113,7 @@ const LandingFooter = () => {
               </ul>
             </div>
           ))}
+
           <div className="w-full md:rounded-3xl rounded-xl overflow-hidden max-md:aspect-4/3">
             <LazyLoadedMap src="" />
           </div>

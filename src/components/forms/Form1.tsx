@@ -1,7 +1,7 @@
 "use client";
 import { getDateInputLimits } from "@/hooks/getDateInputLimits";
 import { contact, countries } from "@/utils/constent";
-import { FillMail, FillMessage, FillPhoneIcon, UserIcon } from "@/utils/icons";
+// import { FillMail, FillMessage, FillPhoneIcon, UserIcon } from "@/utils/icons";
 import axios from "axios";
 import { ChangeEvent, useRef, useState } from "react";
 import DatePicker from "react-datepicker";
@@ -211,14 +211,12 @@ const Form1: React.FC<formProps> = ({
       ref={formRef}
     >
       {/* Full Name Field */}
-      <div
-        className={`w-full flex gap-4 items-center `}
-      >
+      <div className={`w-full flex gap-4 items-center `}>
         <label
           htmlFor="fullName"
           className="text-sm max-md:py-3 text-dark uppercase"
         >
-          <UserIcon />
+          {/* <UserIcon /> */}
         </label>
         <div className="border border-white py-3 flex items-center gap-2 w-full">
           <input
@@ -245,7 +243,7 @@ const Form1: React.FC<formProps> = ({
           htmlFor="PhoneNumber"
           className="text-sm max-md:py-3 text-dark uppercase"
         >
-          <FillPhoneIcon />
+          {/* <FillPhoneIcon /> */}
         </label>
         <div className=" relative  w-full border border-white py-3 flex items-center gap-2">
           <select
@@ -292,7 +290,7 @@ const Form1: React.FC<formProps> = ({
           htmlFor="EmailId"
           className="text-sm max-md:py-3 text-dark uppercase"
         >
-          <FillMail />
+          {/* <FillMail /> */}
         </label>
         <div className="border border-white py-3 flex items-center gap-2 w-full">
           <input
@@ -311,12 +309,10 @@ const Form1: React.FC<formProps> = ({
           )}
         </div>
       </div>
-      
+
       {/* Submit Button */}
       <div className="flex items-center gap-4 justify-center">
-        <span>
-          <FillMessage />
-        </span>
+        <span>{/* <FillMessage /> */}</span>
         <button
           type={isSubmitting ? "button" : "submit"}
           aria-label="Book Now"

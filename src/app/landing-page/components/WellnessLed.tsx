@@ -13,11 +13,14 @@ const WellnessLed: React.FC<TeamType> = ({ title, members, cta }) => {
           <MemberCard key={member.name} {...member} />
         ))}
       </div>
-      <LinkButton
-        href={cta.href}
-        label={cta.label}
-        className="w-fit mx-auto text-primary rounded-full"
-      />
+
+      <div className="px-2">
+        <LinkButton
+          href={cta.href}
+          label={cta.label}
+          className="md:w-fit w-full flex justify-center mx-auto text-primary rounded-full"
+        />
+      </div>
     </SectionWithContainer>
   );
 };

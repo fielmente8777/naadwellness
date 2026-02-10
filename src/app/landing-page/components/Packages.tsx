@@ -25,13 +25,13 @@ const Packages: React.FC<packagesNaadType> = ({ title, packagesData }) => {
   return (
     <SectionWithContainer>
       <div className="flex max-md:flex-col gap-6 justify-between overflow-hidden">
-        <SectionHeading title={title} wrapperClassName="pb-12" />
+        <SectionHeading title={title} wrapperClassName="md:pb-12 pb-6" />
         <div className="flex md:items-center gap-4 max-md:flex-col h-fit">
           {buttons.map((item, index) => (
             <button
               key={index}
-              className={`border text-nowrap px-5 py-2 rounded-full active:scale-95 flex items-center gap-2 transform trasinstion-all duration-300 ease-in-out ${
-                item !== selectedType
+              className={`border text-nowrap px-5 py-3 rounded-full active:scale-95 flex items-center justify-between gap-6 transform trasinstion-all duration-300 ease-in-out ${
+                item === selectedType
                   ? "bg-primary text-white "
                   : "text-primary hover:bg-primary hover:text-white"
               }`}

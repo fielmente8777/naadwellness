@@ -9,7 +9,7 @@ const LandingAbout: React.FC<LandingAboutProps> = ({ title, description }) => {
   return (
     <SectionWithContainer
       sectionClassName="bg-background"
-      containerClassName="grid md:grid-cols-2 grid-cols-1 gap-4"
+      containerClassName="grid md:grid-cols-2 grid-cols-1 md:gap-4 gap-10"
     >
       <SectionHeading title={title} />
       <p

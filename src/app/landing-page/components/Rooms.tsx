@@ -19,14 +19,17 @@ const Rooms: React.FC<RoomsType> = ({ title, rooms, cta }) => {
           </button>
         </div>
       </Container>
-      <div className="max-w-356.25 ml-auto max-lg:px-4">
+      <div className="max-w-356.25 ml-auto max-lg:px-4 md:mt-0 mt-12">
         <RoomsSlider rooms={rooms} />
       </div>
-      <LinkButton
-        href={cta.href}
-        label={cta.label}
-        className="w-fit mx-auto text-primary rounded-full"
-      />
+
+      <div className="px-4">
+        <LinkButton
+          href={cta.href}
+          label={cta.label}
+          className="md:w-fit mx-auto text-primary rounded-full w-full flex justify-center"
+        />
+      </div>
     </Section>
   );
 };
