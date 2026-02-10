@@ -1,8 +1,7 @@
-export const enCodeText = encodeURIComponent(`Hello DLMS Furnishings,  
-I’m exploring furnishing solutions for a hospitality project and would like to learn more about your AI-powered, end-to-end services including design, sourcing, and installation.  
-Please connect me with your team.  
-Thanks.
-`);
+export const enCodeText = encodeURIComponent(`Hello Naad Wellness Team   
+I’m interested in booking a wellness retreat at Naad Wellness.  
+Please share details about suitable packages, availability, and next steps.  
+Thank you.`);
 export const contact = {
   email: "namaste@naadwellness.com",
   phone: ["+91 12460 30400", "+91 822295 9646"],
@@ -13,8 +12,8 @@ export const contact = {
     instagram: "https://instagram.com/",
     linkedin: "https://www.linkedin.com/",
   },
-  WhatsappCta: `https://wa.me/+1xxxxxxxxxx?text=${enCodeText}`,
-  formDomain: "test-multi",
+  WhatsappCta: `https://wa.me/+918222959646?text=${enCodeText}`,
+  formDomain: "naadwellness",
 };
 
 interface data_Type {
