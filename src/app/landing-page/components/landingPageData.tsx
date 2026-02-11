@@ -398,7 +398,7 @@ export const landingPageData = {
 
   testimonialData: {
     title: "Guest <i>Experiences</i>",
-    src: "/testimonials.png",
+    src: "/test.jpeg",
     testimonials: [
       {
         text: "Living in Santa Cruz, I already do yoga and eat clean. What Naad added was structure, proper consultations, targeted therapies, and food that actually supported the process.",
