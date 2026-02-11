@@ -17,10 +17,22 @@ const PillarsCards: React.FC<PillarsType["pillars"][0]> = ({
     setPillarPopupData(popUpData);
   };
   return (
-    <div className="grid md:grid-cols-[1fr_1.5fr] grid-cols-1 gap-2 items-center">
+    <div className="grid md:grid-cols-[1fr_1.5fr] grid-cols-1 gap-10 items-center">
       <div className="w-full aspect-[4/5] relative">
         <Image src={src} alt={title} fill className="object-cover rounded-md" />
+
+        <div className="absolute -right-11 w-10 h-full top-0 ">
+          <div className="w-full h-full relative">
+            <Image
+              src="/home-page/divide.png"
+              alt="quote"
+              fill
+              className="w-full h-full object-contain"
+            />
+          </div>
+        </div>
       </div>
+
       <div className="space-y-.5 p-4">
         <h3 className="text-3xl text-primary primary-font">{title}</h3>
         <p className="text-base text-primary">{subtitle}</p>

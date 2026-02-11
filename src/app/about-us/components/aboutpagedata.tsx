@@ -1,7 +1,14 @@
 export const aboutUsPageData = {
   heroSection: {
-    title: "A passion for wellness, community,",
-    subtitle: "sustainable design and smiles",
+    image: "/about-page/IntrosectionImage.jpg",
+    title: "Luxury Wellness Retreat Near Delhi",
+    description: [
+      "Naad Wellness is India’s first <b>AYUSH</b> and <b>NABH-certified</b> retreat, offering a serene sanctuary in <b>Kundli near Delhi NCR.</b>",
+
+      "Rooted in the concept of Naad, the primordial sound that represents harmony, our retreat blends <b>Ayurveda, Naturopathy, Yoga, Meditation, energy healing,</b> and <b>personalised Sattvic nutrition</b> to support emotional balance, physical vitality, and spiritual well-being.",
+
+      "Welcoming guests from India and around the world, Naad offers tailored therapies in a calm, nurturing environment, easily accessible from NCR and <b>just 45 minutes from Indira Gandhi International Airport.</b>",
+    ],
   },
 
   introSection: {
@@ -21,16 +28,19 @@ export const aboutUsPageData = {
         title: "Meaningful Brand Proposition",
         description:
           "We see the body as an instrument of balance and rhythm, one that responds to care, awareness, and consistency, allowing wellness to unfold naturally over time.",
+        icon: "/about-page/Value1.jpg",
       },
       {
         title: "Life-Changing Experience",
         description:
           "Certified by AYUSH and NABH, Naad follows a long-term approach, bringing together mental clarity and physical healing, to support meaningful and lasting well-being.",
+        icon: "/about-page/Value2.png",
       },
       {
         title: "Consistent Objective",
         description:
           "Our intention is to guide conscious self-awareness, helping guests manage emotions and daily challenges, so mindfulness becomes part of everyday life.",
+        icon: "/about-page/Value3.jpg",
       },
     ],
   },
@@ -46,6 +56,7 @@ export const aboutUsPageData = {
 
       "Immerse yourself in Yoga and Meditation, explore holistic medicinal treatments grounded in Ayurveda and Naturopathy, and enjoy personalised Sattvic diet plans tailored to your nutritional needs.",
     ],
+    image: "/about-page/SustainabilitySectionImage.jpg",
   },
 
   careTeamSection: {
@@ -149,6 +160,4 @@ export const aboutUsPageData = {
       },
     ],
   },
-
-
 };
