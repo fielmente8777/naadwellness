@@ -1,16 +1,15 @@
 import VideoBanner from "@/components/Banner/VideoBanner";
-import { landingPageData } from "../landing-page/components/landingPageData";
+import Testimonial from "@/components/Testimonial";
+import Form2 from "@/components/forms/Form2";
+import {
+  SectionWithContainer
+} from "@/components/sectionComponants";
 import LandingAbout from "../landing-page/components/LandingAbout";
+import Packages from "../landing-page/components/Packages";
+import Rooms from "../landing-page/components/Rooms";
 import SignatureTherapies from "../landing-page/components/SignatureTherapies";
 import WellnessLed from "../landing-page/components/WellnessLed";
-import Rooms from "../landing-page/components/Rooms";
-import Packages from "../landing-page/components/Packages";
-import Testimonial from "@/components/Testimonial";
-import {
-  Container,
-  SectionWithContainer,
-} from "@/components/sectionComponants";
-import Form2 from "@/components/forms/Form2";
+import { landingPageData } from "../landing-page/components/landingPageData";
 
 export default function Home() {
   return (
