@@ -11,7 +11,7 @@ interface MobileNavbarProps {
 
 const navLinks = [
   { label: "Home", href: "/" },
-  { label: "Programs", href: "/" },
+  { label: "Programs", href: "/experiences-at-naad/" },
   { label: "Therapies", href: "/therapies/" },
   { label: "Living", href: "/rooms/" },
   { label: "About Us", href: "/about-us/" },

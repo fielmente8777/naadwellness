@@ -1,3 +1,4 @@
+import { experiencesAtNaadPageData } from "@/app/experiences-at-naad/components/experiencespagedata";
 import {
   AyushNabhCertified,
   EcoConsciousDesign,
@@ -30,32 +31,7 @@ export const homePageData = {
 
   curatedHealingProgrammes: {
     title: "Curated Healing Programmes",
-    programmes: [
-      {
-        category: "medical",
-        title: "Musculoskeletal Pain & Flexibility",
-        description: "Supports joint comfort, flexibility, and…",
-        cta: "Read more",
-      },
-      {
-        category: "experiential",
-        title: "Punarnava",
-        description: "A gentle rejuvenation retreat to…",
-        cta: "Read more",
-      },
-      {
-        category: "experiential",
-        title: "De-Stress at Naad",
-        description: "A calming retreat to ease stress, quie…",
-        cta: "Read more",
-      },
-      {
-        category: "experiential",
-        title: "Detox at Naad",
-        description: "A cleansing journey to support…",
-        cta: "Read more",
-      },
-    ],
+    programmes: experiencesAtNaadPageData.experiencesList,
   },
 
   philosophySection: {

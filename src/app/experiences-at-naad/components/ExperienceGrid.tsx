@@ -1,5 +1,6 @@
 "use client";
 
+import { SectionWithContainer } from "@/components/sectionComponants";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
@@ -28,8 +29,7 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
   );
 
   return (
-    <section className="py-16">
-      <div className="max-w-6xl mx-auto px-4">
+    <SectionWithContainer>
         {/* Top Tabs + Currency */}
         <div className="flex items-center justify-center mb-12">
           <div className="flex gap-10 text-sm font-medium">
@@ -98,7 +98,6 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+    </SectionWithContainer>
   );
 }
