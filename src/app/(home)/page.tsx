@@ -1,9 +1,7 @@
 import VideoBanner from "@/components/Banner/VideoBanner";
 import Testimonial from "@/components/Testimonial";
 import Form2 from "@/components/forms/Form2";
-import {
-  SectionWithContainer
-} from "@/components/sectionComponants";
+import { SectionWithContainer } from "@/components/sectionComponants";
 import LandingAbout from "../landing-page/components/LandingAbout";
 import Packages from "../landing-page/components/Packages";
 import Rooms from "../landing-page/components/Rooms";

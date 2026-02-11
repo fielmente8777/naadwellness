@@ -15,6 +15,7 @@ const LinkButton: React.FC<LinkButtonProps> = ({
   href,
   label,
   className = "",
+  arrowIcon = true,
   ...props
 }) => {
   return (
@@ -27,9 +28,12 @@ const LinkButton: React.FC<LinkButtonProps> = ({
     >
       {/* {whatsAppIcon && <WhatsAppIcon />} */}
       {label}
-      <span>
-        <ArrowIcon />
-      </span>
+
+      {arrowIcon && (
+        <span>
+          <ArrowIcon />
+        </span>
+      )}
 
       {/* {getDirectionIcon && <GetDirections />}  */}
     </Link>
