@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Cormorant, Montserrat } from "next/font/google";
 import "./globals.css";
 import "./style.scss";
+import Script from "next/script";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -34,6 +35,19 @@ export default function RootLayout({
         {/* <NavBar /> */}
         {children}
         <Footer />
+        <!-- Eazbot Script (Next.js) -->
+<Script id="chatbot-config" strategy="afterInteractive">
+  { `
+    window.eazbotConfig = {
+       ndid: "9d5cf417-e9d2-409b-bffa-aa5d3eef6e09",
+       hid: "23753092",
+    };
+  ` }
+</Script>
+<Script
+  src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js"
+  strategy="afterInteractive"
+/>
       </body>
     </html>
   );
