@@ -35,12 +35,9 @@ export const homePageData = {
   },
 
   philosophySection: {
-    quote:
-      `“Ancient wisdom applied to modern lives. Wellness that works with you.”`,
-      src:"/home-page/philosophySection.jpg",
+    quote: `“Ancient wisdom applied to modern lives. Wellness that works with you.”`,
+    src: "/home-page/philosophySection.jpg",
   },
-
-  
 
   journalSection: {
     title: "The Naad Journal",
