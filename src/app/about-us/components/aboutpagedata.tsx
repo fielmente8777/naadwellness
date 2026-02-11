@@ -59,57 +59,6 @@ export const aboutUsPageData = {
     image: "/about-page/SustainabilitySectionImage.jpg",
   },
 
-  careTeamSection: {
-    title: "Care, Led by Experience",
-    team: [
-      {
-        designation: "Chief Ayurveda Consultant",
-        name: "Dr. Hrishikesh Ashok",
-      },
-      {
-        designation: "Executive Chef",
-        name: "Sekh Sahajan",
-      },
-      {
-        designation: "Ayurveda Consultant",
-        name: "Dr. Sreelakshmi K",
-      },
-    ],
-  },
-
-  pillarsSection: {
-    title: "Four Pillars. One Balanced Life.",
-    pillars: [
-      {
-        title: "Chikitsa",
-        subtitle: "Deep Care & Nourishment",
-        description:
-          "Ayurvedic and natural therapies that relieve stress and restore energy.",
-        cta: "Read more",
-      },
-      {
-        title: "Ahara",
-        subtitle: "Food as Medicine",
-        description:
-          "Wholesome meals prepared to match your body, needs, and goals.",
-        cta: "Read more",
-      },
-      {
-        title: "Yoga and Meditation",
-        subtitle: "Movement. Breath. Stillness.",
-        description:
-          "Peaceful spaces to stretch, breathe, and reconnect with yourself indoors and outdoors.",
-        cta: "Read more",
-      },
-      {
-        title: "Nidra",
-        subtitle: "Rest That Restores",
-        description:
-          "Relaxing stays designed to make your nights restful and your days meaningful.",
-        cta: "Read more",
-      },
-    ],
-  },
 
   faqSection: {
     title: "Frequently asked questions",
