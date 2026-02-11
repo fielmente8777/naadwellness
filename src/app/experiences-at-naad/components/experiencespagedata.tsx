@@ -11,41 +11,267 @@ export const experiencesAtNaadPageData = {
   },
 
   experiencesList: [
+    // ---------------- Experiential Packages ----------------
     {
-      title: "The Naad Experience",
-      description: "A brief immersive reset to restore energy,…",
-      duration: "3 Night",
-      cta: "Read more",
+      name: "The Naad Experience",
+      duration: "3 Nights",
+      description:
+        "A brief immersive reset to restore energy, clarity, and daily rhythm.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
     {
-      title: "Punarnava",
-      description: "A gentle rejuvenation retreat to restore…",
-      duration: "5/7/10/14 nights",
-      cta: "Read more",
+      name: "Punarnava",
+      duration: "5/7/10/14 Nights",
+      description:
+        "A gentle rejuvenation retreat to restore vitality and inner balance.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
     {
-      title: "De-Stress at Naad",
-      description: "A calming retreat to ease stress, quiet the…",
-      duration: "5/7/10/ nights",
-      cta: "Read more",
+      name: "De-Stress at Naad",
+      duration: "5/7/10 Nights",
+      description:
+        "A calming retreat to ease stress, quiet the mind, and restore emotional balance.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
     {
-      title: "Detox at Naad",
-      description: "A cleansing journey to support digestion,…",
-      duration: "5/7/10/14 nights",
-      cta: "Read more",
+      name: "Detox Experience",
+      duration: "5/7/10 Nights",
+      description:
+        "A cleansing journey to support digestion, detoxification, and renewed energy.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
     {
-      title: "The India Experience: An Ayurvedic Jou",
-      description: "An authentic Ayurvedic immersion…",
-      duration: "7/10/14 nights",
-      cta: "Read more",
+      name: "The India Experience",
+      duration: "5/10/14 Nights",
+      description:
+        "Deep Ayurvedic immersion using sensory therapies and dosha-specific treatments.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
     {
-      title: "Nikhaar by Naad",
-      description: "A restorative beauty retreat to enhance…",
-      duration: "5/7/10/ nights",
-      cta: "Read more",
+      name: "Nikhaar by Naad",
+      duration: "5/7/10 Nights",
+      description:
+        "A restorative beauty retreat to enhance natural glow and skin vitality.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Experiential Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+
+    // ---------------- Medical Packages ----------------
+    {
+      name: "Musculoskeletal Pain & Flexibility Management Program",
+      duration: "7/10/14/21/28 Nights",
+      description: "Supports joint comfort, flexibility, and ease of movement.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Diabetes & Metabolic Regulation Program",
+      duration: "7/10/14/21/28 Nights",
+      description: "Helps regulate blood sugar and support metabolic balance.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Cholesterol Management Program",
+      duration: "7/10/14/21/28 Nights",
+      description: "Supports healthy cholesterol levels and lipid metabolism.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Blood Pressure & Stress Regulation Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Encourages balanced blood pressure through stress and lifestyle support.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Migraine & Headache Management Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Helps ease recurring headaches and migraine-related tension.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Respiratory Function Enhancement Program",
+      duration: "7/10/14/21/28 Nights",
+      description: "Supports clearer breathing and improved lung function.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Spine Health Management Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Improves spinal alignment, stability, and postural comfort.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Sports Injury & Mobility Support Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Aids recovery from strain while restoring mobility and strength.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Women’s Health & Hormonal Balance Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Supports hormonal harmony across key phases of women’s health.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Weight Management & Lifestyle Improvement Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Encourages sustainable weight balance and healthier routines.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Elder Care & Healthy Ageing Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Supports mobility, vitality, and overall wellbeing in ageing.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Post-Stroke Healing & Functional Revival Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Supports functional recovery, balance, and coordination after stroke.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Surgical Recovery & Restorative Wellness Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Assists healing by restoring strength and mobility post-surgery.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Cancer Rehabilitation & Immunity Support Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Supports strength, immunity, and wellbeing after cancer treatment.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Pre-Pregnancy & Post-Delivery Wellness Support Program",
+      duration: "7/10/14/21/28 Nights",
+      description: "Supports reproductive health and postnatal recovery.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
+    },
+    {
+      name: "Gut Health & Digestive Wellness Program",
+      duration: "7/10/14/21/28 Nights",
+      description:
+        "Restores digestive balance while supporting long-term gut health.",
+      cta: {
+        label: "Book Now",
+        href: "#",
+      },
+      packageType: "Medical Packages",
+      image: "/experience-page/Experiential1.jpg",
     },
   ],
 };

@@ -20,7 +20,7 @@ export default function IntroSection({
         <div className="w-[500px] h-[500px] rounded-full border-[50px] border-primary" />
       </div>
 
-      <Container className="mx-0! relative grid md:grid-cols-2 gap-12 items-center ">
+      <Container className="mx-0! max-w-362.5! relative grid md:grid-cols-2 gap-12 items-center ">
         {/* LEFT CONTENT */}
         <div>
           {title && (
