@@ -1,4 +1,4 @@
-export default function LivingPage() {
+export default function RoomsPage() {
     return (
         <main></main>
     );
