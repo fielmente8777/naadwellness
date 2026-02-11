@@ -1,9 +1,11 @@
 import Footer from "@/components/footer/Footer";
 import type { Metadata } from "next";
-import { Cormorant, Montserrat } from "next/font/google";
+import { Cormorant, Montserrat, Cormorant_Infant } from "next/font/google";
 import "./globals.css";
 import "./style.scss";
 import NavBar from "@/components/navbar/NavBar";
+import { WebProvider } from "@/context-api/WebContext";
+import PillarPopup from "@/components/popUps/PillarPopup";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -12,6 +14,11 @@ const cormorant = Cormorant({
 });
 const montserrat = Montserrat({
   variable: "--font-montserrat",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+});
+const cormorantInfant = Cormorant_Infant({
+  variable: "--font-cormorantInfant",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
 });
@@ -30,13 +37,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${cormorant.variable} ${montserrat.variable} antialiased`}
+        className={`${cormorant.variable} ${montserrat.variable} ${cormorantInfant.variable} antialiased`}
         suppressHydrationWarning={true}
       >
-        <NavBar />
-        <div className="mt-16" />
-        {children}
-        <Footer />
+        <WebProvider>
+          <NavBar />
+          <div className="mt-16" />
+          {children}
+          <Footer />
+          <PillarPopup />
+        </WebProvider>
       </body>
     </html>
   );

@@ -6,6 +6,10 @@ interface WebContextProps {
   roomCurrent?: number;
   total: number;
   roomTotal?: number;
+  isOpenPillarPopup: boolean;
+  pillarPopupData: { title: string; description: string };
+  setPillarPopupData: (value: { title: string; description: string }) => void;
+  setIsOpenPillarPopup: (value: boolean) => void;
   setCurrent: (value: number) => void;
   setRoomCurrent: (value: number) => void;
   setTotal: (value: number) => void;
@@ -21,6 +25,10 @@ export const WebContext = createContext<WebContextProps>({
   setRoomCurrent: () => {},
   setTotal: () => {},
   setRoomTotal: () => {},
+  pillarPopupData: { title: "", description: "" },
+  isOpenPillarPopup: false,
+  setPillarPopupData: () => {},
+  setIsOpenPillarPopup: () => {},
 });
 
 interface WebProviderProps {
@@ -31,22 +39,26 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
   const [total, setTotal] = useState(0);
   const [roomCurrent, setRoomCurrent] = useState(1);
   const [roomTotal, setRoomTotal] = useState(0);
-  return (
-    <WebContext.Provider
-      value={{
-        current,
-        total,
-        setCurrent,
-        setTotal,
-        roomCurrent,
-        roomTotal,
-        setRoomCurrent,
-        setRoomTotal,
-      }}
-    >
-      {children}
-    </WebContext.Provider>
-  );
+  const [pillarPopupData, setPillarPopupData] = useState<{
+    title: string;
+    description: string;
+  }>({ title: "", description: "" });
+  const [isOpenPillarPopup, setIsOpenPillarPopup] = useState(false);
+  const value = {
+    current,
+    roomCurrent,
+    total,
+    roomTotal,
+    setCurrent,
+    setRoomCurrent,
+    setTotal,
+    setRoomTotal,
+    pillarPopupData,
+    setPillarPopupData,
+    isOpenPillarPopup,
+    setIsOpenPillarPopup,
+  };
+  return <WebContext.Provider value={value}>{children}</WebContext.Provider>;
 };
 
 export const useWebContext = () => {
