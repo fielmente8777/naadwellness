@@ -9,6 +9,7 @@ import FourPillars from "@/components/sectionComponants/FourPillars";
 import Image from "next/image";
 import HomeAbout from "./components/HomeAbout";
 import { homePageData } from "./components/homepagedata";
+import HealingProgrammes from "./components/HealingPrograms";
 
 export default function Home() {
   return (
@@ -24,6 +25,8 @@ export default function Home() {
         />
       </div>
       <HomeAbout {...homePageData.luxuryRetreatSection} />
+
+      <HealingProgrammes {...homePageData?.curatedHealingProgrammes} />
 
       <Section
         defaultPadding={false}
