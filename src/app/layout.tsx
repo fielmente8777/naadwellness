@@ -35,7 +35,7 @@ export default function RootLayout({
         {/* <NavBar /> */}
         {children}
         <Footer />
-        <!-- Eazbot Script (Next.js) -->
+        {/* <!-- Eazbot Script (Next.js) --> */}
 <Script id="chatbot-config" strategy="afterInteractive">
   { `
     window.eazbotConfig = {
