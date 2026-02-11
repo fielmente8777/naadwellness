@@ -2,6 +2,7 @@ import VideoBanner from "@/components/Banner/VideoBanner";
 import { landingPageData } from "../landing-page/components/landingPageData";
 
 import { Container, Section } from "@/components/sectionComponants";
+import CareLedbyExperience from "@/components/sectionComponants/CareLedbyExperience";
 import { CommonData } from "@/components/sectionComponants/CommonData";
 import FindYou from "@/components/sectionComponants/FindYou";
 import FourPillars from "@/components/sectionComponants/FourPillars";
@@ -45,7 +46,7 @@ export default function Home() {
         </div>
       </Section>
       <FourPillars {...CommonData.pillarsSection} />
-      {/* <CareLedbyExperience {...CommonData.careTeamSection} /> */}
+      <CareLedbyExperience {...CommonData.careTeamSection} />
       <FindYou {...CommonData.findYou} />
     </main>
   );

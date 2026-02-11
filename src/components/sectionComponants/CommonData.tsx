@@ -13,8 +13,8 @@ export const CommonData = {
         cta: "Read more",
         src: "/home-page/Chikitsa.png",
         popUpData: {
-          title: "",
-          description: "",
+          title: "Posana (Healing and Nourishment)",
+          description: "True care means tending to every part of you. Naad offers Ayurvedic and natural therapies that relieve stress and restore energy. Experience warm pools, the himalayan salt cave and beautifully designed therapy rooms that bring comfort and renewal in every moment. Each session is guided by skilled therapists who support recovery, ease tension and help your body remember its natural state of balance and strength",
         },
       },
       {
@@ -25,8 +25,8 @@ export const CommonData = {
         cta: "Read more",
         src: "/home-page/Ahara.png",
         popUpData: {
-          title: "",
-          description: "",
+          title: "Ahara (Wellness Cuisine)",
+          description: "Food should nourish, comfort and heal. Every meal at Naad is prepared to suit your body, your needs and your goals. Our chefs and wellness experts create dishes that are fresh, natural and deeply satisfying, helping you feel lighter, stronger and more balanced from within. Meals are personalized for your health journey and crafted to support long term wellbeing, while still delighting every bite.",
         },
       },
       {
@@ -37,8 +37,8 @@ export const CommonData = {
         cta: "Read more",
         src: "/home-page/Yoga-and-Meditation.png",
         popUpData: {
-          title: "",
-          description: "",
+          title: "Yoga and Meditation",
+          description: "Movement is medicine and stillness is too. Naad offers peaceful spaces to stretch, breathe and reconnect with yourself, both indoors and outdoors. With experienced instructors and sessions designed around you, choose private or group practices that support your physical strength, mental clarity and emotional balance. These practices help you carry calm and focus long after your stay.",
         },
       },
       {
@@ -49,8 +49,8 @@ export const CommonData = {
         cta: "Read more",
         src: "/home-page/Nidra.png",
         popUpData: {
-          title: "",
-          description: "",
+          title: "Nidra (Rest and Sleep)",
+          description: "Sleep is where healing begins. At Naad, we make sure your nights are as restful as your days are meaningful. From soothing meals and thoughtful room comforts to therapies designed to help you unwind, everything gently supports deep, peaceful rest. Surrounded by calming nature and quiet spaces, you will feel your mind soften and your body recharge. We offer simple routines to help you build a healthier sleep habit.",
         },
       },
     ],
@@ -58,7 +58,7 @@ export const CommonData = {
 
   careTeamSection: {
     title: "Care, Led by Experience",
-    team: [
+    members: [
       {
         role: "Chief Ayurveda Consultant",
         name: "Dr. Hrishikesh Ashok",

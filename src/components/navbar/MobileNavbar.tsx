@@ -10,18 +10,18 @@ interface MobileNavbarProps {
 }
 
 const navLinks = [
-  "Home",
-  "Programs",
-  "Therapies",
-  "Living",
-  "About Us",
-  "Offers",
-  "Gallery",
-  "Dining & Cuisine",
-  "Contact Us",
-  "Media Coverage",
-  "Blog",
-  "Terms of Stay",
+  { label: "Home", href: "/" },
+  { label: "Programs", href: "/" },
+  { label: "Therapies", href: "/therapies/" },
+  { label: "Living", href: "/rooms/" },
+  { label: "About Us", href: "/about-us/" },
+  { label: "Offers", href: "/offers/" },
+  { label: "Gallery", href: "/gallery/" },
+  { label: "Dining & Cuisine", href: "/dining-cuisine/" },
+  { label: "Contact Us", href: "/contact-us/" },
+  { label: "Media Coverage", href: "/media-coverage/" },
+  { label: "Blog", href: "/blog/" },
+  { label: "Terms of Stay", href: "/centre-policy/" },
 ];
 
 const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
@@ -66,10 +66,10 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
         </div>
 
         {/* Links */}
-        <div className="flex flex-col gap-6 text-white text-lg">
+        <div className="flex flex-col gap-5 text-white text-base">
           {navLinks.map((link, index) => (
-            <Link key={index} href="/" onClick={onClose}>
-              {link}
+            <Link key={index} href={link.href} onClick={onClose}>
+              {link.label}
             </Link>
           ))}
         </div>
