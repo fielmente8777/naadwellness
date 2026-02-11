@@ -24,7 +24,7 @@ const WebSiteNavbar = () => {
     <>
       <header
         className={`fixed top-0 left-0 w-full z-30 transition-all duration-300 py-3 ${
-          isScrolled ? "bg-primary shadow-md" : "bg-transparent"
+          isScrolled ? "bg-primary shadow-md" : "bg-primary"
         }`}
       >
         <nav>

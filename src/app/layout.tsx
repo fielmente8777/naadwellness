@@ -18,7 +18,8 @@ const montserrat = Montserrat({
 
 export const metadata: Metadata = {
   title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
-  description: "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
+  description:
+    "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
 };
 
 export default function RootLayout({
@@ -33,6 +34,7 @@ export default function RootLayout({
         suppressHydrationWarning={true}
       >
         <NavBar />
+        <div className="mt-16" />
         {children}
         <Footer />
       </body>
