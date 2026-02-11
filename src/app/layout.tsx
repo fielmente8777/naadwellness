@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Cormorant, Montserrat } from "next/font/google";
 import "./globals.css";
 import "./style.scss";
+import NavBar from "@/components/navbar/NavBar";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -31,7 +32,7 @@ export default function RootLayout({
         className={`${cormorant.variable} ${montserrat.variable} antialiased`}
         suppressHydrationWarning={true}
       >
-        {/* <NavBar /> */}
+        <NavBar />
         {children}
         <Footer />
       </body>
