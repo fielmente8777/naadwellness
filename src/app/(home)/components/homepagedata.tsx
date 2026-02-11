@@ -14,9 +14,12 @@ export const homePageData = {
   },
 
   luxuryRetreatSection: {
+    image: "/home-page/luxuryRetreatSection.png",
     title: "Luxury Wellness Retreat Near Delhi",
-    description:
-      "As a certified luxury wellness retreat near Delhi, Naad Wellness offers Ayurveda, Naturopathy, Yoga, and Meditation. Set in serene Sonipat greenery, we blend ancient wisdom with modern therapies to create transformative, holistic experiences for guests seeking genuine balance and renewal.",
+    description: [
+      "As a certified luxury wellness retreat near Delhi, Naad Wellness offers <b>Ayurveda, Naturopathy, Yoga,</b> and <b>Meditation</b>.",
+      "Set in serene Sonipat greenery, we blend ancient wisdom with modern therapies to create transformative, holistic experiences for guests seeking genuine balance and renewal.",
+    ],
     badges: [
       { title: "AYUSH & NABH Certified", icon: <AyushNabhCertified /> },
       { title: "Turkish Hammam", icon: <TurkishHammam /> },
@@ -57,60 +60,11 @@ export const homePageData = {
 
   philosophySection: {
     quote:
-      "Ancient wisdom applied to modern lives.\n\nWellness that works with you.",
+      `“Ancient wisdom applied to modern lives. Wellness that works with you.”`,
+      src:"/home-page/philosophySection.jpg",
   },
 
-  pillarsSection: {
-    title: "Four Pillars. One Balanced Life.",
-    pillars: [
-      {
-        title: "Chikitsa",
-        subtitle: "Deep Care & Nourishment",
-        description:
-          "Ayurvedic and natural therapies that relieve stress and restore energy.",
-        cta: "Read more",
-      },
-      {
-        title: "Ahara",
-        subtitle: "Food as Medicine",
-        description:
-          "Wholesome meals prepared to match your body, needs, and goals.",
-        cta: "Read more",
-      },
-      {
-        title: "Yoga and Meditation",
-        subtitle: "Movement. Breath. Stillness.",
-        description:
-          "Peaceful spaces to stretch, breathe, and reconnect with yourself indoors and outdoors.",
-        cta: "Read more",
-      },
-      {
-        title: "Nidra",
-        subtitle: "Rest That Restores",
-        description:
-          "Relaxing stays designed to make your nights restful and your days meaningful.",
-        cta: "Read more",
-      },
-    ],
-  },
-
-  careTeamSection: {
-    title: "Care, Led by Experience",
-    team: [
-      {
-        designation: "Chief Ayurveda Consultant",
-        name: "Dr. Hrishikesh Ashok",
-      },
-      {
-        designation: "Head Chef",
-        name: "Sekh Sahajan",
-      },
-      {
-        designation: "Sr. Ayurveda Consultant",
-        name: "Dr. Sreelakshmi K",
-      },
-    ],
-  },
+  
 
   journalSection: {
     title: "The Naad Journal",

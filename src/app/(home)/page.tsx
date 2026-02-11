@@ -1,8 +1,38 @@
-
+import { Container, Section } from "@/components/sectionComponants";
+import { CommonData } from "@/components/sectionComponants/CommonData";
+import FindYou from "@/components/sectionComponants/FindYou";
+import FourPillars from "@/components/sectionComponants/FourPillars";
+import Image from "next/image";
+import HomeAbout from "./components/HomeAbout";
+import { homePageData } from "./components/homepagedata";
 export default function Home() {
   return (
-    <main className="bg-background">
-     
+    <main className="bg-background mt-12">
+      <HomeAbout {...homePageData.luxuryRetreatSection} />
+
+      <Section
+        defaultPadding={false}
+        className="relative w-full aspect-video md:aspect-[4/1.5]"
+      >
+        <Image
+          src={homePageData.philosophySection.src}
+          alt={homePageData.philosophySection.quote}
+          className="object-cover"
+          fill
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-black/45"/>
+        <div className="absolute inset-0 z-20 flex items-center justify-center">
+          <Container>
+            <h2 className="text-2xl md:text-5xl text-white/80 primary-font max-w-4xl text-center mx-auto">
+              {homePageData.philosophySection.quote}
+            </h2>
+          </Container>
+        </div>
+      </Section>
+      <FourPillars {...CommonData.pillarsSection} />
+      {/* <CareLedbyExperience {...CommonData.careTeamSection} /> */}
+      <FindYou {...CommonData.findYou} />
     </main>
   );
 }

@@ -1,9 +1,11 @@
 import Footer from "@/components/footer/Footer";
 import type { Metadata } from "next";
-import { Cormorant, Montserrat } from "next/font/google";
+import { Cormorant, Montserrat, Cormorant_Infant } from "next/font/google";
 import "./globals.css";
 import "./style.scss";
 import NavBar from "@/components/navbar/NavBar";
+import { WebProvider } from "@/context-api/WebContext";
+import PillarPopup from "@/components/popUps/PillarPopup";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -15,10 +17,16 @@ const montserrat = Montserrat({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
 });
+const cormorantInfant = Cormorant_Infant({
+  variable: "--font-cormorantInfant",
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+});
 
 export const metadata: Metadata = {
   title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
-  description: "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
+  description:
+    "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
 };
 
 export default function RootLayout({
@@ -29,12 +37,15 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${cormorant.variable} ${montserrat.variable} antialiased`}
+        className={`${cormorant.variable} ${montserrat.variable} ${cormorantInfant.variable} antialiased`}
         suppressHydrationWarning={true}
       >
-        <NavBar />
-        {children}
-        <Footer />
+        <WebProvider>
+          <NavBar />
+          {children}
+          <Footer />
+          <PillarPopup />
+        </WebProvider>
       </body>
     </html>
   );

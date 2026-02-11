@@ -7,6 +7,8 @@ const NavBar = () => {
   switch (pathName) {
     case "/thank-you/":
       return null;
+    case "/landing-page/":
+      return null;
     default:
       return <WebSiteNavbar />;
   }

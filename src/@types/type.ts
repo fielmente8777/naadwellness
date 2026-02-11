@@ -30,8 +30,9 @@ export interface TeamType {
     name: string;
     role: string;
     src: string;
+    description?: string;
   }[];
-  cta: {
+  cta?: {
     label: string;
     href: string;
   };
@@ -62,5 +63,21 @@ export interface packagesNaadType {
       href: string;
     };
     packageType: string;
+  }[];
+}
+
+export interface PillarsType {
+  title: string;
+  src: string;
+  pillars: {
+    title: string;
+    subtitle: string;
+    description: string;
+    cta: string;
+    src: string;
+    popUpData: {
+      title: string;
+      description: string;
+    };
   }[];
 }

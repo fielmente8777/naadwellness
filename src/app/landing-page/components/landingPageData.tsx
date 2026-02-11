@@ -385,7 +385,7 @@ export const landingPageData = {
         src: "/Sekh-Sahajan.jpg",
       },
       {
-        name: "Dr. Sreelakshmi",
+        name: "Dr. Sreelakshmi K",
         role: "Senior Ayurveda Consultant",
         src: "/Sreelakshmi.jpg",
       },
