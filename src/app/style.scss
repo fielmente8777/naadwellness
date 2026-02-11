@@ -74,6 +74,16 @@
   }
 }
 
+.background {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--background);
+    z-index: -1;
+  }
+}
 // customize scrollbar
 ::-webkit-scrollbar {
   width: 7px;
