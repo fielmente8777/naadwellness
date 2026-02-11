@@ -6,6 +6,7 @@ import ValuesSection from "./components/ValuesSection";
 import { CommonData } from "@/components/sectionComponants/CommonData";
 import FourPillars from "@/components/sectionComponants/FourPillars";
 import FindYou from "@/components/sectionComponants/FindYou";
+import Faq from "@/components/sectionComponants/Faq";
 
 export default function AboutUs() {
   return (
@@ -15,6 +16,7 @@ export default function AboutUs() {
       <SustainabilitySection {...aboutUsPageData?.sustainabilitySection} />
       <CareLedbyExperience {...CommonData.careTeamSection} />
       <FourPillars {...CommonData.pillarsSection} />
+      <Faq {...CommonData.faqSection} />
       <FindYou {...CommonData.findYou} />
     </main>
   );
