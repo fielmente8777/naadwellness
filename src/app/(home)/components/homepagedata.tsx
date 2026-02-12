@@ -1,4 +1,6 @@
 import { experiencesAtNaadPageData } from "@/app/experiences-at-naad/components/experiencespagedata";
+import { mediaCoveragePageData } from '../../media-coverage/components/mediapagedata';
+import Press from '../../media-coverage/components/Press';
 import {
   AyushNabhCertified,
   EcoConsciousDesign,
@@ -37,6 +39,11 @@ export const homePageData = {
   philosophySection: {
     quote: `“Ancient wisdom applied to modern lives. Wellness that works with you.”`,
     src: "/home-page/philosophySection.jpg",
+  },
+
+  PressFeatures: {
+    title: "Press & Features",
+    images: mediaCoveragePageData.press.images
   },
 
   journalSection: {

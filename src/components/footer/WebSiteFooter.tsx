@@ -7,7 +7,7 @@ const WebSiteFooter = () => {
   return (
     <footer className="max_screen_width bg-primary">
       <Container>
-        <div className="grid md:py-14 py-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-16">
+        <div className="grid md:py-14 py-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr] gap-12 ">
           <div className=" flex flex-col gap-6">
             <div
               className={`relative 
@@ -22,54 +22,32 @@ const WebSiteFooter = () => {
               />
             </div>
             {websiteFooterData.description.map((item, index) => (
-              <p className="text-white max-md:text-center" key={index}>
+              <p className="text-white max-md:text-center text-sm" key={index}>
                 {item}
               </p>
             ))}
           </div>
 
           {websiteFooterData.lists.map((list, index) => (
-            <div
-              className={`${index === 1 ? "lg:w-fit lg:ml-auto" : ""} flex flex-col gap-4 md:gap-6`}
-              key={index}
-            >
-              <div className="md:space-y-4 space-y-2">
-                <h2
-                  className="md:text-5xl text-white font-eb  text-3xl primary-font"
-                  dangerouslySetInnerHTML={{ __html: list.title ?? "" }}
-                />
-
-                <div className="w-28 h-0.5 bg-primary" />
-              </div>
+            <div className={`flex flex-col gap-4`} key={index}>
+              <h2
+                className="md:text-5xl text-white text-3xl secondary-font"
+                dangerouslySetInnerHTML={{ __html: list.title ?? "" }}
+              />
               <ul className={`flex flex-col md:gap-2 gap-4`}>
                 {list.links.map((item, suIndex) => (
-                  <li
-                    className={`flex gap-2 ${suIndex === 1 ? "flex-wrap" : ""}`}
-                    key={suIndex}
-                  >
+                  <li className={`flex gap-2`} key={suIndex}>
                     {item.icon && (
                       <span
                         className={`mt-1 ${
-                          index === 2
-                            ? "text-white flex items-center justify-center rounded-sm bg-white w-10 aspect-square"
-                            : "text-white inline-block"
+                          index === 2 ? "" : "text-white inline-block"
                         }`}
                       >
                         {item.icon}
                         <span className="sr-only">{item.label}</span>
                       </span>
                     )}
-                    {/* {item.title && (
-                      <span
-                        className={`${
-                          index === 1
-                            ? "text-white font-aboreto text-2xl my-auto"
-                            : "md:text-lg text-white inline-block"
-                        }`}
-                      >
-                        {item.title}
-                      </span>
-                    )} */}
+
                     {item.href ? (
                       <Link
                         target="_blank"
@@ -80,8 +58,8 @@ const WebSiteFooter = () => {
                         <span
                           className={`${
                             index === 2
-                              ? "text-white font-mont text-2xl my-auto"
-                              : "md:text-lg text-white inline-block"
+                              ? "text-white text-2xl my-auto hidden"
+                              : "md:text-lg text-white inline-block "
                           }`}
                         >
                           {item.label}
@@ -91,7 +69,7 @@ const WebSiteFooter = () => {
                       <span
                         className={`${
                           index === 1
-                            ? "text-white font-mont text-2xl my-auto"
+                            ? "text-white text-2xl my-auto"
                             : "md:text-lg text-white inline-block"
                         }`}
                       >

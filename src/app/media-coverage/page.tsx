@@ -1,14 +1,14 @@
 import TextBanner from "@/components/Banner/TextBanner";
+import CommonSlider from "@/components/sliders/CommonSlider";
 import { mediaCoveragePageData } from "./components/mediapagedata";
 import Press from "./components/Press";
-import InfluencerCoveragae from "./components/InfluencerCoveragae";
 
 export default function MediaCoveragePage() {
     return (
         <main className="background">
             <TextBanner {...mediaCoveragePageData.heroSection} />
             <Press {...mediaCoveragePageData.press} />
-            <InfluencerCoveragae {...mediaCoveragePageData.influencerCoveragae} />
+            <CommonSlider {...mediaCoveragePageData.influencerCoveragae} />
         </main>
     );
 }

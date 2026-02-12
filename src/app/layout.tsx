@@ -6,6 +6,7 @@ import "./style.scss";
 import NavBar from "@/components/navbar/NavBar";
 import { WebProvider } from "@/context-api/WebContext";
 import PillarPopup from "@/components/popUps/PillarPopup";
+import PopUpForm from "@/components/popUps/PopUpForm";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -46,6 +47,7 @@ export default function RootLayout({
           {children}
           <Footer />
           <PillarPopup />
+          <PopUpForm />
         </WebProvider>
       </body>
     </html>

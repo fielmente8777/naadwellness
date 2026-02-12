@@ -23,7 +23,7 @@ const LinkButton: React.FC<LinkButtonProps> = ({
       href={href}
       target="_blank"
       rel="noreferrer"
-      className={`flex uppercase items-center gap-6 border w-fit px-4 py-2 font-semibold hover:scale-95 transition-all duration-300 ease-in-out hover:scale-x-105 active:scale-95 ${className}`}
+      className={`flex items-center gap-6 border w-fit px-4 py-2 font-semibold hover:scale-95 transition-all duration-300 ease-in-out hover:scale-x-105 active:scale-95 ${className}`}
       {...props}
     >
       {/* {whatsAppIcon && <WhatsAppIcon />} */}

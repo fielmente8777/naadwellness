@@ -7,7 +7,9 @@ interface WebContextProps {
   total: number;
   roomTotal?: number;
   isOpenPillarPopup: boolean;
+  isOpenPopUpForm: boolean;
   pillarPopupData: { title: string; description: string };
+  setIsOpenPopUpForm: (value: boolean) => void;
   setPillarPopupData: (value: { title: string; description: string }) => void;
   setIsOpenPillarPopup: (value: boolean) => void;
   setCurrent: (value: number) => void;
@@ -27,6 +29,8 @@ export const WebContext = createContext<WebContextProps>({
   setRoomTotal: () => {},
   pillarPopupData: { title: "", description: "" },
   isOpenPillarPopup: false,
+  isOpenPopUpForm: false,
+  setIsOpenPopUpForm: () => {},
   setPillarPopupData: () => {},
   setIsOpenPillarPopup: () => {},
 });
@@ -44,6 +48,11 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
     description: string;
   }>({ title: "", description: "" });
   const [isOpenPillarPopup, setIsOpenPillarPopup] = useState(false);
+  const [isOpenPopUpForm, setIsOpenPopUpForm] = useState(false);
+
+
+
+
   const value = {
     current,
     roomCurrent,
@@ -57,6 +66,8 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
     setPillarPopupData,
     isOpenPillarPopup,
     setIsOpenPillarPopup,
+    isOpenPopUpForm,
+    setIsOpenPopUpForm
   };
   return <WebContext.Provider value={value}>{children}</WebContext.Provider>;
 };

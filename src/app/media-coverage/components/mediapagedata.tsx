@@ -64,6 +64,11 @@ export const mediaCoveragePageData = {
 
   influencerCoveragae: {
     title: "Influencer Coveragae",
-    image: [""],
+    images: [
+      {
+        src: "/media/national-geographic.png",
+        alt: "",
+      },
+    ],
   },
 };

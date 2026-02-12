@@ -1,21 +1,13 @@
-import { SectionHeading } from "@/components/typography";
-import { experiencesAtNaadPageData } from "./components/experiencespagedata";
-import ExperiencesGrid from "./components/ExperienceGrid";
-import FindYou from "@/components/sectionComponants/FindYou";
+import TextBanner from "@/components/Banner/TextBanner";
 import { CommonData } from "@/components/sectionComponants/CommonData";
+import FindYou from "@/components/sectionComponants/FindYou";
+import ExperiencesGrid from "./components/ExperienceGrid";
+import { experiencesAtNaadPageData } from "./components/experiencespagedata";
 
 export default function ExperiencesAtNaad() {
   return (
-    <main>
-      <div className="max-w-4xl mx-auto">
-        <SectionHeading
-          title={experiencesAtNaadPageData?.heroSection?.title}
-          subTitle={experiencesAtNaadPageData?.heroSection?.description}
-          textCenter
-          wrapperClassName="py-6"
-        />
-      </div>
-
+    <main className="background">
+      <TextBanner {...experiencesAtNaadPageData?.heroSection} />
       <ExperiencesGrid
         experiences={experiencesAtNaadPageData?.experiencesList}
       />

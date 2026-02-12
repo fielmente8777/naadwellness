@@ -10,10 +10,11 @@ import Image from "next/image";
 import HomeAbout from "./components/HomeAbout";
 import { homePageData } from "./components/homepagedata";
 import HealingProgrammes from "./components/HealingPrograms";
+import CommonSlider from "@/components/sliders/CommonSlider";
 
 export default function Home() {
   return (
-    <main className="bg-background ">
+    <main className="background">
       <div className="">
         <VideoBanner
           video={landingPageData.bannerData.video}
@@ -50,6 +51,7 @@ export default function Home() {
       </Section>
       <FourPillars {...CommonData.pillarsSection} />
       <CareLedbyExperience {...CommonData.careTeamSection} />
+      <CommonSlider {...homePageData.PressFeatures} wrapperSliderClassName="demo" />
       <FindYou {...CommonData.findYou} />
     </main>
   );

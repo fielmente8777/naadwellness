@@ -1,15 +1,13 @@
 "use client";
 
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Pagination, Navigation } from "swiper/modules";
 import "swiper/css";
-import "swiper/css/pagination";
 import "swiper/css/navigation";
+import "swiper/css/pagination";
 
-import Image from "next/image";
-import Link from "next/link";
 import { Container, Section } from "@/components/sectionComponants";
 import SwiperCarousel from "@/components/sliders/SwiperCarousel";
+import Image from "next/image";
+import Link from "next/link";
 
 interface Programme {
   name: string;

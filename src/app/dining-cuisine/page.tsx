@@ -1,0 +1,39 @@
+import CareLedbyExperience from "@/components/sectionComponants/CareLedbyExperience";
+import { CommonData } from "@/components/sectionComponants/CommonData";
+import Faq from "@/components/sectionComponants/Faq";
+import FindYou from "@/components/sectionComponants/FindYou";
+import Banner from "./components/Banner";
+import { diningCuisinePageData } from "./components/diningpagedata";
+import { Container, Section } from "@/components/sectionComponants";
+import Image from "next/image";
+
+export default function DiningAndCuisine() {
+  return (
+    <main>
+      <Banner {...diningCuisinePageData.heroSection} />
+      <Section
+        defaultPadding={false}
+        className="relative w-full aspect-video md:aspect-[4/1.5]"
+      >
+        <Image
+          src={diningCuisinePageData.philosophySection.src}
+          alt={diningCuisinePageData.philosophySection.title}
+          className="object-cover"
+          fill
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-black/45" />
+        <div className="absolute inset-0 z-20 flex items-center justify-center">
+          <Container>
+            <h2 className="text-2xl md:text-5xl text-white/80 primary-font max-w-4xl text-center mx-auto">
+              {diningCuisinePageData.philosophySection.title}
+            </h2>
+          </Container>
+        </div>
+      </Section>
+      <CareLedbyExperience {...CommonData.careTeamSection} />
+      <Faq {...CommonData.faqSection} />
+      <FindYou {...CommonData.findYou} />
+    </main>
+  );
+}

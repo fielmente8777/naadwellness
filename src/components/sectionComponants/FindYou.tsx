@@ -1,7 +1,9 @@
+"use client";
 import Image from "next/image";
 import Section from "./Section";
 import Container from "./Container";
 import Link from "next/link";
+import { useWebContext } from "@/context-api/WebContext";
 
 interface FindYouProps {
   src: string;
@@ -14,8 +16,9 @@ interface FindYouProps {
 }
 
 const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
+  const { setIsOpenPopUpForm } = useWebContext();
   return (
-    <Section>
+    <Section className="bg-white">
       <div className="w-full aspect-[4/1.5] relative">
         <Image src={src} alt={title} fill className="object-cover" />
         <div className="absolute inset-0 flex items-center justify-center z-10">
@@ -36,7 +39,10 @@ const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
                 </li>
               ))}
             </ul>
-            <button className="text-primary border flex items-center gap-2 px-5 py-3 rounded-full bg-white active:scale-95 transition-all duration-300 ease-in-out hover:shadow-lg mx-auto">
+            <button
+              onClick={() => setIsOpenPopUpForm(true)}
+              className="text-primary border flex items-center gap-2 px-5 py-3 rounded-full bg-white active:scale-95 transition-all duration-300 ease-in-out hover:shadow-lg mx-auto"
+            >
               {cta}
               <ArrowIcon />
             </button>

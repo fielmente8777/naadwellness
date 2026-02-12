@@ -29,7 +29,7 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
   );
 
   return (
-    <SectionWithContainer>
+    <SectionWithContainer sectionClassName="bg-white">
         {/* Top Tabs + Currency */}
         <div className="flex items-center justify-center mb-12">
           <div className="flex gap-10 text-sm font-medium">
