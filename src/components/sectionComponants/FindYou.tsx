@@ -19,7 +19,7 @@ const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
   const { setIsOpenPopUpForm } = useWebContext();
   return (
     <Section className="bg-white">
-      <div className="w-full aspect-[4/1.5] relative">
+      <div className="w-full md:aspect-[4/1.5] aspect-square relative">
         <Image src={src} alt={title} fill className="object-cover" />
         <div className="absolute inset-0 flex items-center justify-center z-10">
           <Container className="max-w-xl! md:space-y-12">

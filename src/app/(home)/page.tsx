@@ -51,7 +51,10 @@ export default function Home() {
       </Section>
       <FourPillars {...CommonData.pillarsSection} />
       <CareLedbyExperience {...CommonData.careTeamSection} />
-      <CommonSlider {...homePageData.PressFeatures} wrapperSliderClassName="demo" />
+      <CommonSlider
+        {...homePageData.PressFeatures}
+        wrapperSliderClassName="demo"
+      />
       <FindYou {...CommonData.findYou} />
     </main>
   );
