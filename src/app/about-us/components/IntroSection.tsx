@@ -12,9 +12,11 @@ export default function IntroSection({
   description,
   image,
 }: SplitIntroSectionProps) {
-  console.log(image);
   return (
-    <Section className="relative flex justify-end" defaultPadding={false}>
+    <Section
+      className="relative flex justify-end md:pt-0 py-6"
+      defaultPadding={false}
+    >
       {/* Watermark Background */}
       <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
         <div className="w-[500px] h-[500px] rounded-full border-[50px] border-primary" />

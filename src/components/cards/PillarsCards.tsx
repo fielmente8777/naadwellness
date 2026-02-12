@@ -21,7 +21,7 @@ const PillarsCards: React.FC<PillarsType["pillars"][0]> = ({
       <div className="w-full aspect-[4/5] relative">
         <Image src={src} alt={title} fill className="object-cover rounded-md" />
 
-        <div className="absolute -right-11 w-10 h-full top-0 ">
+        <div className="md:block hidden absolute -right-11 w-10 h-full top-0 ">
           <div className="w-full h-full relative">
             <Image
               src="/home-page/divide.png"

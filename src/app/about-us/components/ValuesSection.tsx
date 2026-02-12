@@ -1,3 +1,4 @@
+import { Container, Section } from "@/components/sectionComponants";
 import Image from "next/image";
 import React from "react";
 
@@ -14,10 +15,10 @@ interface ValuesSectionProps {
 
 const ValuesSection: React.FC<ValuesSectionProps> = ({ title, values }) => {
   return (
-    <section className="bg-[#F7F5F2] py-20 px-6">
-      <div className="max-w-7xl mx-auto text-center">
+    <Section className="bg-[#F7F5F2]">
+      <Container className="">
         {/* Section Title */}
-        <h2 className="text-3xl md:text-4xl font-medium text-[#6F4E45] mb-16">
+        <h2 className="text-3xl text-center md:text-4xl font-medium text-[#6F4E45] mb-16">
           {title}
         </h2>
 
@@ -47,8 +48,8 @@ const ValuesSection: React.FC<ValuesSectionProps> = ({ title, values }) => {
             </div>
           ))}
         </div>
-      </div>
-    </section>
+      </Container>
+    </Section>
   );
 };
 
