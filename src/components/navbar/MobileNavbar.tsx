@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { IoClose } from "react-icons/io5";
 import { useEffect } from "react";
+import Image from "next/image";
 
 interface MobileNavbarProps {
   isOpen: boolean;
@@ -51,12 +52,15 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
       {/* Sidebar */}
       <aside
         className={`fixed top-0 left-0 h-full w-80 bg-[#8B6B5C] z-50 p-8 flex flex-col
-        transform transition-transform duration-300 ease-in-out
+        transform transition-transform duration-300 ease-in-out overflow-y-auto 
         ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
         {/* Header */}
         <div className="flex justify-between items-center mb-10">
-          <span className="text-white text-xl font-semibold">NAAD</span>
+          {/* <span className="text-white text-xl font-semibold">NAAD</span> */}
+          <div className="relative w-30 aspect-[4/1.45]">
+            <Image src="/logo.png" alt="logo" fill className="object-contain" />
+          </div>
 
           <IoClose
             size={28}
