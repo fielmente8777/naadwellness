@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 interface Therapy {
   title: string;
@@ -19,14 +20,17 @@ export default function TherapiesGallery({ therapies }: Props) {
           {therapies.map((therapy, index) => (
             <div key={index} className="group">
               {/* Image */}
-              <div className="relative w-full aspect-square overflow-hidden rounded-xl">
+              <Link
+                href={`/therapy/${therapy.title.replace(" ", "-").toLowerCase()}`}
+                className="relative block w-full aspect-square overflow-hidden rounded-xl"
+              >
                 <Image
                   src={therapy.image || "/therapies-page/therapy1.jpg"} // same image fallback
                   alt={therapy.title}
                   fill
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-              </div>
+              </Link>
 
               {/* Title */}
               <h3 className="mt-4 text-[15px] font-medium text-[#3E2A26]">
