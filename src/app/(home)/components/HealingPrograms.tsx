@@ -41,7 +41,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
           //   modules={[Pagination, Navigation]}
           spaceBetween={20}
           slidesPerView={1.2}
-          pagination={{ clickable: true }}
+          pagination={{ clickable: true, el: ".swiper-pagination" }}
           navigation
           breakpoints={{
             640: { slidesPerView: 2 },
