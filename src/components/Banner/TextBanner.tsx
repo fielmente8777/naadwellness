@@ -10,7 +10,6 @@ const TextBanner: React.FC<{
     <SectionWithContainer
       sectionClassName="bg-background2 py-4 relative"
       containerClassName="space-y-3 md:space-y-5 max-w-3xl! "
-      defaultPadding={false}
     >
       <SectionHeading title={title} textCenter level={1} />
       {description && <p className="text-dark text-center">{description}</p>}

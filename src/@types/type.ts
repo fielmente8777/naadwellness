@@ -81,3 +81,21 @@ export interface PillarsType {
     };
   }[];
 }
+
+export interface OffersGridProps {
+  offers: {
+    images: string[];
+    category: string;
+    show: boolean;
+    packageLabel: string;
+    title: string;
+    description: string;
+    includesTitle: string;
+    includes: string[];
+    cta: {
+      label: string;
+      href: string;
+    };
+    footerNotes: string[];
+  }[];
+}
