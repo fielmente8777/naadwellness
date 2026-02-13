@@ -11,6 +11,8 @@ import HomeAbout from "./components/HomeAbout";
 import { homePageData } from "./components/homepagedata";
 import HealingProgrammes from "./components/HealingPrograms";
 import CommonSlider from "@/components/sliders/CommonSlider";
+import Journal from "./components/Journal";
+import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
 
 export default function Home() {
   return (
@@ -51,10 +53,12 @@ export default function Home() {
       </Section>
       <FourPillars {...CommonData.pillarsSection} />
       <CareLedbyExperience {...CommonData.careTeamSection} />
+      <WebSiteTestimonial />
       <CommonSlider
         {...homePageData.PressFeatures}
         wrapperSliderClassName="demo"
       />
+      <Journal {...homePageData.journalSection} />
       <FindYou {...CommonData.findYou} />
     </main>
   );

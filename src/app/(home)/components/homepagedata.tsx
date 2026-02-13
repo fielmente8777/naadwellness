@@ -1,12 +1,12 @@
 import { experiencesAtNaadPageData } from "@/app/experiences-at-naad/components/experiencespagedata";
-import { mediaCoveragePageData } from '../../media-coverage/components/mediapagedata';
-import Press from '../../media-coverage/components/Press';
 import {
   AyushNabhCertified,
   EcoConsciousDesign,
   HimalayanSaltCave,
   TurkishHammam,
 } from "@/utils/PageIcons";
+import { mediaCoveragePageData } from '../../media-coverage/components/mediapagedata';
+import { BlogSlugPageData } from "@/app/[slug]/components/BlogSlugPageData";
 
 export const homePageData = {
   bannerData: {
@@ -48,28 +48,6 @@ export const homePageData = {
 
   journalSection: {
     title: "The Naad Journal",
-    posts: [
-      {
-        title:
-          "Start Your New Year with Healing: A Naad Wellness Stay That Sets the Tone for the Year Ahead",
-        excerpt:
-          "The start of a new year is often a time for reflection and planning. Many people aim to improve their",
-        cta: "Read More",
-      },
-      {
-        title:
-          "Arthritis Management 101: How to Identify Symptoms, Understand Causes, and Explore Treatment Options",
-        excerpt:
-          "Arthritis is one of the most common conditions affecting joints, mobility, and overall well-being. While often associated with aging, it",
-        cta: "Read More",
-      },
-      {
-        title:
-          "Plan Your Wedding at Naad Wellness: India’s Best Destination Wedding Venue",
-        excerpt:
-          "Our nation has always been the land of larger than life celebrations. Royal palaces, vast beaches, and massive decorations to",
-        cta: "Read More",
-      },
-    ],
+    posts: BlogSlugPageData
   },
 };

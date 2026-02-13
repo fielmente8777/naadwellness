@@ -218,3 +218,36 @@ input:focus {
     }
   }
 }
+
+.testimonials {
+  .swiper-slide {
+    .testimonial-content {
+      opacity: 0;
+      transform: translateY(60px);
+      transition:
+        opacity 0.6s ease,
+        transform 0.6s ease;
+      transition-delay: 0s; /* default */
+    }
+  }
+
+  /* ACTIVE slide → delayed entry */
+  .swiper-slide-active:not(.swiper-slide-duplicate) {
+    .testimonial-content {
+      opacity: 1;
+      transform: translateY(0);
+      transition-delay: 0.2s; /* 👈 delay ONLY here */
+    }
+  }
+
+  /* PREVIOUS / NEXT → instant fade-out */
+  .swiper-slide-prev:not(.swiper-slide-duplicate),
+  .swiper-slide-next:not(.swiper-slide-duplicate) {
+    .testimonial-content {
+      opacity: 0;
+      transform: translateY(0); /* or -40px if you want motion */
+      transition-delay: 0s; /* 👈 no delay */
+    }
+  }
+}
+

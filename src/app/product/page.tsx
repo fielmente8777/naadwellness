@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function TherapyPage() {
-  redirect("/therapies/");
+  redirect("/experiences-at-naad/");
 }

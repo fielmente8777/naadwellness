@@ -99,3 +99,17 @@ export interface OffersGridProps {
     footerNotes: string[];
   }[];
 }
+
+export interface BlogType {
+  slug: string;
+  metaData: {
+    title: string;
+    description: string;
+    keyWords: string;
+  };
+  title: string;
+  publishedAt: string;
+  author: string;
+  image: string;
+  content: string;
+}

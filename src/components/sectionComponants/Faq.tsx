@@ -10,7 +10,7 @@ interface FaqType {
 }
 const Faq: React.FC<FaqType> = ({ title, faqs }) => {
   return (
-    <SectionWithContainer containerClassName="grid md:grid-cols-2 gap-14">
+    <SectionWithContainer sectionClassName="bg-white" containerClassName="grid md:grid-cols-2 gap-14">
       <SectionHeading title={title} />
       <div className="">
         {faqs.map((faq, index) => (

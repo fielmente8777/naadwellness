@@ -1,9 +1,13 @@
 import { SectionWithContainer } from "@/components/sectionComponants";
-import { SlugPageData } from "./components/slugpageData";
-import { SectionHeading } from "@/components/typography";
-import LinkButton from "@/components/buttons/LinkButton";
-import FindYou from "@/components/sectionComponants/FindYou";
 import { CommonData } from "@/components/sectionComponants/CommonData";
+import FindYou from "@/components/sectionComponants/FindYou";
+import { SectionHeading } from "@/components/typography";
+import Includes from "./components/Includes";
+import { SlugPageData } from "./components/slugpageData";
+import Link from "next/link";
+import { BackIcon } from "@/utils/PageIcons";
+import Faq from "@/components/sectionComponants/Faq";
+import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -25,7 +29,7 @@ export async function generateMetadata({ params }: Params) {
     description: page?.metaData.description,
     keywords: page?.metaData.keyWords,
     alternate: {
-      canonical: `https://naadwellness.com/therapy/${page?.slug}/`,
+      canonical: `https://naadwellness.com/product/${page?.slug}/`,
     },
     openGraph: {
       title: page?.metaData.title,
@@ -52,24 +56,59 @@ const page = async (props: Params) => {
 
   return (
     <main className="background">
-      <SectionWithContainer>
+      <SectionWithContainer sectionClassName="bg-white">
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-          <div className="flex flex-col gap-6">
-            <SectionHeading title={pageProps.title} level={1} />
+          <div className="flex flex-col gap-6 md:gap-10">
+            <Link href="/experiences-at-naad/" className="text-sm text-dark font-medium flex items-center ">
+            <BackIcon/> Back to our offerings
+            </Link>
+            <SectionHeading title={pageProps.title} level={1}  titleClassName="underline underline-offset-4 font-medium! md:text-4xl!" />
             {pageProps?.description?.map((paragraph, index) => (
-              <p key={index} className="text-light">
+              <p key={index} className="text-dark">
                 {paragraph}
               </p>
             ))}
-            <LinkButton
-              href={pageProps.cta.href}
-              label={pageProps.cta.label}
-              arrowIcon={false}
-              className="md:w-fit w-full flex  bg-primary text-white rounded-full"
-            />
+            {pageProps?.medicalConditions && (
+              <div className="space-y-4">
+                {pageProps?.medicalConditions.title && (
+                  <h2 className="text-dark text-2xl secondary-font font-semibold">
+                    {pageProps?.medicalConditions.title}
+                  </h2>
+                )}
+                <ul className="flex flex-col gap-2 list-disc pl-6">
+                  {pageProps?.medicalConditions.conditions.map(
+                    (benefit, index) => (
+                      <li key={index} className="text-base text-dark">
+                        {benefit}
+                      </li>
+                    )
+                  )}
+                </ul>
+              </div>
+            )}
+            {pageProps?.benefits && (
+              <div className="space-y-4">
+                {pageProps?.benefits.title && (
+                  <h2 className="text-dark text-2xl secondary-font font-medium">
+                    {pageProps?.benefits.title}
+                  </h2>
+                )}
+                <ul className="flex flex-col gap-2 list-disc pl-6">
+                  {pageProps?.benefits.benefits.map((benefit, index) => (
+                    <li key={index} className="text-base text-dark">
+                      {benefit}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+            {pageProps?.includes && <Includes {...pageProps.includes} cta={pageProps.cta} />}
+           
           </div>
         </div>
       </SectionWithContainer>
+      <WebSiteTestimonial />
+      <Faq {...CommonData.faqSection} />
       <FindYou {...CommonData.findYou} />
     </main>
   );

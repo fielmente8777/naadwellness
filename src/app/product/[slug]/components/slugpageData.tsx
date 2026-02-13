@@ -22,6 +22,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["3 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -50,6 +51,7 @@ export const SlugPageData = [
     image: "",
     benefits: {
       title: "Benefits",
+      tabs: ["5 Nights", "7 Nights", "10 Nights", "14 Nights"],
       benefits: [
         "Individual wellness consultation for personalized care",
         "Body composition analysis for better health awareness",
@@ -88,6 +90,7 @@ export const SlugPageData = [
     image: "",
     benefits: {
       title: "Benefits",
+      tabs: ["5 Nights", "7 Nights", "10 Nights"],
       benefits: [
         "Individual wellness consultation for personalized care",
         "Body composition analysis for better health awareness",
@@ -137,6 +140,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["5 Nights", "7 Nights", "10 Nights", "14 Nights"],
       benefits: [
         "Body and mind stress-relief therapies",
         "Deep cleansing detox treatments",
@@ -175,6 +179,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights"],
       benefits: [
         "Holistic wellness and sensory balance practices",
         "Immunity-strengthening therapies",
@@ -212,6 +217,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["5 Nights", "7 Nights", "10 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -263,6 +269,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Joint and arthritis care programs",
         "Support for inflammatory and degenerative conditions",
@@ -313,6 +320,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -368,6 +376,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -420,6 +429,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -460,6 +470,7 @@ export const SlugPageData = [
     },
     benefits: {
       title: "Benefits",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Helps reduce the frequency and intensity of migraines and headaches",
         "Relieves head, neck, and shoulder tension",
@@ -523,6 +534,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -576,6 +588,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -628,6 +641,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -684,6 +698,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -737,6 +752,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -790,6 +806,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -843,6 +860,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -893,6 +911,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -948,6 +967,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -1008,6 +1028,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -1063,6 +1084,7 @@ export const SlugPageData = [
     },
     includes: {
       title: "Includes",
+      tabs: ["7 Nights", "10 Nights", "14 Nights", "21 Nights", "28 Nights"],
       benefits: [
         "Body composition analysis",
         "Doctor consultation (Ayurveda & Naturopathy)",
@@ -1073,7 +1095,6 @@ export const SlugPageData = [
         "Customized healing diet",
         "Fitness & activity access",
       ],
-      tabs: ["5 Nights", "7 Nights", "10 Nights"],
     },
     cta: {
       label: "Book Now",

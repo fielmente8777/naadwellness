@@ -17,49 +17,49 @@ export const landingPageData = {
     therapies: [
       {
         src: "/Abhyanga.jpg",
-        icon:"/Abhyanga-icon.png",
+        icon: "/Abhyanga-icon.png",
         name: "Abhyanga – Signature Ayurvedic Massage",
         description:
           "A deeply relaxing full-body herbal oil massage that improves circulation, calms the nervous system and revitalises your body from head to toe — perfect for stress relief and restful sleep.",
       },
       {
         src: "/Shirodhara.jpg",
-        icon:"/Shirodhara-icon.png",
+        icon: "/Shirodhara-icon.png",
         name: "Shirodhara – Meditative Oil Pouring Therapy",
         description:
           "Warm herbal oil is continuously poured over your forehead to soothe the mind, reduce anxiety and enhance mental clarity — an unforgettable experience that melts stress away.",
       },
       {
         src: "/Aromatherapy.jpg",
-        icon:"/Aromatherapy-icon.png",
+        icon: "/Aromatherapy-icon.png",
         name: "Aromatherapy – Sensory Healing",
         description:
           "Essential oil therapies that engage your sense of smell to uplift your mood, boost immunity and promote calmness — a therapeutic journey for both emotions and body.",
       },
       {
         src: "/Reflexology.jpg",
-        icon:"/Reflexology-icon.png",
+        icon: "/Reflexology-icon.png",
         name: "Reflexology – Foot Healing Path",
         description:
           "Targeted stimulation of reflex points on your feet to relieve pain, improve organ health and induce deep relaxation — ideal for busy lifestyles or recovery weeks.",
       },
       {
         src: "/Acupressure.jpg",
-        icon:"/Acupressure-icon.png",
+        icon: "/Acupressure-icon.png",
         name: "Acupressure – Meridian Balance Therapy",
         description:
           "Using precise pressure on key body points to unlock blocked energy, reduce pain and enhance overall wellbeing — a natural way to rebalance your body’s energy systems.",
       },
       {
         src: "/Himalayan.jpg",
-        icon:"/Himalayan-icon.png",
+        icon: "/Himalayan-icon.png",
         name: "Himalayan Salt Cave Therapy",
         description:
           "Relax in a tranquil salt cave to clear airways, improve breathing and enhance skin health — a unique detox experience that feels like a deep breath for your whole system.",
       },
       {
         src: "/Yoga.jpg",
-        icon:"/Yoga-icon.png",
+        icon: "/Yoga-icon.png",
         name: "Yoga & Guided Meditation Sessions",
         description:
           "Personalised yoga and meditation that calm the mind, build strength and cultivate inner peace — transformative practices that extend the benefits of your retreat far beyond your stay.",
@@ -401,8 +401,23 @@ export const landingPageData = {
     src: "/test.jpeg",
     testimonials: [
       {
-        text: "Living in Santa Cruz, I already do yoga and eat clean. What Naad added was structure, proper consultations, targeted therapies, and food that actually supported the process.",
-        name: "Melissa Grant",
+        text: "I came for a short detox after months of poor sleep. The doctor consultation was detailed, therapies were planned properly, and the routine helped me feel lighter within a few days.",
+        name: "Ankit Mehra",
+        location: "India",
+      },
+      {
+        text: "The food stood out for me. Simple, sattvic meals, nothing fancy, but they suited the therapies. Staff were attentive and the daily yoga kept things grounded.",
+        name: "Ritika Khanna",
+        location: "India",
+      },
+      {
+        text: "I joined for stress management. The mix of guided meditation, yoga, and Ayurvedic treatments felt balanced. No pressure, no selling, just a steady routine that worked.",
+        name: "Suresh Iyer",
+        location: "India",
+      },
+      {
+        text: "I’m from Ohio, so Ayurveda was new to me. Things were explained clearly, the therapies were gentle, and the fixed routine helped. I was sleeping properly by day three.",
+        name: "Daniel Brooks",
         location: "USA",
       },
       {
@@ -410,7 +425,23 @@ export const landingPageData = {
         name: "Melissa Grant",
         location: "USA",
       },
+      {
+        text: "I was sceptical at first. But the consultations were precise, schedules were respected, and treatments were explained logically. It felt like a health program, not a spa.",
+        name: "Lukas Weber",
+        location: "Germany",
+      },
+      {
+        text: "I hadn’t realised how tired I was. Between the quiet meals, slow mornings, and therapy sessions, my days found rhythm again. It felt restorative, not indulgent.",
+        name: "Claire Moreau",
+        location: "France",
+      },
+      {
+        text: "I booked a short stay while in India for work. The program was calm and well organised, not overly spiritual. Reflexology and meditation were unexpectedly helpful.",
+        name: "Oliver Bennett",
+        location: "UK",
+      },
     ],
+
     cta: {
       label: "Book Now",
       href: "#",

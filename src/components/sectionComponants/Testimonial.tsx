@@ -1,10 +1,10 @@
 import { TestimonialType } from "@/@types/type";
-import { Section } from "./sectionComponants";
 import Image from "next/image";
-import TestimonialsSlider from "./sliders/TestimonialsSlider";
-import LinkButton from "./buttons/LinkButton";
-import { SectionHeading } from "./typography";
 import { SlideBtnIcon } from "@/utils/sliderButtonIcon";
+import Section from "./Section";
+import { SectionHeading } from "../typography";
+import TestimonialsSlider from "../sliders/TestimonialsSlider";
+import LinkButton from "../buttons/LinkButton";
 
 const Testimonial: React.FC<TestimonialType> = ({
   testimonials,

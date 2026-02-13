@@ -18,7 +18,7 @@ export const experiencesAtNaadPageData = {
       description:
         "A brief immersive reset to restore energy, clarity, and daily rhythm.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
@@ -30,7 +30,7 @@ export const experiencesAtNaadPageData = {
       description:
         "A gentle rejuvenation retreat to restore vitality and inner balance.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
@@ -42,19 +42,19 @@ export const experiencesAtNaadPageData = {
       description:
         "A calming retreat to ease stress, quiet the mind, and restore emotional balance.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
       image: "/experience-page/Experiential1.jpg",
     },
     {
-      name: "Detox Experience",
+      name: "Detox at Naad",
       duration: "5/7/10 Nights",
       description:
         "A cleansing journey to support digestion, detoxification, and renewed energy.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
@@ -66,7 +66,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Deep Ayurvedic immersion using sensory therapies and dosha-specific treatments.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
@@ -78,7 +78,7 @@ export const experiencesAtNaadPageData = {
       description:
         "A restorative beauty retreat to enhance natural glow and skin vitality.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Experiential Packages",
@@ -91,7 +91,7 @@ export const experiencesAtNaadPageData = {
       duration: "7/10/14/21/28 Nights",
       description: "Supports joint comfort, flexibility, and ease of movement.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -102,7 +102,7 @@ export const experiencesAtNaadPageData = {
       duration: "7/10/14/21/28 Nights",
       description: "Helps regulate blood sugar and support metabolic balance.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -113,7 +113,7 @@ export const experiencesAtNaadPageData = {
       duration: "7/10/14/21/28 Nights",
       description: "Supports healthy cholesterol levels and lipid metabolism.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -125,7 +125,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Encourages balanced blood pressure through stress and lifestyle support.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -137,7 +137,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Helps ease recurring headaches and migraine-related tension.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -148,7 +148,7 @@ export const experiencesAtNaadPageData = {
       duration: "7/10/14/21/28 Nights",
       description: "Supports clearer breathing and improved lung function.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -160,7 +160,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Improves spinal alignment, stability, and postural comfort.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -172,7 +172,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Aids recovery from strain while restoring mobility and strength.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -184,7 +184,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Supports hormonal harmony across key phases of women’s health.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -196,7 +196,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Encourages sustainable weight balance and healthier routines.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -208,7 +208,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Supports mobility, vitality, and overall wellbeing in ageing.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -220,7 +220,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Supports functional recovery, balance, and coordination after stroke.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -232,7 +232,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Assists healing by restoring strength and mobility post-surgery.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -244,7 +244,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Supports strength, immunity, and wellbeing after cancer treatment.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -255,7 +255,7 @@ export const experiencesAtNaadPageData = {
       duration: "7/10/14/21/28 Nights",
       description: "Supports reproductive health and postnatal recovery.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",
@@ -267,7 +267,7 @@ export const experiencesAtNaadPageData = {
       description:
         "Restores digestive balance while supporting long-term gut health.",
       cta: {
-        label: "Book Now",
+        label: "Read more",
         href: "#",
       },
       packageType: "Medical Packages",

@@ -7,7 +7,7 @@ import SignatureTherapies from "./components/SignatureTherapies";
 import Packages from "./components/Packages";
 import Rooms from "./components/Rooms";
 import WellnessLed from "./components/WellnessLed";
-import Testimonial from "@/components/Testimonial";
+import Testimonial from "@/components/sectionComponants/Testimonial";
 
 export default function LandingPage() {
   return (
