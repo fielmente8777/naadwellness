@@ -1,4 +1,5 @@
 "use client";
+import { contact } from "@/utils/constent";
 import { useState } from "react";
 
 const NewsLetter = () => {
@@ -10,7 +11,7 @@ const NewsLetter = () => {
     if (!email) return;
 
     const data = {
-      Domain: "rivieraresort",
+      Domain: contact.formDomain,
       email,
     };
 
