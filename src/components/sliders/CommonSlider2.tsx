@@ -91,7 +91,9 @@ export default function CommonSlider2({
       </div>
       {/* <div className="flex justify-center items-center gap-1.5 custom-pagination"></div> */}
       <div
-        className={`flex justify-center items-center gap-1.5 custom-pagination custom-pagination-${index}`}
+        className={`flex justify-center items-center gap-1.5 custom-pagination custom-pagination-${index} h-6 ${
+          items.length >= 3 ? "max-md:hidden" : ""
+        }`}
       />
     </SectionWithContainer>
   );

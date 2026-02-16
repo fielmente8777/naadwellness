@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Container } from "../sectionComponants";
 import Image from "next/image";
 import { websiteFooterData } from "./footerdata";
+import NewsLetter from "../forms/NewsLetter";
 
 const WebSiteFooter = () => {
   return (
@@ -11,7 +12,7 @@ const WebSiteFooter = () => {
           <div className=" flex flex-col gap-6">
             <div
               className={`relative 
-                  w-full aspect-4/1 md:aspect-[4/1.9] md:max-w-45`}
+                  w-full aspect-4/1 md:aspect-[4/1.9] md:max-w-25`}
             >
               <Image
                 src={websiteFooterData.logo}
@@ -21,8 +22,12 @@ const WebSiteFooter = () => {
                 className="object-contain"
               />
             </div>
+            <NewsLetter />
             {websiteFooterData.description.map((item, index) => (
-              <p className="text-white max-md:text-center text-sm" key={index}>
+              <p
+                className="text-white max-md:text-center text-[0.854rem]"
+                key={index}
+              >
                 {item}
               </p>
             ))}
@@ -31,50 +36,32 @@ const WebSiteFooter = () => {
           {websiteFooterData.lists.map((list, index) => (
             <div className={`flex flex-col gap-4`} key={index}>
               <h2
-                className="md:text-5xl text-white text-3xl secondary-font"
+                className="text-[1.375rem] text-white secondary-font"
                 dangerouslySetInnerHTML={{ __html: list.title ?? "" }}
               />
-              <ul className={`flex flex-col md:gap-2 gap-4`}>
+              {list.subtitle && (
+                <p
+                  className="text-white text-base"
+                  dangerouslySetInnerHTML={{ __html: list.subtitle ?? "" }}
+                />
+              )}
+              <ul className={`flex gap-3 ${index !== 2 ? "flex-col" : ""}`}>
                 {list.links.map((item, suIndex) => (
-                  <li className={`flex gap-2`} key={suIndex}>
-                    {item.icon && (
-                      <span
-                        className={`mt-1 ${
-                          index === 2 ? "" : "text-white inline-block"
-                        }`}
-                      >
-                        {item.icon}
-                        <span className="sr-only">{item.label}</span>
-                      </span>
-                    )}
-
+                  <li key={suIndex}>
                     {item.href ? (
                       <Link
                         target="_blank"
                         rel="noopener noreferrer"
                         href={item.href}
-                        className="flex gap-2"
+                        className="flex items-center gap-2 text-white text-base"
                       >
-                        <span
-                          className={`${
-                            index === 2
-                              ? "text-white text-2xl my-auto hidden"
-                              : "md:text-lg text-white inline-block "
-                          }`}
-                        >
-                          {item.label}
-                        </span>
+                        {item.icon && (
+                          <span className="text-xl">{item.icon}</span>
+                        )}
+                        {!item.icon && <span>{item.label}</span>}
                       </Link>
                     ) : (
-                      <span
-                        className={`${
-                          index === 1
-                            ? "text-white text-2xl my-auto"
-                            : "md:text-lg text-white inline-block"
-                        }`}
-                      >
-                        {item.label}
-                      </span>
+                      <span className="text-white text-base">{item.label}</span>
                     )}
                   </li>
                 ))}
@@ -83,18 +70,18 @@ const WebSiteFooter = () => {
           ))}
         </div>
       </Container>
-      <div className="bg-white h-0.5 w-full max_width" />
-      <Container className="py-4 flex max-md:flex-col items-center gap-3.5 justify-between">
-        <div className="md:flex max-md:space-x-2 text-center flex-wrap items-center justify-center gap-2 text-white md:text-lg">
+      <div className="bg-white h-px w-full max_width" />
+      <Container className="py-4 flex max-md:flex-col items-center gap-3.5 justify-center">
+        <div className="md:flex max-md:space-x-2 text-center flex-wrap items-center justify-center gap-2 text-white text-sm">
           {" "}
           <span className="text-white">
-            © {new Date().getFullYear()} Naad Wellness
+            © {new Date().getFullYear()} Naad Wellness,
           </span>
-          <span className="md:block hidden">|</span>
-          <span className="text-white">All Rights Reserved</span>
+          {/* <span className="md:block hidden">|</span> */}
+          <span className="text-white"> Inc. All Rights Reserved</span>
           {/* <span className="md:block hidden">|</span> */}
         </div>
-        <p className="text-white!">
+        <p className="text-white text-sm">
           Develop by{" "}
           <Link
             href="https://www.fielmente.com/"

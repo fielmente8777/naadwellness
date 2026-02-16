@@ -34,6 +34,7 @@ interface WebsiteFooterData {
 
   lists: {
     title?: string;
+    subtitle?: string;
     links: {
       title?: string;
       icon?: React.ReactNode;
@@ -111,8 +112,8 @@ export const websiteFooterData: WebsiteFooterData = {
     },
     {
       title: "Get help",
+      subtitle: "Contact Us",
       links: [
-        { label: "contact us" },
         {
           label: "Facebook",
           href: contact.socialMedia.facebook,
