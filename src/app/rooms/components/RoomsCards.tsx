@@ -37,6 +37,11 @@ const RoomsCards: React.FC<RoomsCardsProps> = ({ cards }) => {
         >
           <div className="grid md:grid-cols-2 grid-cols-1 gap-14">
             <div
+              className={`flex flex-col gap-6 ${index % 2 !== 0 ? "" : "md:order-2"}`}
+            >
+              <ImageThumbSlider image={card.images} />
+            </div>
+            <div
               className={`flex flex-col gap-6 ${index % 2 !== 0 ? "md:order-2" : ""}`}
             >
               <SectionHeading
@@ -60,11 +65,6 @@ const RoomsCards: React.FC<RoomsCardsProps> = ({ cards }) => {
                 label={card.cta}
                 className="bg-primary text-white secondary-font italic rounded-full border-none text-base px-8 py-3 w-fit"
               />
-            </div>
-            <div
-              className={`flex flex-col gap-6 ${index % 2 !== 0 ? "" : "md:order-2"}`}
-            >
-              <ImageThumbSlider image={card.images} />
             </div>
           </div>
         </SectionWithContainer>

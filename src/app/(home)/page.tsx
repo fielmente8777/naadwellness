@@ -35,12 +35,12 @@ export default function Home() {
 
       <Section
         defaultPadding={false}
-        className="relative w-full aspect-video md:aspect-[4/1.5]"
+        className="relative w-full aspect-[4/4.5] md:aspect-[4/1.5]"
       >
         <Image
           src={homePageData.philosophySection.src}
           alt={homePageData.philosophySection.quote}
-          className="object-cover"
+          className="object-cover object-center"
           fill
           sizes="100vw"
         />

@@ -15,7 +15,7 @@ export default function IntroSection({
 }: SplitIntroSectionProps) {
   return (
     <Section
-      className="relative flex justify-end md:pt-0 py-6"
+      className="relative flex justify-end md:pt-0 md:py-6"
       defaultPadding={false}
     >
       {/* Watermark Background */}
@@ -23,9 +23,9 @@ export default function IntroSection({
         <div className="w-[500px] h-[500px] rounded-full border-[50px] border-primary" />
       </div>
 
-      <Container className="md:mx-0! md:max-w-356.5! relative grid md:grid-cols-2 gap-12 items-center ">
+      <Container className="md:mx-0! px-0! md:max-w-356.5! relative grid md:grid-cols-2 md:gap-12 gap-4 items-center ">
         {/* LEFT CONTENT */}
-        <div>
+        <div className="max-md:order-2 max-md:px-4">
           {title && (
             <SectionHeading title={title} level={1} wrapperClassName="mb-6" />
           )}
@@ -39,7 +39,7 @@ export default function IntroSection({
 
         {/* RIGHT IMAGE */}
         {image && (
-          <div className="relative w-full aspect-[4/3.5] overflow-hidden">
+          <div className="relative w-full aspect-[4/3.8] overflow-hidden max-md:order-1">
             <Image
               src={image}
               alt="about image"

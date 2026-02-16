@@ -29,17 +29,17 @@ const HomeAbout: React.FC<HomeAboutProps> = ({
             dangerouslySetInnerHTML={{ __html: desc }}
           />
         ))}
-        <div className="grid md:grid-cols-4 grid-cols-2 gap-16 mt-3.5">
+        <div className="grid md:grid-cols-4 grid-cols-2 md:gap-16 gap-8 mt-3.5">
           {badges.map((badge, index) => (
             <div key={index} className="flex flex-col items-center gap-2">
               {badge.icon}
-              <p className="text-center text-[0.9rem]! text-primary">{badge.title}</p>
+              <p className="text-center md:text-[0.9rem]! text-[0.8rem] text-primary">{badge.title}</p>
             </div>
           ))}
         </div>
       </div>
       {/* image */}
-      <div className="w-full relative aspect-square">
+      <div className="w-full relative md:aspect-square aspect-[4/3.95] md:mt-0 mt-6">
         <Image src={image} alt={title} fill className="object-cover" />
       </div>
     </SectionWithContainer>

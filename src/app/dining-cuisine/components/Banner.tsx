@@ -31,17 +31,21 @@ const Banner: React.FC<BannerProps> = ({
 }) => {
   return (
     <SectionWithContainer
-      sectionClassName="bg-white"
-      containerClassName="grid  md:grid-cols-2 gap-12"
+      sectionClassName="bg-white md:py-16 max-md:pb-12"
+      defaultPadding={false}
+      containerClassName="grid md:grid-cols-2 md:gap-12 gap-6 px-0!"
     >
-      <div className="flex flex-col gap-7">
+      <div className="w-full relative aspect-[4/3.5] overflow-hidden md:hidden">
+        <Image src={src} alt={title} fill className="object-cover" />
+      </div>
+      <div className="flex flex-col gap-7 max-md:px-4">
         <SectionHeading title={title} level={1} />
         {paragraphs.map((paragraph, index) => (
           <p key={index} className="text-light">
             {paragraph}
           </p>
         ))}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-sm">
+        <div className="grid grid-cols-2 gap-4 max-w-sm">
           {badges.map((badge, index) => (
             <div key={index} className="flex flex-col items-center gap-2">
               {badge.icon}
@@ -52,8 +56,8 @@ const Banner: React.FC<BannerProps> = ({
           ))}
         </div>
       </div>
-      <div className="space-y-6">
-        <div className="w-full relative aspect-square md:aspect-[4/4.5] rounded-2xl overflow-hidden">
+      <div className="space-y-6 max-md:px-4">
+        <div className="w-full relative aspect-square md:aspect-[4/4.5] rounded-2xl overflow-hidden md:block hidden">
           <Image src={src} alt={title} fill className="object-cover" />
         </div>
         <div className="bg-background2 p-6 rounded-lg shadow">

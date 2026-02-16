@@ -8,7 +8,7 @@ export default function ContactUsPage() {
     <main className="bg-background">
       <SectionHeading title="Contact Us" textCenter wrapperClassName="py-6" />
 
-      <section className="relative py-16 bg-[#f5f3f1] overflow-hidden">
+      <section className="relative py-16 bg-background2 overflow-hidden">
         {/* Background Watermark */}
         <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
           <div className="w-[600px] h-[600px] rounded-full border-[60px] border-primary" />
@@ -16,7 +16,7 @@ export default function ContactUsPage() {
 
         <Container className="relative grid md:grid-cols-2 gap-10">
           {/* LEFT SIDE - Contact Info */}
-          <div className="bg-white p-8 rounded-xl border border-gray-200 space-y-6">
+          <div className="bg-white/30 md:p-8 max-md:px-4 h-fit max-md:py-6 rounded-xl border border-gray-200 space-y-6 max-md:order-2">
             {/* Phone */}
             <div className="flex gap-4 items-start">
               <div className="p-3 rounded-full bg-[#f3ebe7]">

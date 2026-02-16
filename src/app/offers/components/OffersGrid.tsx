@@ -24,7 +24,7 @@ const OffersGrid: React.FC<OffersGridProps> = ({ offers }) => {
   return (
     <SectionWithContainer>
       <div className="flex flex-col gap-6 md:gap-12 justify-between overflow-hidden">
-        <div className="flex md:items-center md:justify-center max-md:flex-col w-full">
+        <div className="flex items-center justify-center w-full">
           {buttons.map((item, index) => (
             <button
               key={index}

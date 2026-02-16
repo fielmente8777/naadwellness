@@ -12,7 +12,7 @@ const WebSiteFooter = () => {
           <div className=" flex flex-col gap-6">
             <div
               className={`relative 
-                  w-full aspect-4/1 md:aspect-[4/1.9] md:max-w-25`}
+                  w-full aspect-[4/.7] md:aspect-[4/1.9] md:max-w-25`}
             >
               <Image
                 src={websiteFooterData.logo}
@@ -25,7 +25,7 @@ const WebSiteFooter = () => {
             <NewsLetter />
             {websiteFooterData.description.map((item, index) => (
               <p
-                className="text-white max-md:text-center text-[0.854rem]"
+                className="text-white text-[0.854rem]"
                 key={index}
               >
                 {item}

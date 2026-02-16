@@ -54,7 +54,7 @@ const OfferCard: React.FC<OffersGridProps["offers"][0]> = ({
             {footerNotes?.map((item, index) => (
               <li
                 key={index}
-                className="text-dark text-sm font-medium bg-background2 rounded-sm p-1.5"
+                className="text-dark md:text-sm text-[0.75rem] text-nowrap font-medium bg-background2 rounded-sm p-1.5"
               >
                 {item}
               </li>

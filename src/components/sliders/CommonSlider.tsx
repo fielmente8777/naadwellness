@@ -30,7 +30,7 @@ const CommonSlider: React.FC<Props> = ({
       <div className={`space-y-6 ${wrapperSliderClassName}`}>
         <SwiperCarousel
           data={images}
-          slidesPerView={1}
+          slidesPerView={1.5}
           spaceBetween={24}
           loop
           modules={[Pagination, Autoplay, FreeMode]}
@@ -55,7 +55,7 @@ const CommonSlider: React.FC<Props> = ({
             },
           }}
           renderSlide={(src) => (
-            <div className="w-full relative md:aspect-[4/2.5] aspect-4/3 rounded-lg overflow-hidden">
+            <div className="w-full relative md:aspect-[4/2.5] aspect-[4/1.9] rounded-lg overflow-hidden">
               <Image
                 src={src.src}
                 alt={src.alt}

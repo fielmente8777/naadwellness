@@ -10,7 +10,7 @@ const WebSiteTestimonial = () => {
   return (
     <Section
       defaultPadding={false}
-      className="w-full relative aspect-[4/1.5] overflow-hidden"
+      className="w-full relative md:aspect-[4/1.5] aspect-[4/5.5] overflow-hidden"
     >
       <Image
         src="/website-testimonial.jpg"
@@ -31,13 +31,13 @@ const WebSiteTestimonial = () => {
             autoplay={{ delay: 2500 }}
             speed={3000}
             direction="vertical"
-            className="w-full aspect-[4/1.5] pointer-events-none"
+            className="w-full md:aspect-[4/1.5] aspect-4/2 pointer-events-none"
             renderSlide={(card) => (
               <div className="testimonial-content flex flex-col text-center items-center justify-center gap-6 text-white">
-                <h2 className="text-4xl uppercase font-semibold">
+                <h2 className="md:text-4xl text-xl uppercase font-semibold">
                   Testimonial
                 </h2>
-                <p className="text-2xl secondary-font">{card.text}</p>
+                <p className="md:text-2xl secondary-font">{card.text}</p>
                 <p className="font-semibold">
                   {card.name}, {card.location}
                 </p>

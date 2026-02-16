@@ -18,8 +18,8 @@ const PillarsCards: React.FC<PillarsType["pillars"][0]> = ({
   };
   return (
     <div className="grid md:grid-cols-[1fr_1.5fr] grid-cols-1 gap-10 items-center">
-      <div className="w-full aspect-[4/5] relative">
-        <Image src={src} alt={title} fill className="object-cover rounded-md" />
+      <div className="w-full md:aspect-4/5 aspect-[4/4.2] relative">
+        <Image src={src} alt={title} fill className="object-cover object-center rounded-md" />
 
         <div className="md:block hidden absolute -right-11 w-10 h-full top-0 ">
           <div className="w-full h-full relative">

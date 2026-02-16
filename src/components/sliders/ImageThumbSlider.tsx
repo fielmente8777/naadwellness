@@ -35,7 +35,7 @@ const ImageThumbSlider: React.FC<ImageThumbSliderProps> = ({ image }) => {
             prevEl: ".sector-prev",
           }}
           renderSlide={(src, index) => (
-            <div className="relative w-full md:aspect-[4/3.4] aspect-4/3">
+            <div className="relative w-full md:aspect-[4/3.4] aspect-[4/3.5]">
               <Image
                 src={src}
                 alt={src}
@@ -53,7 +53,7 @@ const ImageThumbSlider: React.FC<ImageThumbSliderProps> = ({ image }) => {
           data={image}
           onSwiper={setThumbsSwiper}
           loop={true}
-          slidesPerView={1.5}
+          slidesPerView={3.5}
           spaceBetween={16}
           watchSlidesProgress
           slideToClickedSlide

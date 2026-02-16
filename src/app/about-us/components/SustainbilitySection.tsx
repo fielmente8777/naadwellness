@@ -16,9 +16,9 @@ const SustainabilitySection: React.FC<SustainabilitySectionProps> = ({
   return (
     <section className="bg-[#F7F5F2] py-20 px-6">
       <div className="max-w-7xl mx-auto">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
+        <div className="grid md:grid-cols-2 md:gap-12 gap-4 items-center">
           {/* Left Content */}
-          <div className="space-y-6">
+          <div className="space-y-6 max-md:order-2">
             <SectionHeading title={title} />
 
             <div className="space-y-6">
@@ -34,7 +34,7 @@ const SustainabilitySection: React.FC<SustainabilitySectionProps> = ({
           </div>
 
           {/* Right Image */}
-          <div className="relative w-full aspect-[4/3.5] rounded-lg overflow-hidden">
+          <div className="relative w-full max-md:order-1 aspect-[4/3.5] rounded-lg overflow-hidden">
             <Image src={image} alt={title} fill className="object-cover" />
           </div>
         </div>

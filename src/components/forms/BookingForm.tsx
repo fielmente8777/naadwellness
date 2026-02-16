@@ -1,7 +1,8 @@
+import { experiencesList } from "@/app/experiences-at-naad/components/experiencespagedata";
 
 const BookingForm = () => {
   return (
-    <div className="bg-white p-8 rounded-xl border border-gray-200">
+    <div className="bg-white/30 md:p-8 max-md:px-4 max-md:py-4 rounded-xl border border-gray-200">
       <h3 className="text-xl font-semibold mb-6 text-primary">
         Booking Inquiry
       </h3>
@@ -9,7 +10,7 @@ const BookingForm = () => {
       <form className="space-y-5">
         {/* Full Name */}
         <div>
-          <label className="text-xs text-gray-500 uppercase">Full Name</label>
+          <label className="text-xs text-dark uppercase">Full Name</label>
           <input
             type="text"
             placeholder="John Doe"
@@ -18,9 +19,9 @@ const BookingForm = () => {
         </div>
 
         {/* Contact + Email */}
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid md:grid-cols-2 gap-4">
           <div>
-            <label className="text-xs text-gray-500 uppercase">
+            <label className="text-xs text-dark uppercase">
               Contact Number
             </label>
             <input
@@ -31,7 +32,7 @@ const BookingForm = () => {
           </div>
 
           <div>
-            <label className="text-xs text-gray-500 uppercase">Email</label>
+            <label className="text-xs text-dark uppercase">Email</label>
             <input
               type="email"
               placeholder="doe@gmail.com"
@@ -41,11 +42,9 @@ const BookingForm = () => {
         </div>
 
         {/* Dates */}
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid md:grid-cols-2 gap-4">
           <div>
-            <label className="text-xs text-gray-500 uppercase">
-              Check-in Date
-            </label>
+            <label className="text-xs text-dark uppercase">Check-in Date</label>
             <input
               type="date"
               className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
@@ -53,7 +52,7 @@ const BookingForm = () => {
           </div>
 
           <div>
-            <label className="text-xs text-gray-500 uppercase">
+            <label className="text-xs text-dark uppercase">
               Check-out Date
             </label>
             <input
@@ -65,19 +64,18 @@ const BookingForm = () => {
 
         {/* Program */}
         <div>
-          <label className="text-xs text-gray-500 uppercase">Program</label>
+          <label className="text-xs text-dark uppercase">Program</label>
           <select className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary">
-            <option>ARTHRITIS MANAGEMENT</option>
-            <option>Weight Management</option>
-            <option>Stress Relief</option>
+           
+            {experiencesList.map((experience) => (
+              <option key={experience.name}>{experience.name}</option>
+            ))}
           </select>
         </div>
 
         {/* Guests */}
         <div>
-          <label className="text-xs text-gray-500 uppercase">
-            No of Guests
-          </label>
+          <label className="text-xs text-dark uppercase">No of Guests</label>
           <select className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary">
             <option>1</option>
             <option>2</option>
@@ -87,7 +85,7 @@ const BookingForm = () => {
 
         {/* Health Issue */}
         <div>
-          <label className="text-xs text-gray-500 uppercase">
+          <label className="text-xs text-dark uppercase">
             Any Health Issue?
           </label>
           <textarea
@@ -98,7 +96,7 @@ const BookingForm = () => {
 
         {/* Extra Info */}
         <div>
-          <label className="text-xs text-gray-500 uppercase">
+          <label className="text-xs text-dark uppercase">
             Anything else we should know?
           </label>
           <textarea

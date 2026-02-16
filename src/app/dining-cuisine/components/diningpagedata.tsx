@@ -46,44 +46,44 @@ export const diningCuisinePageData = {
     items: [
       {
         title: "Dining Area",
-        image: "https://naadwellness.com/wp-content/uploads/2025/12/2-21.jpg",
+        image: "/dining-cuisine/2-21.jpg",
       },
       {
         title: "Dining Interior",
-        image: "https://naadwellness.com/wp-content/uploads/2025/12/5-13.jpg",
+        image: "/dining-cuisine/5-13.jpg",
       },
       {
         title: "Food Presentation",
-        image: "https://naadwellness.com/wp-content/uploads/2026/01/food-3.jpg",
+        image: "/dining-cuisine/food-3.jpg",
       },
       {
         title: "Main Dining Hall",
         image:
-          "https://naadwellness.com/wp-content/uploads/2026/01/Dining-1-1.jpg",
+          "/dining-cuisine/Dining-1-1.jpg",
       },
       {
         title: "Dining Seating",
         image:
-          "https://naadwellness.com/wp-content/uploads/2026/01/dining-2-1.jpg",
+          "/dining-cuisine/dining-2-1.jpg",
       },
       {
         title: "Dining Ambience",
         image:
-          "https://naadwellness.com/wp-content/uploads/2026/01/Dining-5.jpg",
+          "/dining-cuisine/Dining-5.jpg",
       },
       {
         title: "Buffet Setup",
         image:
-          "https://naadwellness.com/wp-content/uploads/2026/01/dininng-15-1.jpg",
+          "/dining-cuisine/dininng-15-1.jpg",
       },
       {
         title: "Healthy Cuisine",
         image:
-          "https://naadwellness.com/wp-content/uploads/2026/01/food-1-1-1.jpg",
+          "/dining-cuisine/food-1-1-1.jpg",
       },
       {
         title: "Chef Special",
-        image: "https://naadwellness.com/wp-content/uploads/2026/01/food-2.jpg",
+        image: "/dining-cuisine/food-2.jpg",
       },
     ],
   },

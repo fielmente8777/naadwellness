@@ -9,6 +9,7 @@ import SwiperCarousel from "@/components/sliders/SwiperCarousel";
 import Image from "next/image";
 import Link from "next/link";
 import { Autoplay, Pagination } from "swiper/modules";
+import { SectionHeading } from "@/components/typography";
 
 interface Programme {
   name: string;
@@ -32,9 +33,8 @@ export default function HealingProgrammes({ title, programmes }: Props) {
     <Section className="py-20 bg-[#F5F2EF] relative">
       <Container className="max-w-7xl mx-auto px-6">
         {/* Title */}
-        <h2 className="text-3xl md:text-4xl text-center text-[#6F4E45] font-serif mb-14">
-          {title}
-        </h2>
+        
+        <SectionHeading title={title} textCenter wrapperClassName="mb-12" />
 
         {/* Swiper */}
         <SwiperCarousel
@@ -87,7 +87,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
             </div>
           )}
         />
-        <div className="custom-pagination flex items-center justify-center gap-2 mt-10" />
+        <div className="custom-pagination h-6 flex items-center justify-center gap-2 mt-10" />
       </Container>
     </Section>
   );

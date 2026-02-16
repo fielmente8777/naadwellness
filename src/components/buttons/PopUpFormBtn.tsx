@@ -6,7 +6,7 @@ const PopUpFormBtn = ({ cta }: { cta: string }) => {
   return (
     <button
       onClick={() => setIsOpenPopUpForm(true)}
-      className="text-primary border secondary-font italic text-lg font-medium flex items-center gap-2 px-5 py-3 rounded-full bg-white active:scale-95 transition-all duration-300 ease-in-out hover:shadow-lg mx-auto"
+      className="text-primary border secondary-font italic text-lg font-medium flex items-center gap-2 md:px-5 px-4 md:py-3 py-1 rounded-full bg-white active:scale-95 transition-all duration-300 ease-in-out hover:shadow-lg mx-auto"
     >
       {cta}
       <ArrowIcon />
