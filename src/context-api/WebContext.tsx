@@ -2,47 +2,43 @@
 import { createContext, useContext, useState } from "react";
 
 interface WebContextProps {
-  current: number;
-  roomCurrent?: number;
-  total: number;
-  roomTotal?: number;
+  imgCurrentIndex: number;
+  imageArray: string[];
   isOpenPillarPopup: boolean;
   isOpenPopUpForm: boolean;
+  isOpenImagePopup: boolean;
   pillarPopupData: { title: string; description: string };
   setIsOpenPopUpForm: (value: boolean) => void;
   setPillarPopupData: (value: { title: string; description: string }) => void;
   setIsOpenPillarPopup: (value: boolean) => void;
-  setCurrent: (value: number) => void;
-  setRoomCurrent: (value: number) => void;
-  setTotal: (value: number) => void;
-  setRoomTotal: (value: number) => void;
+  setImgCurrentIndex: (value: number) => void;
+  setImageArray: (value: string[]) => void;
+  setIsOpenImagePopup: (value: boolean) => void;
+  
+  // ✅ ADD THIS
+  handleImagePopup: (index: number, imageArray: string[]) => void;
 }
 
 export const WebContext = createContext<WebContextProps>({
-  current: 1,
-  roomCurrent: 1,
-  total: 0,
-  roomTotal: 0,
-  setCurrent: () => {},
-  setRoomCurrent: () => {},
-  setTotal: () => {},
-  setRoomTotal: () => {},
-  pillarPopupData: { title: "", description: "" },
-  isOpenPillarPopup: false,
+  imgCurrentIndex: 0,
   isOpenPopUpForm: false,
+  isOpenPillarPopup: false,
+  imageArray: [],
+  isOpenImagePopup: false,
+  pillarPopupData: { title: "", description: "" },
+  setImgCurrentIndex: () => {},
   setIsOpenPopUpForm: () => {},
   setPillarPopupData: () => {},
   setIsOpenPillarPopup: () => {},
+  setImageArray: () => {},
+  setIsOpenImagePopup: () => {},
+  handleImagePopup: () => {},
 });
 
 interface WebProviderProps {
   children: React.ReactNode;
 }
 export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
-  const [current, setCurrent] = useState(1);
-  const [total, setTotal] = useState(0);
-  const [roomCurrent, setRoomCurrent] = useState(1);
-  const [roomTotal, setRoomTotal] = useState(0);
   const [pillarPopupData, setPillarPopupData] = useState<{
     title: string;
     description: string;
@@ -50,24 +46,31 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
   const [isOpenPillarPopup, setIsOpenPillarPopup] = useState(false);
   const [isOpenPopUpForm, setIsOpenPopUpForm] = useState(false);
 
+  const [imgCurrentIndex, setImgCurrentIndex] = useState(0);
+  const [imageArray, setImageArray] = useState<string[]>([]);
+  const [isOpenImagePopup, setIsOpenImagePopup] = useState(false);
 
-
+  // image popup handler
+  const handleImagePopup = (index: number, imageArray: string[]) => {
+    setImgCurrentIndex(index);
+    setIsOpenImagePopup(true);
+    setImageArray(imageArray);
+  };
 
   const value = {
-    current,
-    roomCurrent,
-    total,
-    roomTotal,
-    setCurrent,
-    setRoomCurrent,
-    setTotal,
-    setRoomTotal,
+    imageArray,
+    setImageArray,
+    imgCurrentIndex,
+    isOpenImagePopup,
+    setIsOpenImagePopup,
+    setImgCurrentIndex,
     pillarPopupData,
     setPillarPopupData,
     isOpenPillarPopup,
     setIsOpenPillarPopup,
     isOpenPopUpForm,
-    setIsOpenPopUpForm
+    setIsOpenPopUpForm,
+    handleImagePopup,
   };
   return <WebContext.Provider value={value}>{children}</WebContext.Provider>;
 };

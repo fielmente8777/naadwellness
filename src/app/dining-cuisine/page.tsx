@@ -6,14 +6,16 @@ import Banner from "./components/Banner";
 import { diningCuisinePageData } from "./components/diningpagedata";
 import { Container, Section } from "@/components/sectionComponants";
 import Image from "next/image";
+import CommonSlider2 from "@/components/sliders/CommonSlider2";
 
 export default function DiningAndCuisine() {
   return (
-    <main>
+    <main className="background">
       <Banner {...diningCuisinePageData.heroSection} />
+      <CommonSlider2 {...diningCuisinePageData.gallery} index={1} textCenter />
       <Section
         defaultPadding={false}
-        className="relative w-full aspect-video md:aspect-[4/1.5]"
+        className="relative w-full aspect-video md:aspect-[4/1.6] overflow-hidden"
       >
         <Image
           src={diningCuisinePageData.philosophySection.src}
@@ -24,10 +26,13 @@ export default function DiningAndCuisine() {
         />
         <div className="absolute inset-0 bg-black/45" />
         <div className="absolute inset-0 z-20 flex items-center justify-center">
-          <Container>
+          <Container className="flex flex-col gap-4 md:max-w-4xl! text-center">
             <h2 className="text-2xl md:text-5xl text-white/80 primary-font max-w-4xl text-center mx-auto">
               {diningCuisinePageData.philosophySection.title}
             </h2>
+            <p className="text-white">
+              {diningCuisinePageData.philosophySection.description}
+            </p>
           </Container>
         </div>
       </Section>

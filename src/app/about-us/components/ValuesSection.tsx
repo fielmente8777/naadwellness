@@ -1,4 +1,5 @@
 import { Container, Section } from "@/components/sectionComponants";
+import { SectionHeading } from "@/components/typography";
 import Image from "next/image";
 import React from "react";
 
@@ -18,16 +19,14 @@ const ValuesSection: React.FC<ValuesSectionProps> = ({ title, values }) => {
     <Section className="bg-[#F7F5F2]">
       <Container className="">
         {/* Section Title */}
-        <h2 className="text-3xl text-center md:text-4xl font-medium text-[#6F4E45] mb-16">
-          {title}
-        </h2>
+        <SectionHeading title={title} textCenter wrapperClassName="mb-12" />
 
         {/* Values Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16">
           {values.map((item, index) => (
-            <div key={index} className="flex flex-col items-center">
+            <div key={index} className="flex flex-col items-center text-center gap-4">
               {/* Icon Image */}
-              <div className="mb-6 relative w-16 h-16">
+              <div className="relative w-16 h-16">
                 <Image
                   src={item.icon}
                   alt={item.title}
@@ -37,7 +36,7 @@ const ValuesSection: React.FC<ValuesSectionProps> = ({ title, values }) => {
               </div>
 
               {/* Title */}
-              <h3 className="text-lg font-semibold text-gray-800 mb-4">
+              <h3 className="text-2xl secondary-font font-semibold text-gray-800">
                 {item.title}
               </h3>
 

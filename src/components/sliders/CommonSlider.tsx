@@ -12,15 +12,20 @@ interface Props {
   }[];
   pagination?: boolean;
   wrapperSliderClassName?: string;
+  sectionClassName?: string;
 }
 const CommonSlider: React.FC<Props> = ({
   title,
   images,
   pagination,
   wrapperSliderClassName,
+  sectionClassName,
 }) => {
   return (
-    <SectionWithContainer containerClassName="space-y-8 md:space-y-12">
+    <SectionWithContainer
+      containerClassName="space-y-8 md:space-y-12"
+      sectionClassName={sectionClassName}
+    >
       <SectionHeading textCenter title={title} />
       <div className={`space-y-6 ${wrapperSliderClassName}`}>
         <SwiperCarousel

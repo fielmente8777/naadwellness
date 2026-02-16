@@ -5,7 +5,7 @@ import {
   HimalayanSaltCave,
   TurkishHammam,
 } from "@/utils/PageIcons";
-import { mediaCoveragePageData } from '../../media-coverage/components/mediapagedata';
+import { mediaCoveragePageData } from "../../media-coverage/components/mediapagedata";
 import { BlogSlugPageData } from "@/app/[slug]/components/BlogSlugPageData";
 
 export const homePageData = {
@@ -43,11 +43,44 @@ export const homePageData = {
 
   PressFeatures: {
     title: "Press & Features",
-    images: mediaCoveragePageData.press.images
+    images: mediaCoveragePageData.press.images,
+  },
+  partners: {
+    title: "Partners",
+    images: [
+      {
+        src: "/partners/Artboard-1-100.jpg",
+        alt: "Artboard 1",
+      },
+      {
+        src: "/partners/Artboard-2-100.jpg",
+        alt: "Artboard 2",
+      },
+      {
+        src: "/partners/Artboard-5-100.jpg",
+        alt: "Artboard 5",
+      },
+      {
+        src: "/partners/Artboard-3-100.jpg",
+        alt: "Artboard 3",
+      },
+      {
+        src: "/partners/Land-rover-.jpg",
+        alt: "Land Rover Logo",
+      },
+      {
+        src: "/partners/logo-audi-.jpg",
+        alt: "Audi Logo",
+      },
+      {
+        src: "/partners/Artboard-6-100.jpg",
+        alt: "Artboard 6",
+      },
+    ],
   },
 
   journalSection: {
     title: "The Naad Journal",
-    posts: BlogSlugPageData
+    posts: BlogSlugPageData,
   },
 };

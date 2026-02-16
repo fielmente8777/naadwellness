@@ -43,16 +43,53 @@ export const diningCuisinePageData = {
 
   gallery: {
     title: "Gallery",
-    images: [
+    items: [
       {
-        src: "/dining-cuisine/gallery/1.jpg",
-        alt: "",
+        title: "Dining Area",
+        image: "https://naadwellness.com/wp-content/uploads/2025/12/2-21.jpg",
+      },
+      {
+        title: "Dining Interior",
+        image: "https://naadwellness.com/wp-content/uploads/2025/12/5-13.jpg",
+      },
+      {
+        title: "Food Presentation",
+        image: "https://naadwellness.com/wp-content/uploads/2026/01/food-3.jpg",
+      },
+      {
+        title: "Main Dining Hall",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2026/01/Dining-1-1.jpg",
+      },
+      {
+        title: "Dining Seating",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2026/01/dining-2-1.jpg",
+      },
+      {
+        title: "Dining Ambience",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2026/01/Dining-5.jpg",
+      },
+      {
+        title: "Buffet Setup",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2026/01/dininng-15-1.jpg",
+      },
+      {
+        title: "Healthy Cuisine",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2026/01/food-1-1-1.jpg",
+      },
+      {
+        title: "Chef Special",
+        image: "https://naadwellness.com/wp-content/uploads/2026/01/food-2.jpg",
       },
     ],
   },
 
   philosophySection: {
-    src:"",
+    src: "/WhatsApp-Image-2026-01-09-at-17.20.58.jpeg",
     title: "Modern, Sattvic Cuisine",
     description:
       "We work around the idea that our bodies are like musical instruments, which, when regularly tuned, produce beautiful melodies.",

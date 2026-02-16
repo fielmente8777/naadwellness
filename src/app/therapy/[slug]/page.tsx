@@ -4,6 +4,9 @@ import { SectionHeading } from "@/components/typography";
 import LinkButton from "@/components/buttons/LinkButton";
 import FindYou from "@/components/sectionComponants/FindYou";
 import { CommonData } from "@/components/sectionComponants/CommonData";
+import Link from "next/link";
+import { BackIcon } from "@/utils/PageIcons";
+import Image from "next/image";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -55,17 +58,48 @@ const page = async (props: Params) => {
       <SectionWithContainer>
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
           <div className="flex flex-col gap-6">
+            <Link
+              href="/therapies/"
+              className="text-sm text-dark font-medium flex items-center "
+            >
+              <BackIcon /> Back to our offerings
+            </Link>
             <SectionHeading title={pageProps.title} level={1} />
             {pageProps?.description?.map((paragraph, index) => (
-              <p key={index} className="text-light">
+              <p key={index} className="text-dark text-base">
                 {paragraph}
               </p>
             ))}
+            {pageProps?.benefits && (
+              <div className="space-y-4">
+                {pageProps?.benefits.title && (
+                  <h2 className="text-dark text-2xl secondary-font font-medium">
+                    {pageProps?.benefits.title}
+                  </h2>
+                )}
+                <ul className="flex flex-col gap-2 list-disc pl-6">
+                  {pageProps?.benefits.benefits.map((benefit, index) => (
+                    <li key={index} className="text-base text-dark">
+                      {benefit}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
             <LinkButton
               href={pageProps.cta.href}
               label={pageProps.cta.label}
               arrowIcon={false}
               className="md:w-fit w-full flex  bg-primary text-white rounded-full"
+            />
+          </div>
+          <div className="w-full md:aspect-square aspect-4/3 relative">
+            <Image
+              src={pageProps.image}
+              alt={pageProps.title}
+              fill
+              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              className="object-cover rounded-lg"
             />
           </div>
         </div>

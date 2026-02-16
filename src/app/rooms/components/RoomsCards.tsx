@@ -1,5 +1,6 @@
 import LinkButton from "@/components/buttons/LinkButton";
 import { SectionWithContainer } from "@/components/sectionComponants";
+import ImageThumbSlider from "@/components/sliders/ImageThumbSlider";
 import { SectionHeading } from "@/components/typography";
 
 interface RoomsCardsProps {
@@ -43,9 +44,9 @@ const RoomsCards: React.FC<RoomsCardsProps> = ({ cards }) => {
                 titleClassName="underline underline-offset-4 font-medium! md:text-4xl!"
               />
               <p className="text-dark">{card.description}</p>
-              <ul className="flex flex-col gap-2 bg-background2 rounded-xl p-6">
+              <ul className="flex flex-col gap-6 bg-background2 rounded-xl p-6">
                 {card.features.map((feature, index) => (
-                  <li key={index} className="text-dark flex gap-2">
+                  <li key={index} className="text-dark flex gap-3">
                     <span className="mt-1.5">
                       <ArrowRightIcon />
                     </span>{" "}
@@ -54,15 +55,17 @@ const RoomsCards: React.FC<RoomsCardsProps> = ({ cards }) => {
                 ))}
               </ul>
               <LinkButton
-                href="#"
+                href="/book-now"
                 arrowIcon={false}
                 label={card.cta}
-                className="bg-primary text-white rounded-full border-none text-sm! px-6 py-3 w-fit"
+                className="bg-primary text-white secondary-font italic rounded-full border-none text-base px-8 py-3 w-fit"
               />
             </div>
             <div
               className={`flex flex-col gap-6 ${index % 2 !== 0 ? "" : "md:order-2"}`}
-            ></div>
+            >
+              <ImageThumbSlider image={card.images} />
+            </div>
           </div>
         </SectionWithContainer>
       ))}

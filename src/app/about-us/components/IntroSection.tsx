@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Container, Section } from "@/components/sectionComponants";
+import { SectionHeading } from "@/components/typography";
 
 interface SplitIntroSectionProps {
   title?: string;
@@ -22,13 +23,11 @@ export default function IntroSection({
         <div className="w-[500px] h-[500px] rounded-full border-[50px] border-primary" />
       </div>
 
-      <Container className="mx-0! max-w-362.5! relative grid md:grid-cols-2 gap-12 items-center ">
+      <Container className="md:mx-0! md:max-w-356.5! relative grid md:grid-cols-2 gap-12 items-center ">
         {/* LEFT CONTENT */}
         <div>
           {title && (
-            <h2 className="text-3xl md:text-4xl font-serif text-primary leading-snug mb-6">
-              {title}
-            </h2>
+            <SectionHeading title={title} level={1} wrapperClassName="mb-6" />
           )}
 
           <div className="space-y-5 text-gray-700 leading-relaxed">

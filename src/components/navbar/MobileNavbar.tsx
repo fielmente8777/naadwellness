@@ -1,9 +1,10 @@
 "use client";
 
-import Link from "next/link";
-import { IoClose } from "react-icons/io5";
-import { useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { useEffect } from "react";
+import { IoClose } from "react-icons/io5";
+import { websiteFooterData } from "../footer/footerdata";
 
 interface MobileNavbarProps {
   isOpen: boolean;
@@ -26,6 +27,7 @@ const navLinks = [
 ];
 
 const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
+  const currentYear = new Date().getFullYear();
   // 🔒 Lock body scroll when sidebar open
   useEffect(() => {
     if (isOpen) {
@@ -51,22 +53,22 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
 
       {/* Sidebar */}
       <aside
-        className={`fixed top-0 left-0 h-full w-80 bg-[#8B6B5C] z-50 p-8 flex flex-col
+        className={`fixed top-0 left-0 h-full w-80 bg-[#8B6B5C] z-50 p-8 flex flex-col gap-7
         transform transition-transform duration-300 ease-in-out overflow-y-auto 
         ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
         {/* Header */}
-        <div className="flex justify-between items-center mb-10">
+        <div className="flex gap-4 items-center">
           {/* <span className="text-white text-xl font-semibold">NAAD</span> */}
-          <div className="relative w-30 aspect-[4/1.45]">
-            <Image src="/logo.png" alt="logo" fill className="object-contain" />
-          </div>
 
           <IoClose
             size={28}
             className="text-white cursor-pointer"
             onClick={onClose}
           />
+          <Link href="/" className="relative w-18 aspect-[4/1.45] block">
+            <Image src="/logo.png" alt="logo" fill className="object-contain" />
+          </Link>
         </div>
 
         {/* Links */}
@@ -78,10 +80,27 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
           ))}
         </div>
 
+        <ul className="flex items-center gap-6 w-full">
+          {websiteFooterData?.lists[2]?.links?.slice(1).map((link, index) => (
+            <li key={index}>
+              {link.href && (
+                <Link
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {link.icon}
+                  <span className="sr-only">{link.label}</span>
+                </Link>
+              )}
+            </li>
+          ))}
+        </ul>
+
         {/* Footer */}
-        <div className="mt-auto text-white text-sm opacity-80">
-          ©2025 Naad Wellness
-        </div>
+        <p className=" text-white text-sm">
+          Copyright © {currentYear} Naad Wellness, Inc. All Rights Reserved.
+        </p>
       </aside>
     </>
   );

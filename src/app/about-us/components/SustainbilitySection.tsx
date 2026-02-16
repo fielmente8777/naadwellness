@@ -1,3 +1,4 @@
+import { SectionHeading } from "@/components/typography";
 import Image from "next/image";
 import React from "react";
 
@@ -17,10 +18,8 @@ const SustainabilitySection: React.FC<SustainabilitySectionProps> = ({
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
-          <div>
-            <h2 className="text-3xl md:text-4xl font-medium text-[#6F4E45] mb-8 leading-snug">
-              {title}
-            </h2>
+          <div className="space-y-6">
+            <SectionHeading title={title} />
 
             <div className="space-y-6">
               {description.map((text, index) => (

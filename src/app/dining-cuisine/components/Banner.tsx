@@ -1,3 +1,4 @@
+import LinkButton from "@/components/buttons/LinkButton";
 import { SectionWithContainer } from "@/components/sectionComponants";
 import { SectionHeading } from "@/components/typography";
 import Image from "next/image";
@@ -29,7 +30,10 @@ const Banner: React.FC<BannerProps> = ({
   src,
 }) => {
   return (
-    <SectionWithContainer containerClassName="grid md:grid-cols-2 gap-12">
+    <SectionWithContainer
+      sectionClassName="bg-white"
+      containerClassName="grid  md:grid-cols-2 gap-12"
+    >
       <div className="flex flex-col gap-7">
         <SectionHeading title={title} level={1} />
         {paragraphs.map((paragraph, index) => (
@@ -52,20 +56,32 @@ const Banner: React.FC<BannerProps> = ({
         <div className="w-full relative aspect-square md:aspect-[4/4.5] rounded-2xl overflow-hidden">
           <Image src={src} alt={title} fill className="object-cover" />
         </div>
-        <div className="bg-background2 p-6 rounded-lg">
-          <SectionHeading title={contactSection.title} titleClassName="text-2xl!" titleColor="dark" />
-          <div className="flex flex-col gap-2 mt-3">
-            {contactSection.links.slice(0, 3).map((link, index) => (
-              <Link
-                key={index}
-                href={link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-dark"
-              >
-                {link.label}
-              </Link>
-            ))}
+        <div className="bg-background2 p-6 rounded-lg shadow">
+          <SectionHeading
+            title={contactSection.title}
+            titleClassName="text-2xl!"
+            titleColor="dark"
+          />
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto]">
+            <div className="flex flex-col gap-2 mt-3">
+              {contactSection.links.slice(0, 3).map((link, index) => (
+                <Link
+                  key={index}
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-dark font-medium"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+            <LinkButton
+              arrowIcon={false}
+              className="rounded-full mt-3 bg-primary text-white border-none italic secondary-font px-12 h-fit"
+              href={contactSection.links[3].href}
+              label={contactSection.links[3].label}
+            />
           </div>
         </div>
       </div>

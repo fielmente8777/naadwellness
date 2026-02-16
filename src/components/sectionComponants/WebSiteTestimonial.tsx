@@ -27,7 +27,7 @@ const WebSiteTestimonial = () => {
             spaceBetween={20}
             loop
             modules={[Pagination, Autoplay]}
-            pagination={{ clickable: true, el: ".testimonials-pagination" }}
+            pagination={{ clickable: true, el: ".custom-pagination-white" }}
             autoplay={{ delay: 2500 }}
             speed={3000}
             direction="vertical"
@@ -44,7 +44,7 @@ const WebSiteTestimonial = () => {
               </div>
             )}
           />
-          <div className="flex items-center justify-center gap-4 testimonials-pagination"></div>
+          <div className="flex items-center justify-center gap-4 custom-pagination-white"></div>
         </Container>
       </div>
     </Section>

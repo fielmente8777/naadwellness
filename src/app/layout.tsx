@@ -1,12 +1,14 @@
 import Footer from "@/components/footer/Footer";
-import type { Metadata } from "next";
-import { Cormorant, Montserrat, Cormorant_Infant } from "next/font/google";
-import "./globals.css";
-import "./style.scss";
+import MarginTop from "@/components/MarginTop";
 import NavBar from "@/components/navbar/NavBar";
-import { WebProvider } from "@/context-api/WebContext";
 import PillarPopup from "@/components/popUps/PillarPopup";
 import PopUpForm from "@/components/popUps/PopUpForm";
+import { WebProvider } from "@/context-api/WebContext";
+import type { Metadata } from "next";
+import { Cormorant, Cormorant_Infant, Montserrat } from "next/font/google";
+import "./globals.css";
+import "./style.scss";
+import ImagePopUp from "@/components/popUps/ImagePopUp";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -43,11 +45,12 @@ export default function RootLayout({
       >
         <WebProvider>
           <NavBar />
-          <div className="mt-16" />
+          <MarginTop />
           {children}
           <Footer />
           <PillarPopup />
           <PopUpForm />
+          <ImagePopUp />
         </WebProvider>
       </body>
     </html>

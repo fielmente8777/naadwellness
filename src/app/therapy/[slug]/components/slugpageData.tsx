@@ -10,7 +10,7 @@ export const SlugPageData = [
     description: [
       "Upanaha Sweda is an Ayurvedic herbal poultice therapy in which warm, medicinal herbs paste is applied to specific areas of the body. The heat and therapeutic properties of the herbs penetrate deep into the tissues, helping to relieve pain, reduce stiffness, and improve circulation. This treatment is especially effective for joint and muscle discomfort, promoting comfort and mobility.",
     ],
-    image: "",
+    image: "/therapies-page/Upanas.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -36,7 +36,7 @@ export const SlugPageData = [
     description: [
       "Nasya Therapy is a classical Ayurvedic treatment in which medicated oils, ghee, herbal juices, or powders are administered through the nostrils. It is one of the five primary Panchakarma procedures, designed to purify, rejuvenate, and restore balance to the head and neck region. Nasya is particularly effective for conditions affecting areas above the clavicle, including the sinuses, throat, and sensory organs.",
     ],
-    image: "",
+    image: "/therapies-page/therapies.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -64,7 +64,7 @@ export const SlugPageData = [
     description: [
       "Kati Basti is a specialized Ayurvedic therapy in which warm medicated oils are poured and retained over the lower back (lumbar region) using a dough ring or similar containment. The heat and therapeutic properties of the oils penetrate deep into the tissues, helping to relieve lower back pain, stiffness, and tension while improving circulation and promoting relaxation in the affected area.",
     ],
-    image: "",
+    image: "/therapies-page/kati-basti-2.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -90,7 +90,7 @@ export const SlugPageData = [
     description: [
       "The feet are home to several reflex points, or nerve endings, that are directly linked to our internal organs. Stimulating these points through reflexology helps promote healing from within. This therapy is often used in conjunction with treatments for cardiovascular diseases, diabetes, migraines, and other conditions.",
     ],
-    image: "",
+    image: "/therapies-page/foot-refloxtphy-.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -117,7 +117,7 @@ export const SlugPageData = [
     description: [
       "The body contains several acupressure points that are directly connected to internal organs and vital systems. Stimulating these points through acupressure helps restore balance and encourages natural healing from within. This therapy is often used alongside treatments for cardiovascular conditions, diabetes, migraines, and other health concerns.",
     ],
-    image: "",
+    image: "/therapies-page/3-22.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -144,7 +144,7 @@ export const SlugPageData = [
     description: [
       "A traditional Chinese medicine practice that originated thousands of years ago, acupuncture involves inserting hair-thin needles at specific points on the body to restore the flow of Qi, or the body’s life energy. The therapy works by stimulating the release of endorphins, the body’s natural pain-relieving chemicals. It helps balance the body’s energy, stimulates healing, and promotes relaxation.",
     ],
-    image: "",
+    image: "/therapies-page/accupuncture.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -180,7 +180,7 @@ export const SlugPageData = [
     description: [
       "An unhealthy colon can lead to various diseases and disorders, so it is important to cleanse it at regular intervals. Colon hydrotherapy, or colonic irrigation, uses water and other natural methods to flush out toxins from the large bowel. The water is introduced into the colon, retained for a few minutes, and then expelled from the body. This process is repeated until toxins are completely removed from the bowel.",
     ],
-    image: "",
+    image: "/therapies-page/Colon-Hydrotherapy.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -209,7 +209,7 @@ export const SlugPageData = [
     description: [
       "Oil Pulling is a traditional Ayurvedic oral detoxification practice in which oil is swished gently in the mouth and then expelled. This process helps trap and remove impurities, supports oral hygiene, and promotes healthier gums and fresher breath. Regular practice is believed to aid oral cleansing and contribute to overall wellness.",
     ],
-    image: "",
+    image: "/therapies-page/oil-pulling-.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -236,7 +236,7 @@ export const SlugPageData = [
     description: [
       "Also known as cryotherapy or cold therapy, this healing technique exposes the body to extremely cold temperatures, helping muscles recover after strenuous activity, injuries, or surgical procedures. By reducing blood flow to a targeted area for a short period of time, the therapy is highly effective in reducing inflammation, swelling, and nerve activity, which in turn relieves pain in muscles, joints, and tendons.",
     ],
-    image: "",
+    image: "/therapies-page/Cold-gel-pack.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -264,7 +264,7 @@ export const SlugPageData = [
       "Swedish massage therapy is practiced globally for its unparalleled benefits and is known to calm and reenergize the body.",
       "It focuses on releasing tension from superficial muscles using a combination of techniques, including circular motions, kneading, tapping, stretching, and bending, performed with the palms and hands.",
     ],
-    image: "",
+    image: "/therapies-page/DETOX-AT-NAAD-.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -291,7 +291,7 @@ export const SlugPageData = [
     title: "Aromatherapy",
     description:
       ["Aromatherapy is a type of alternative medicine that utilizes aromatic essential oils derived from a wide variety of healing plants. It is known to help overcome various health issues, even without the need for medication."],
-    image: "",
+    image: "/therapies-page/Aroma.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -322,7 +322,7 @@ export const SlugPageData = [
       "When micro-particles of super-dry salt are inhaled into the respiratory system, they absorb and remove allergens, toxins, and foreign substances from the lungs and respiratory tract.",
       "Additionally, since dry salt is highly absorbent, these micro-particles can also permeate the epidermis, helping to balance the skin’s pH and induce reparative and regenerative processes in the skin. This stimulates cell growth and improves microcirculation.",
     ],
-    image: "",
+    image: "/therapies-page/s1.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -350,7 +350,7 @@ export const SlugPageData = [
       "Choorna Pinda Sweda is an Ayurvedic therapy in which the whole body is massaged with herbal powders, or choornam, in poultices to induce therapeutic sweating.",
       "This treatment is recommended for weight management, the treatment of vata and kapha disorders, relief from inflammation and stiffness, and the management of neurological conditions and arthritis.",
     ],
-    image: "",
+    image: "/therapies-page/Choorna.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -377,7 +377,7 @@ export const SlugPageData = [
       "Udwarthanam is a special therapeutic scrub in which organic herbal powders, or choornas, are massaged all over the body in upward strokes.",
       "This scrubbing action is performed in seven postures, generating heat that helps melt away excess fat and significantly improves skin texture. It is recommended for cellulite reduction, obesity control, and immune enhancement.",
     ],
-    image: "",
+    image: "/therapies-page/Udwarthaman.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -406,7 +406,7 @@ export const SlugPageData = [
       "There are many different forms of meditation, from trataka (meditation focused on a flame) to walking meditation and even meditation with music. It can be easily incorporated into your daily routine and is a great way to enhance mindfulness.",
       "At Naad, our experts help you begin or continue your meditation practice by guiding you to find the right approach based on your individual preferences.",
     ],
-    image: "",
+    image: "/therapies-page/Guided-Meditations.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -434,7 +434,7 @@ export const SlugPageData = [
       "The practice of yoga dates back to the pre-Vedic era, and this ancient discipline continues to be relevant today. Through a set of movements, or asanas, yoga promotes physical and emotional well-being while improving strength, endurance, and flexibility.",
       "Yoga can be easily incorporated into almost anyone’s lifestyle, regardless of fitness level, medical history, or age.",
     ],
-    image: "",
+    image: "/Yoga.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -465,7 +465,7 @@ export const SlugPageData = [
       "Ayurveda considers the head to be the root of the body and the control center for all five senses. In a Shirodhara treatment, warm oil, milk, or buttermilk is poured gently and continuously over the forehead while the head is massaged to relieve stress and tension. The liquids deeply penetrate the nervous system, promoting a calm mind, natural sleep, and a sense of balance and well-being.",
       "Shirodhara has been found to help with conditions such as stress, anxiety, depression, obsessive behaviors, psychosomatic issues, chronic degenerative diseases, headaches, memory loss, jet lag, and insomnia.",
     ],
-    image: "",
+    image: "/Shirodhara.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -493,7 +493,7 @@ export const SlugPageData = [
       "In Ayurveda, the five marmas, or vital points, are located in each of our feet. Pãdãbhyanga is a traditional foot therapy that stimulates various nerve endings in the feet to release negative energy from these pressure points. This treatment uses warm medicated oil to relax the central nervous system.",
       "The feet also contain four major nerves connected to the eyes, making Pãdãbhyanga ideal for supporting eye health. It is particularly recommended for those experiencing digital eye strain.",
     ],
-    image: "",
+    image: "/therapies-page/Padbhayanga.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -523,7 +523,7 @@ export const SlugPageData = [
       "Abhyanga is a traditional Ayurvedic therapy for holistic well-being, known to help maintain good health, improve sleep patterns, and address several lifestyle disorders. This deeply relaxing and rejuvenating experience helps prevent stress, anxiety, and exhaustion while restoring balance to the tridoshas.",
       "The process involves massaging the entire body with warm medicated oil to eliminate unwanted toxins and stimulate lymphatic and arterial circulation. Abhyanga restores the flow of vital energy (prana) throughout the body, rejuvenating the organs and senses.",
     ],
-    image: "",
+    image: "/Abhyanga.jpg",
     benefits: {
       title: "Benefits",
       benefits: [
@@ -554,7 +554,7 @@ export const SlugPageData = [
       "Turkish baths, or hammams, as they are commonly known, are popular around the world. Most of us know how relaxing and rejuvenating they are, but many are unaware that a visit to a hammam also offers a host of health benefits.",
       "The Turkish hammam therapy at Naad consists a cleansing and relaxing ritual, followed by the Hararet (steam room). Hammam therapy revitalizes and rehydrates the skin, improves metabolism, and releases tension from the body. Submerge yourself in a feeling of well-being and experience a profound sense of oneness with the universe.",
     ],
-    image: "",
+    image: "/therapies-page/turkish-Hamman.jpg",
     benefits: {
       title: "Benefits",
       benefits: [

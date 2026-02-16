@@ -5,8 +5,9 @@ import { galleryPageData } from "./components/gallerypagedata";
 import GallerySection from "./components/GallerySection";
 
 export default function GalleryPage() {
+ 
   return (
-    <main>
+    <main className="background">
       <TextBanner {...galleryPageData?.heroSection} />
       <GallerySection galleryData={galleryPageData?.galleryData} />
       <FindYou {...CommonData.findYou} />

@@ -8,6 +8,7 @@ import { Container, Section } from "@/components/sectionComponants";
 import SwiperCarousel from "@/components/sliders/SwiperCarousel";
 import Image from "next/image";
 import Link from "next/link";
+import { Autoplay, Pagination } from "swiper/modules";
 
 interface Programme {
   name: string;
@@ -38,10 +39,11 @@ export default function HealingProgrammes({ title, programmes }: Props) {
         {/* Swiper */}
         <SwiperCarousel
           data={programmes}
-          //   modules={[Pagination, Navigation]}
+          modules={[Pagination, Autoplay]}
+          autoplay={{ delay: 3000 }}
           spaceBetween={20}
           slidesPerView={1.2}
-          pagination={{ clickable: true, el: ".swiper-pagination" }}
+          pagination={{ clickable: true, el: ".custom-pagination" }}
           navigation
           breakpoints={{
             640: { slidesPerView: 2 },
@@ -85,6 +87,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
             </div>
           )}
         />
+        <div className="custom-pagination flex items-center justify-center gap-2 mt-10" />
       </Container>
     </Section>
   );

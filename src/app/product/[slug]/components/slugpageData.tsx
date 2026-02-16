@@ -10,7 +10,11 @@ export const SlugPageData = [
     description: [
       "The Naad Experience invites you to embrace a vibrant, fulfilling life at our wellness retreat near Delhi. Rooted in Ayurveda, yoga, and meditation, it blends holistic healing and healthy lifestyle practices into your daily routine, fostering physical wellness, mental well-being, spiritual awakening, and emotional healing through personalized wellness programs.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/02-1.jpg",
+      "/experiences-at-naad/NE-2.jpg",
+      "/experiences-at-naad/naad-ex.jpg",
+    ],
     benefits: {
       title: "Benefits",
       benefits: [
@@ -48,7 +52,11 @@ export const SlugPageData = [
     description: [
       "Punarnava, offered at our wellness retreat near Delhi, enhances metabolism by gently cleansing the body of metabolic waste while delivering deep nourishment to the skin. Experience holistic healing and renewed vitality with Punarnava, feeling refreshed, rejuvenated, and alive as Ayurveda restores your health and well-being.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/salt-cave-1.jpg",
+      "/experiences-at-naad/punr.jpg",
+      "/experiences-at-naad/Rectangle-22485.jpg",
+    ],
     benefits: {
       title: "Benefits",
       tabs: ["5 Nights", "7 Nights", "10 Nights", "14 Nights"],
@@ -87,7 +95,11 @@ export const SlugPageData = [
     description: [
       "Stress, a common lifestyle challenge, often arises from environmental factors, work pressures, psychological strain, and a hectic daily routine. De-Stress at Naad, a program at our wellness retreat near Delhi, focuses on restoring health, energy, and balance to your body, mind, and spirit through holistic healing, promoting mental well-being and spiritual harmony.",
     ],
-    image: "",
+    images: [
+      "/experiences-at-naad/destress.jpg",
+      "/experiences-at-naad/02-1.jpg",
+      "/experiences-at-naad/res-2.jpg",
+    ],
     benefits: {
       title: "Benefits",
       tabs: ["5 Nights", "7 Nights", "10 Nights"],
@@ -126,7 +138,11 @@ export const SlugPageData = [
     description: [
       "Unhealthy environments, poor food choices, and lifestyle habits often lead to toxin buildup in the body. The Detox package at Naad, a wellness retreat near Delhi, is thoughtfully designed to cleanse the mind, body, and soul. Enjoy personalized therapies, holistic healing treatments, and wellness activities for renewed health and well-being.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/No-p.jpg",
+      "/experiences-at-naad/5-3.jpg",
+      "/experiences-at-naad/DETOX-AT-NAAD-1-1.jpg",
+    ],
     benefits: {
       title: "Benefits",
       benefits: [
@@ -165,7 +181,11 @@ export const SlugPageData = [
     description: [
       "The India Experience at our wellness retreat near Delhi guides you through ancient Vedic healing practices to restore balance to your senses. How we engage taste, sight, smell, touch, and hearing shapes our health and well-being. This personalized journey tunes your senses, fostering positivity through Dosha-specific Ayurvedic treatments and diets tailored to your unique needs.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/India-expereince.jpg",
+      "/experiences-at-naad/THE-INDIA-EXPERIENCE-AN-AYURVEDIC-JOURNEY.jpg",
+      "/experiences-at-naad/turkish.jpg",
+    ],
     benefits: {
       title: "Benefits",
       benefits: [
@@ -204,7 +224,11 @@ export const SlugPageData = [
     description: [
       "Nikhaar by Naad is a one-of-a-kind program at our wellness retreat near Delhi, thoughtfully curated to deliver a deeply holistic well-being experience. It brings together skincare, hair care, and a comprehensive detox program, supporting inner healing while enhancing natural radiance through personalized wellness therapies.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/nikhar_by_naad.jpg",
+      "/experiences-at-naad/1-21.jpg",
+      "/experiences-at-naad/Turkish-Nikhaar.jpg",
+    ],
     benefits: {
       title: "Benefits",
       benefits: [
@@ -231,6 +255,7 @@ export const SlugPageData = [
       href: "/booking-form/",
     },
   },
+  // ---------------- Medical Packages ----------------
   {
     slug: "musculoskeletal-pain-flexibility-management-program",
     metaData: {
@@ -242,7 +267,11 @@ export const SlugPageData = [
     description: [
       "This program supports individuals experiencing joint discomfort, stiffness, or reduced range of motion due to aging, inflammation, posture habits, or past injuries. It nurtures the body through gentle routines that support smoother movement and improved joint comfort.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/M1-rotated.jpg",
+      "/experiences-at-naad/1-9.jpg",
+      "/experiences-at-naad/Musculo-rotated.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -294,7 +323,11 @@ export const SlugPageData = [
     description: [
       "This program supports those living with fluctuating blood sugar levels, early metabolic imbalance, or lifestyle linked glucose challenges.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/2-3.png",
+      "/experiences-at-naad/4-7.jpg",
+      "/experiences-at-naad/3-7.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -348,7 +381,11 @@ export const SlugPageData = [
     description: [
       "This program is designed for individuals wishing to improve cholesterol patterns and overall lipid metabolism through balanced, natural methods.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/2-2.png",
+      "/experiences-at-naad/cholesterol.jpg",
+      "/experiences-at-naad/1-2.png",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -404,7 +441,11 @@ export const SlugPageData = [
     description: [
       "Ideal for those experiencing elevated or stress-sensitive blood pressure, this program helps restore internal calm and improve daily rhythm through gentle routine refinement and a tranquil environment.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/4-1.png",
+      "/experiences-at-naad/3-1.png",
+      "/experiences-at-naad/bp-22.webp",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -457,7 +498,11 @@ export const SlugPageData = [
     description: [
       "Crafted for individuals who experience recurring migraines, tension headaches, or sensory-triggered discomfort, this program supports the release of tension and promotes a calmer, clearer headspace.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/2-11.jpg",
+      "/experiences-at-naad/migrane-1.jpg",
+      "/experiences-at-naad/Rectangle-22491.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -509,7 +554,11 @@ export const SlugPageData = [
     description: [
       "Designed for individuals with respiratory sensitivity, allergies, or reduced breath capacity, this program enhances breath clarity and lung strength through mindful routines and nourishing environments.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/3-15-rotated.jpg",
+      "/experiences-at-naad/res.jpg",
+      "/experiences-at-naad/yoga1.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -562,7 +611,11 @@ export const SlugPageData = [
     description: [
       "This program supports those dealing with cervical, lumbar, or postural discomfort by improving alignment, reducing pressure, and enhancing spinal stability.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/1-16-rotated.jpg",
+      "/experiences-at-naad/4-16.jpg",
+      "/experiences-at-naad/s3.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -616,7 +669,11 @@ export const SlugPageData = [
     description: [
       "This program encourages balanced recovery from overuse, strain, or mobility restriction, helping restore smoother movement and functional ease.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/4-17.jpg",
+      "/experiences-at-naad/2-18.jpg",
+      "/experiences-at-naad/Sports-injury-1.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -669,7 +726,11 @@ export const SlugPageData = [
     description: [
       "A comprehensive wellness program thoughtfully designed to support women through key hormonal phases including menstrual irregularities, premenopausal transitions, and menopausal changes. This program focuses on restoring hormonal harmony, enhancing vitality, and promoting a sense of emotional and physical balance. It is ideal for women experiencing cycle disturbances, metabolic shifts, or stress-related hormonal fluctuations.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/salt-cave-1-1.jpg",
+      "/experiences-at-naad/book-reading-.jpg",
+      "/experiences-at-naad/WOMEN_HEALTH.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -726,7 +787,11 @@ export const SlugPageData = [
     description: [
       "This program promotes mindful, long-term weight balance by supporting metabolic health, emotional clarity, and sustainable lifestyle patterns.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/weight.jpg",
+      "/experiences-at-naad/1-19.jpg",
+      "/experiences-at-naad/weight-2.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -780,7 +845,11 @@ export const SlugPageData = [
     description: [
       "This program supports seniors experiencing age-related changes in mobility, vitality, memory, and overall functioning. It focuses on enhancing physical strength, stability, metabolic rhythm, and emotional wellbeing for dignified and healthy ageing.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/4-8.jpg",
+      "/experiences-at-naad/3-8.jpg",
+      "/experiences-at-naad/2-7.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -834,7 +903,11 @@ export const SlugPageData = [
     description: [
       "Designed to support individuals recovering from stroke, this program focuses on improving neuromuscular coordination, stability, mobility, and daily functional capacity. It nurtures the body’s natural healing potential while reducing secondary complications.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/Post-Stroke-Healing-Functional-Revival-Program.jpg",
+      "/experiences-at-naad/1-11.jpg",
+      "/experiences-at-naad/KHOPDI.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -888,7 +961,11 @@ export const SlugPageData = [
     description: [
       "A structured restorative program created to support healing after major or minor surgery. It enhances recovery speed, reduces inflammation, improves strength, and helps the body regain stability and functional movement.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/3-19.jpg",
+      "/experiences-at-naad/Surgery-1.jpg",
+      "/experiences-at-naad/yoga-new-.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -939,7 +1016,11 @@ export const SlugPageData = [
     description: [
       "This comprehensive supportive-care program is thoughtfully designed for individuals recovering from cancer treatments such as chemotherapy, radiation, surgery, or immunotherapy. It focuses on restoring strength, uplifting emotional wellbeing, supporting digestion, and improving overall vitality. The program aims to reduce treatment-related side effects through deeply nurturing, non-invasive holistic care.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/Cancer-2-1.jpg",
+      "/experiences-at-naad/2-1.png",
+      "/experiences-at-naad/3-2.png",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -995,7 +1076,11 @@ export const SlugPageData = [
     description: [
       "This nurturing and carefully curated program is designed to support women during two crucial reproductive phases, pre-conception and post-partum recovery. It focuses on enhancing reproductive strength, hormonal balance, mental calm, core stability, and overall vitality. For new mothers, it also supports lactation, emotional resilience, and gradual physical restoration.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/5-9.jpg",
+      "/experiences-at-naad/2-13.jpg",
+      "/experiences-at-naad/41.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [
@@ -1056,7 +1141,11 @@ export const SlugPageData = [
     description: [
       "This program supports individuals experiencing persistent digestive imbalances, sluggish metabolism, or gut-related discomfort. It aims to improve digestive fire (Agni), enhance nutrient absorption, calm gut inflammation, and restore a healthy Gut–Brain connection for overall wellbeing.",
     ],
-    image: "",
+    image: [
+      "/experiences-at-naad/Gut-Health-Digestive-Wellness-Program.jpg",
+      "/experiences-at-naad/Gut-health-1.jpg",
+      "/experiences-at-naad/4-9.jpg",
+    ],
     medicalConditions: {
       title: "Medical Conditions Addressed",
       conditions: [

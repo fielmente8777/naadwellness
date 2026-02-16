@@ -21,7 +21,13 @@ export default function TherapiesGallery({ therapies }: Props) {
             <div key={index} className="group">
               {/* Image */}
               <Link
-                href={`/therapy/${therapy.title.replace(" ", "-").toLowerCase()}`}
+                href={`/therapy/${therapy.title
+                  .normalize("NFD")
+                  .replace(/[\u0300-\u036f]/g, "")
+                  .toLowerCase()
+                  .trim()
+                  .replace(/[^a-z0-9]+/g, "-")
+                  .replace(/^-+|-+$/g, "")}`}
                 className="relative block w-full aspect-square overflow-hidden rounded-xl"
               >
                 <Image
@@ -33,7 +39,7 @@ export default function TherapiesGallery({ therapies }: Props) {
               </Link>
 
               {/* Title */}
-              <h3 className="mt-4 text-[15px] font-medium text-[#3E2A26]">
+              <h3 className="mt-4 text-xl secondary-font font-medium text-dark">
                 {therapy.title}
               </h3>
 

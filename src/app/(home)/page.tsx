@@ -6,15 +6,17 @@ import CareLedbyExperience from "@/components/sectionComponants/CareLedbyExperie
 import { CommonData } from "@/components/sectionComponants/CommonData";
 import FindYou from "@/components/sectionComponants/FindYou";
 import FourPillars from "@/components/sectionComponants/FourPillars";
+import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
+import CommonSlider from "@/components/sliders/CommonSlider";
 import Image from "next/image";
+import { contact } from "../../utils/constent";
+import HealingProgrammes from "./components/HealingPrograms";
 import HomeAbout from "./components/HomeAbout";
 import { homePageData } from "./components/homepagedata";
-import HealingProgrammes from "./components/HealingPrograms";
-import CommonSlider from "@/components/sliders/CommonSlider";
 import Journal from "./components/Journal";
-import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
 
 export default function Home() {
+  
   return (
     <main className="background">
       <div className="">
@@ -22,9 +24,9 @@ export default function Home() {
           video={landingPageData.bannerData.video}
           title="Welcome To Naad"
           subtitle="India’s Top Wellness Destination"
-          buttonText="Know My Stay"
-          buttonLink="/stay"
+          buttonText="Curate My Stay"
           showMapText="Show on Maps"
+          href={contact.addressLink}
         />
       </div>
       <HomeAbout {...homePageData.luxuryRetreatSection} />
@@ -57,6 +59,11 @@ export default function Home() {
       <CommonSlider
         {...homePageData.PressFeatures}
         wrapperSliderClassName="demo"
+      />
+      <CommonSlider
+        {...homePageData.partners}
+        wrapperSliderClassName="demo"
+        sectionClassName="bg-white"
       />
       <Journal {...homePageData.journalSection} />
       <FindYou {...CommonData.findYou} />

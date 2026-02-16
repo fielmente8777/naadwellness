@@ -78,7 +78,7 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
 
             {/* Content */}
             <div className="mt-5 flex flex-col grow">
-              <h3 className="text-base font-medium text-[#5C4033]">
+              <h3 className="text-xl secondary-font font-medium text-dark">
                 {item.name}
               </h3>
 
@@ -86,7 +86,12 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
                 {item.description}
               </p>
 
-              <p className="text-sm text-gray-600 mt-3">{item.duration}</p>
+              <p className="text-sm text-gray-600 mt-3 flex items-center gap-2">
+                <span>
+                  <BadIcon />
+                </span>
+                {item.duration}
+              </p>
 
               <Link
                 href={`/product/${item.name
@@ -94,7 +99,7 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
                   .trim()
                   .replace(/[^a-z0-9]+/g, "-")
                   .replace(/^-+|-+$/g, "")}`}
-                className="mt-5 bg-[#EFE9E5] text-[#6F4E45] text-sm py-2 rounded-full text-center hover:bg-[#E5DCD6] transition"
+                className="mt-5 bg-[#EFE9E5] secondary-font italic font-medium text-[#6F4E45] text-base py-2 rounded-full text-center hover:bg-[#E5DCD6] transition"
               >
                 {item.cta.label}
               </Link>
@@ -105,3 +110,52 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
     </SectionWithContainer>
   );
 }
+
+export const BadIcon = () => (
+  <svg
+    width={16}
+    height={16}
+    viewBox="0 0 16 16"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      fillRule="evenodd"
+      clipRule="evenodd"
+      d="M2.66634 8H13.333C14.0694 8 14.6663 8.59695 14.6663 9.33333V12C14.6663 12.3682 14.3679 12.6667 13.9997 12.6667H1.99967C1.63148 12.6667 1.33301 12.3682 1.33301 12V9.33333C1.33301 8.59695 1.92996 8 2.66634 8Z"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M2.66699 8.00008V4.66675C2.66699 3.56218 3.56242 2.66675 4.66699 2.66675H11.3337C12.4382 2.66675 13.3337 3.56218 13.3337 4.66675V8.00008"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M14.0005 12.6667V14.0001"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M2.00049 12.6667V14.0001"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M6.66699 5.33325H6.00032C5.26394 5.33325 4.66699 5.9302 4.66699 6.66658V6.66659C4.66699 7.40297 5.26394 7.99992 6.00032 7.99992H6.66699C7.40337 7.99992 8.00032 7.40297 8.00032 6.66659V6.66658C8.00032 5.9302 7.40337 5.33325 6.66699 5.33325Z"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M10 5.33337H9.33333C8.59695 5.33337 8 5.93033 8 6.6667V6.66671C8 7.40309 8.59695 8.00004 9.33333 8.00004H10C10.7364 8.00004 11.3333 7.40309 11.3333 6.66671V6.6667C11.3333 5.93033 10.7364 5.33337 10 5.33337Z"
+      stroke="#7C5A50"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);

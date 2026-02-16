@@ -1,5 +1,8 @@
+import Link from "next/link";
+import PopUpFormBtn from "../buttons/PopUpFormBtn";
 import LandingNavbar from "../navbar/LandingNavbar";
 import { LazyLoadedVideo } from "../Video";
+import { FillLocationIcon } from "../../utils/icons";
 
 interface BannerProps {
   video: {
@@ -9,7 +12,7 @@ interface BannerProps {
   title?: string;
   subtitle?: string;
   buttonText?: string;
-  buttonLink?: string;
+  href?: string;
   showMapText?: string;
 }
 
@@ -18,7 +21,7 @@ const VideoBanner: React.FC<BannerProps> = ({
   title,
   subtitle,
   buttonText,
-  buttonLink,
+  href,
   showMapText,
 }) => {
   const hasContent = title || subtitle || buttonText || showMapText;
@@ -50,7 +53,7 @@ const VideoBanner: React.FC<BannerProps> = ({
 
       {/* Center Content */}
       {hasContent && (
-        <div className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center text-white px-6">
+        <div className="absolute inset-0 z-20 flex flex-col gap-6 items-center justify-center text-center text-white px-6">
           {title && (
             <h1 className="text-3xl md:text-5xl font-semibold">{title}</h1>
           )}
@@ -59,17 +62,20 @@ const VideoBanner: React.FC<BannerProps> = ({
             <p className="mt-3 text-sm md:text-lg opacity-90">{subtitle}</p>
           )}
 
-          {buttonText && buttonLink && (
-            <a
-              href={buttonLink}
-              className="mt-6 bg-white text-primary px-6 py-3 rounded-full text-sm font-medium hover:opacity-90 transition"
-            >
-              {buttonText}
-            </a>
-          )}
+          {buttonText && <PopUpFormBtn cta={buttonText} />}
 
           {showMapText && (
-            <p className="mt-4 text-sm opacity-80">{showMapText}</p>
+            <Link
+              target="_blank"
+              rel="noopener noreferrer"
+              href={href ?? "#"}
+              className="mt-4 text-sm opacity-80 flex items-center"
+            >
+              <span>
+                <FillLocationIcon />
+              </span>{" "}
+              {showMapText ?? ""}
+            </Link>
           )}
         </div>
       )}

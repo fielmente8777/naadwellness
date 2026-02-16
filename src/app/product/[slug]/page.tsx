@@ -8,6 +8,7 @@ import Link from "next/link";
 import { BackIcon } from "@/utils/PageIcons";
 import Faq from "@/components/sectionComponants/Faq";
 import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
+import ImageThumbSlider from "@/components/sliders/ImageThumbSlider";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -59,10 +60,17 @@ const page = async (props: Params) => {
       <SectionWithContainer sectionClassName="bg-white">
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
           <div className="flex flex-col gap-6 md:gap-10">
-            <Link href="/experiences-at-naad/" className="text-sm text-dark font-medium flex items-center ">
-            <BackIcon/> Back to our offerings
+            <Link
+              href="/experiences-at-naad/"
+              className="text-sm text-dark font-medium flex items-center "
+            >
+              <BackIcon /> Back to our offerings
             </Link>
-            <SectionHeading title={pageProps.title} level={1}  titleClassName="underline underline-offset-4 font-medium! md:text-4xl!" />
+            <SectionHeading
+              title={pageProps.title}
+              level={1}
+              titleClassName="underline underline-offset-4 font-medium! md:text-4xl!"
+            />
             {pageProps?.description?.map((paragraph, index) => (
               <p key={index} className="text-dark">
                 {paragraph}
@@ -102,9 +110,11 @@ const page = async (props: Params) => {
                 </ul>
               </div>
             )}
-            {pageProps?.includes && <Includes {...pageProps.includes} cta={pageProps.cta} />}
-           
+            {pageProps?.includes && (
+              <Includes {...pageProps.includes} cta={pageProps.cta} />
+            )}
           </div>
+          {pageProps.image && <ImageThumbSlider image={pageProps.image} />}
         </div>
       </SectionWithContainer>
       <WebSiteTestimonial />

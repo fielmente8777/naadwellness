@@ -1,9 +1,8 @@
-"use client";
 import Image from "next/image";
-import Section from "./Section";
-import Container from "./Container";
 import Link from "next/link";
-import { useWebContext } from "@/context-api/WebContext";
+import PopUpFormBtn from "../buttons/PopUpFormBtn";
+import Container from "./Container";
+import Section from "./Section";
 
 interface FindYouProps {
   src: string;
@@ -16,7 +15,6 @@ interface FindYouProps {
 }
 
 const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
-  const { setIsOpenPopUpForm } = useWebContext();
   return (
     <Section className="bg-white">
       <div className="w-full md:aspect-[4/1.5] aspect-square relative">
@@ -39,13 +37,7 @@ const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
                 </li>
               ))}
             </ul>
-            <button
-              onClick={() => setIsOpenPopUpForm(true)}
-              className="text-primary border flex items-center gap-2 px-5 py-3 rounded-full bg-white active:scale-95 transition-all duration-300 ease-in-out hover:shadow-lg mx-auto"
-            >
-              {cta}
-              <ArrowIcon />
-            </button>
+            <PopUpFormBtn cta={cta} />
           </Container>
         </div>
       </div>
@@ -54,20 +46,3 @@ const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
 };
 
 export default FindYou;
-
-export const ArrowIcon = () => (
-  <svg
-    width={16}
-    height={16}
-    viewBox="0 0 16 16"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M9 3L14 8M14 8L9 13M14 8H2"
-      stroke="black"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-  </svg>
-);

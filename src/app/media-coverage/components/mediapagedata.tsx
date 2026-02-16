@@ -64,10 +64,26 @@ export const mediaCoveragePageData = {
 
   influencerCoveragae: {
     title: "Influencer Coveragae",
-    images: [
+    items: [
       {
-        src: "/media/national-geographic.png",
-        alt: "",
+        title: "Wellness Space 1",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2025/12/test-05.png",
+      },
+      {
+        title: "Wellness Space 2",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2025/12/test-02.png",
+      },
+      {
+        title: "Wellness Space 3",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2025/12/test-06.png",
+      },
+      {
+        title: "Wellness Space 4",
+        image:
+          "https://naadwellness.com/wp-content/uploads/2025/12/test-03.png",
       },
     ],
   },

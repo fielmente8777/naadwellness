@@ -1,6 +1,4 @@
-import { Section } from "@/components/sectionComponants";
-import CommonSlider from "@/components/sliders/CommonSlider2";
-import React from "react";
+import CommonSlider2 from "@/components/sliders/CommonSlider2";
 
 interface GallerySectionProps {
   galleryData: {
@@ -14,16 +12,16 @@ interface GallerySectionProps {
 
 const GallerySection = ({ galleryData }: GallerySectionProps) => {
   return (
-    <Section>
+    <>
       {galleryData.map((section, index) => (
-        <CommonSlider
+        <CommonSlider2
           key={index}
           title={section.title}
           items={section.items}
           index={index}
         />
       ))}
-    </Section>
+    </>
   );
 };
 
