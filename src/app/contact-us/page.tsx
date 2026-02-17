@@ -11,7 +11,7 @@ export default function ContactUsPage() {
       <section className="relative py-16 bg-background2 overflow-hidden">
         {/* Background Watermark */}
         <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
-          <div className="w-[600px] h-[600px] rounded-full border-[60px] border-primary" />
+          <div className="w-150 h-[600px] rounded-full border-[60px] border-primary" />
         </div>
 
         <Container className="relative grid md:grid-cols-2 gap-10">
