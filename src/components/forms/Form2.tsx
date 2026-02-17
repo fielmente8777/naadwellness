@@ -1,18 +1,16 @@
 "use client";
 import { landingPageData } from "@/app/landing-page/components/landingPageData";
-import { getDateInputLimits } from "@/hooks/getDateInputLimits";
 import useClickOutside from "@/hooks/useClickOutside";
 import { contact, countries } from "@/utils/constent";
 import {
   ArrowUpIcons,
-  UserIcon,
+  DropDownIcon,
   FillMail,
   FillPhoneIcon,
-  DropDownIcon,
+  UserIcon,
 } from "@/utils/icons";
 import axios from "axios";
 import { ChangeEvent, useRef, useState } from "react";
-import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
 
 interface formProps {
@@ -32,9 +30,7 @@ const Form2: React.FC<formProps> = ({
   const [isVillaDropdownOpen, setIsVillaDropdownOpen] = useState(false);
   const formRef = useRef<HTMLFormElement | null>(null);
   const [countryCode, setCountryCode] = useState("+91");
-  const { min } = getDateInputLimits({
-    showPast: false,
-  });
+  
 
   const villaDropDownRef = useRef<HTMLDivElement | null>(null);
 

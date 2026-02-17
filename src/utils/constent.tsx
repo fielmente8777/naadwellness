@@ -13,7 +13,8 @@ export const contact = {
     linkedin: "https://in.linkedin.com/company/naadwellness",
   },
   WhatsappCta: `https://wa.me/+918222959646?text=${enCodeText}`,
-  formDomain: "naadwellness",
+  // formDomain: "naadwellness",
+  formDomain: "sumittest11157821",
 };
 
 interface data_Type {
