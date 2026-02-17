@@ -10,7 +10,6 @@ interface BookingFormProps {
   onSuccess?: () => void;
 }
 
-// Custom calendar icon component
 const CalendarIcon = () => (
   <svg
     width="20"
