@@ -14,7 +14,9 @@ const LandingNavbar = () => {
 
         <div className="md:block hidden">
           <LinkButton
-            href="/"
+            href={contact.WhatsappCta}
+            target="_blank"
+            rel="noopener noreferrer"
             label="Book Now"
             className="bg-white text-primary rounded-full"
           />
