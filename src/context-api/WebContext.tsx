@@ -6,6 +6,7 @@ interface WebContextProps {
   imageArray: string[];
   isOpenPillarPopup: boolean;
   isOpenPopUpForm: boolean;
+  isOpenPopUpForm2: boolean;
   isOpenImagePopup: boolean;
   pillarPopupData: { title: string; description: string };
   setIsOpenPopUpForm: (value: boolean) => void;
@@ -14,7 +15,8 @@ interface WebContextProps {
   setImgCurrentIndex: (value: number) => void;
   setImageArray: (value: string[]) => void;
   setIsOpenImagePopup: (value: boolean) => void;
-  
+  setIsOpenPopUpForm2: (value: boolean) => void;
+
   // ✅ ADD THIS
   handleImagePopup: (index: number, imageArray: string[]) => void;
 }
@@ -26,6 +28,8 @@ export const WebContext = createContext<WebContextProps>({
   imageArray: [],
   isOpenImagePopup: false,
   pillarPopupData: { title: "", description: "" },
+  isOpenPopUpForm2: false,
+  setIsOpenPopUpForm2: () => {},
   setImgCurrentIndex: () => {},
   setIsOpenPopUpForm: () => {},
   setPillarPopupData: () => {},
@@ -49,6 +53,7 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
   const [imgCurrentIndex, setImgCurrentIndex] = useState(0);
   const [imageArray, setImageArray] = useState<string[]>([]);
   const [isOpenImagePopup, setIsOpenImagePopup] = useState(false);
+  const [isOpenPopUpForm2, setIsOpenPopUpForm2] = useState(false);
 
   // image popup handler
   const handleImagePopup = (index: number, imageArray: string[]) => {
@@ -58,6 +63,8 @@ export const WebProvider: React.FC<WebProviderProps> = ({ children }) => {
   };
 
   const value = {
+    isOpenPopUpForm2,
+    setIsOpenPopUpForm2,
     imageArray,
     setImageArray,
     imgCurrentIndex,

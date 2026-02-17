@@ -5,13 +5,13 @@ import React from "react";
 
 const page = () => {
   return (
-    <Section className="relative bg-orange-50">
+    <Section className="relative background">
       <Container className="relative">
-        <div className="max-w-xl mx-auto">
+        <div className="max-w-3xl mx-auto">
           <BookingForm />
         </div>
 
-        <div className="absolute left-1/2 -translate-1/2 top-1/2 max-w-[400px] w-full h-full">
+        <div className="absolute left-1/2 -translate-1/2 top-1/2 max-w-100 w-full h-full z-[-1] opacity-50">
           <div className="relative w-full h-full">
             <Image
               src={"/watermark.png"}
