@@ -1,5 +1,5 @@
+"use client";
 import { usePathname } from "next/navigation";
-import LandingNavbar from "./LandingNavbar";
 import WebSiteNavbar from "./WebSiteNavbar";
 
 const NavBar = () => {
@@ -8,7 +8,7 @@ const NavBar = () => {
     case "/thank-you/":
       return null;
     case "/landing-page/":
-      return <LandingNavbar />;
+      return null;
     default:
       return <WebSiteNavbar />;
   }

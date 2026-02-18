@@ -11,7 +11,7 @@ const LandingAbout: React.FC<LandingAboutProps> = ({ title, description }) => {
       sectionClassName="bg-background"
       containerClassName="grid md:grid-cols-2 grid-cols-1 md:gap-4 gap-10"
     >
-      <SectionHeading title={title} />
+      <SectionHeading title={title} fontPrimary />
       <p
         className="text-light"
         dangerouslySetInnerHTML={{ __html: description }}

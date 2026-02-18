@@ -30,8 +30,9 @@ export interface TeamType {
     name: string;
     role: string;
     src: string;
+    description?: string;
   }[];
-  cta: {
+  cta?: {
     label: string;
     href: string;
   };
@@ -63,4 +64,52 @@ export interface packagesNaadType {
     };
     packageType: string;
   }[];
+}
+
+export interface PillarsType {
+  title: string;
+  src: string;
+  pillars: {
+    title: string;
+    subtitle: string;
+    description: string;
+    cta: string;
+    src: string;
+    popUpData: {
+      title: string;
+      description: string;
+    };
+  }[];
+}
+
+export interface OffersGridProps {
+  offers: {
+    images: string[];
+    category: string;
+    show: boolean;
+    packageLabel: string;
+    title: string;
+    description: string;
+    includesTitle: string;
+    includes: string[];
+    cta: {
+      label: string;
+      href: string;
+    };
+    footerNotes: string[];
+  }[];
+}
+
+export interface BlogType {
+  slug: string;
+  metaData: {
+    title: string;
+    description: string;
+    keyWords: string;
+  };
+  title: string;
+  publishedAt: string;
+  author: string;
+  image: string;
+  content: string;
 }

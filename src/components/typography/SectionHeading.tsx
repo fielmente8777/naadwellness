@@ -18,6 +18,7 @@ interface SectionHeadingDescProps {
   subTitleClassName?: string;
   line?: boolean;
   logo?: boolean;
+  fontPrimary?: boolean;
 }
 
 const SectionHeading: React.FC<SectionHeadingDescProps> = ({
@@ -35,14 +36,13 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
   logo = false,
   level,
   subLevel,
+  fontPrimary = false,
 }) => {
   const titleLevel = level ?? 2;
   const subTitleLevel = subLevel ?? Math.min(titleLevel + 1, 6);
 
   return (
-    <div
-      className={`flex flex-col gap-2 line ${wrapperClassName}`}
-    >
+    <div className={`flex flex-col gap-2 line ${wrapperClassName}`}>
       {logo && (
         <div className="flex justify-center">
           <Image src={"/logo3.png"} alt="logo" width={130} height={130} />
@@ -64,7 +64,7 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
               smTextCenter ? "max-md:text-center" : ""
             } ${
               titleColor ? `text-${titleColor}` : "text-primary"
-            } md:text-5xl/tight text-3xl font-semibold primary-font `}
+            } md:text-5xl/tight text-2xl font-semibold ${fontPrimary ? "primary-font" : "secondary-font"}`}
           />
         )}
 
@@ -82,7 +82,7 @@ const SectionHeading: React.FC<SectionHeadingDescProps> = ({
       {subTitle && (
         <Headings
           level={subTitleLevel}
-          className={`text-[1.063rem] uppercase primary-font  ${subTitleClassName} ${subTitleColor ? `text-${subTitleColor}` : "text-primary"} ${
+          className={`text-[1.063rem] uppercase ${fontPrimary ? "primary-font" : "secondary-font"} ${subTitleClassName} ${subTitleColor ? `text-${subTitleColor}` : "text-primary"} ${
             mdTextCenter ? "md:text-center" : ""
           } ${textCenter ? "text-center mx-auto" : ""} ${
             smTextCenter ? "max-md:text-center" : ""

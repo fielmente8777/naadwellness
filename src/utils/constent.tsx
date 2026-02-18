@@ -6,14 +6,15 @@ export const contact = {
   email: "namaste@naadwellness.com",
   phone: ["+91 12460 30400", "+91 82229 59646","+91 97003 76000"],
   address: "Naad Marg, Ansal Sushant City, Sector 62, Kundli, Delhi NCR 131028, India",
-  addressLink: "",
+  addressLink: "https://maps.app.goo.gl/wHAAjT7joffNqRC87",
   socialMedia: {
-    facebook: "https://www.facebook.com/",
-    instagram: "https://instagram.com/",
-    linkedin: "https://www.linkedin.com/",
+    facebook: "https://www.facebook.com/NaadWellness/",
+    instagram: "https://www.instagram.com/naad_wellness/",
+    linkedin: "https://in.linkedin.com/company/naadwellness",
   },
   WhatsappCta: `https://wa.me/+919700376000?text=${enCodeText}`,
   formDomain: "naadwellness",
+  // formDomain: "sumittest11157821", //for testing
 };
 
 interface data_Type {

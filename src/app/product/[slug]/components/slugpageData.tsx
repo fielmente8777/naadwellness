@@ -1,0 +1,1171 @@
+export const SlugPageData = [
+  {
+    slug: "the-naad-experience",
+    metaData: {
+      title: "The Naad Experience",
+      description: "",
+      keyWords: "",
+    },
+    title: "The Naad Experience",
+    description: [
+      "The Naad Experience invites you to embrace a vibrant, fulfilling life at our wellness retreat near Delhi. Rooted in Ayurveda, yoga, and meditation, it blends holistic healing and healthy lifestyle practices into your daily routine, fostering physical wellness, mental well-being, spiritual awakening, and emotional healing through personalized wellness programs.",
+    ],
+    image: [
+      "/experiences-at-naad/02-1.jpg",
+      "/experiences-at-naad/NE-2.jpg",
+      "/experiences-at-naad/naad-ex.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps improve energy levels and reduce fatigue",
+        "Supports restoration of a healthy daily routine",
+        "Reduces early stress and physical tiredness",
+        "Improves concentration, calmness, and emotional balance",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Yoga & Meditation",
+        "Fitness & activity access",
+        "Healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "punarnava",
+    metaData: {
+      title: "Punarnava",
+      description: "",
+      keyWords: "",
+    },
+    title: "Punarnava",
+    description: [
+      "Punarnava, offered at our wellness retreat near Delhi, enhances metabolism by gently cleansing the body of metabolic waste while delivering deep nourishment to the skin. Experience holistic healing and renewed vitality with Punarnava, feeling refreshed, rejuvenated, and alive as Ayurveda restores your health and well-being.",
+    ],
+    image: [
+      "/experiences-at-naad/salt-cave-1.jpg",
+      "/experiences-at-naad/punr.jpg",
+      "/experiences-at-naad/Rectangle-22485.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Individual wellness consultation for personalized care",
+        "Body composition analysis for better health awareness",
+        "Daily fitness and leisure activities to support overall well-being",
+        "Customized wellness cuisine supporting balance and nourishment",
+        "Yogic Kriya as per the doctor’s advice",
+        "Extended stay options for deeper wellness outcomes",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Personalized lifestyle and routine guidance",
+        "Energy-enhancing wellness practices",
+        "Immune-strengthening therapies",
+        "Mindfulness and mental clarity support",
+        "Vitality and vigor enhancement",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "de-stress-at-naad",
+    metaData: {
+      title: "De-Stress at Naad",
+      description: "",
+      keyWords: "",
+    },
+    title: "De-Stress at Naad",
+    description: [
+      "Stress, a common lifestyle challenge, often arises from environmental factors, work pressures, psychological strain, and a hectic daily routine. De-Stress at Naad, a program at our wellness retreat near Delhi, focuses on restoring health, energy, and balance to your body, mind, and spirit through holistic healing, promoting mental well-being and spiritual harmony.",
+    ],
+    images: [
+      "/experiences-at-naad/destress.jpg",
+      "/experiences-at-naad/02-1.jpg",
+      "/experiences-at-naad/res-2.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Individual wellness consultation for personalized care",
+        "Body composition analysis for better health awareness",
+        "Daily fitness and leisure activities to support overall well-being",
+        "Customized wellness cuisine supporting balance and nourishment",
+        "Yogic Kriya as per the doctor’s advice",
+        "Extended stay options for deeper wellness outcomes",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Stress, anxiety, and fatigue relief therapies",
+        "Headache and migraine management",
+        "Energy restoration practices",
+        "Emotional balance and well-being support",
+        "Healthy stress-management habit building",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "detox-at-naad",
+    metaData: {
+      title: "Detox at Naad",
+      description: "",
+      keyWords: "",
+    },
+    title: "Detox at Naad",
+    description: [
+      "Unhealthy environments, poor food choices, and lifestyle habits often lead to toxin buildup in the body. The Detox package at Naad, a wellness retreat near Delhi, is thoughtfully designed to cleanse the mind, body, and soul. Enjoy personalized therapies, holistic healing treatments, and wellness activities for renewed health and well-being.",
+    ],
+    image: [
+      "/experiences-at-naad/No-p.jpg",
+      "/experiences-at-naad/5-3.jpg",
+      "/experiences-at-naad/DETOX-AT-NAAD-1-1.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Individual wellness consultation for personalized care",
+        "Body composition analysis for better health awareness",
+        "Daily fitness and leisure activities to support overall well-being",
+        "Customized wellness cuisine supporting balance and nourishment",
+        "Yogic Kriya as per the doctor’s advice",
+        "Extended stay options for deeper wellness outcomes",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body and mind stress-relief therapies",
+        "Deep cleansing detox treatments",
+        "Vitality restoration practices",
+        "Immune-strengthening activities",
+        "Overall health and positivity support",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "the-india-experience-an-ayurvedic-journey",
+    metaData: {
+      title: "The India Experience: An Ayurvedic Journey",
+      description: "",
+      keyWords: "",
+    },
+    title: "The India Experience: An Ayurvedic Journey",
+    description: [
+      "The India Experience at our wellness retreat near Delhi guides you through ancient Vedic healing practices to restore balance to your senses. How we engage taste, sight, smell, touch, and hearing shapes our health and well-being. This personalized journey tunes your senses, fostering positivity through Dosha-specific Ayurvedic treatments and diets tailored to your unique needs.",
+    ],
+    image: [
+      "/experiences-at-naad/India-expereince.jpg",
+      "/experiences-at-naad/THE-INDIA-EXPERIENCE-AN-AYURVEDIC-JOURNEY.jpg",
+      "/experiences-at-naad/turkish.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Individual wellness consultation for personalized care",
+        "Body composition analysis for better health awareness",
+        "Daily fitness and leisure activities to support overall well-being",
+        "Yogic Kriya guided by doctors’ advice",
+        "Customized wellness cuisine supporting balance and nourishment",
+        "Extended stay options for deeper wellness outcomes",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Holistic wellness and sensory balance practices",
+        "Immunity-strengthening therapies",
+        "Longevity and preventive wellness support",
+        "Vitality and vigor enhancement",
+        "Long-term health-focused programs",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "nikhaar-by-naad",
+    metaData: {
+      title: "Nikhaar by Naad",
+      description: "",
+      keyWords: "",
+    },
+    title: "Nikhaar by Naad",
+    description: [
+      "Nikhaar by Naad is a one-of-a-kind program at our wellness retreat near Delhi, thoughtfully curated to deliver a deeply holistic well-being experience. It brings together skincare, hair care, and a comprehensive detox program, supporting inner healing while enhancing natural radiance through personalized wellness therapies.",
+    ],
+    image: [
+      "/experiences-at-naad/nikhar_by_naad.jpg",
+      "/experiences-at-naad/1-21.jpg",
+      "/experiences-at-naad/Turkish-Nikhaar.jpg",
+    ],
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Enhances natural skin radiance and clarity",
+        "Improves circulation and tissue nourishment",
+        "Reduces stress-related skin imbalances",
+        "Revitalises hair and skin health from within",
+        "Promotes lasting beauty through holistic wellbeing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Yoga & Meditation",
+        "Fitness & activity access",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  // ---------------- Medical Packages ----------------
+  {
+    slug: "musculoskeletal-pain-flexibility-management-program",
+    metaData: {
+      title: "Musculoskeletal Pain & Flexibility Management Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Musculoskeletal Pain & Flexibility Management Program",
+    description: [
+      "This program supports individuals experiencing joint discomfort, stiffness, or reduced range of motion due to aging, inflammation, posture habits, or past injuries. It nurtures the body through gentle routines that support smoother movement and improved joint comfort.",
+    ],
+    image: [
+      "/experiences-at-naad/M1-rotated.jpg",
+      "/experiences-at-naad/1-9.jpg",
+      "/experiences-at-naad/Musculo-rotated.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Osteoarthritis",
+        "Rheumatoid arthritis",
+        "Gout-related arthritis",
+        "Degenerative joint disease",
+        "Post-injury stiffness",
+        "Chronic joint inflammation",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps reduce joint pain, stiffness, and body aches",
+        "Improves flexibility and ease of movement",
+        "Supports better joint lubrication and comfort",
+        "Helps reduce swelling and long-term inflammation",
+        "Makes daily activities like walking, bending, and climbing stairs easier",
+        "Supports recovery after injury and reduces movement-related discomfort",
+        "Helps improve posture and balance",
+        "Promotes long-term joint health and overall physical comfort",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Joint and arthritis care programs",
+        "Support for inflammatory and degenerative conditions",
+        "Post-injury stiffness and pain relief",
+        "Mobility improvement therapies",
+        "Long-term joint health support",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "diabetes-metabolic-regulation-program",
+    metaData: {
+      title: "Diabetes & Metabolic Regulation Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Diabetes & Metabolic Regulation Program",
+    description: [
+      "This program supports those living with fluctuating blood sugar levels, early metabolic imbalance, or lifestyle linked glucose challenges.",
+    ],
+    image: [
+      "/experiences-at-naad/2-3.png",
+      "/experiences-at-naad/4-7.jpg",
+      "/experiences-at-naad/3-7.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Type 2 diabetes",
+        "Prediabetes",
+        "High HbA1c",
+        "Insulin resistance",
+        "Metabolic syndrome",
+        "Obesity-linked glucose imbalance",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps control and stabilize blood sugar levels",
+        "Supports better insulin function and glucose metabolism",
+        "Helps reduce fatigue, excessive hunger, and sugar cravings",
+        "Helps improve digestion and metabolism",
+        "Encourages better energy levels and daily stamina",
+        "Supports long-term metabolic balance and overall wellbeing",
+        "Helps reduce the risk of diabetes-related complications through lifestyle correction",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Ayurvedic medicines (if required)",
+        "Internal Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "cholesterol-management-program",
+    metaData: {
+      title: "Cholesterol Management Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Cholesterol Management Program",
+    description: [
+      "This program is designed for individuals wishing to improve cholesterol patterns and overall lipid metabolism through balanced, natural methods.",
+    ],
+    image: [
+      "/experiences-at-naad/2-2.png",
+      "/experiences-at-naad/cholesterol.jpg",
+      "/experiences-at-naad/1-2.png",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "High LDL",
+        "High triglycerides",
+        "Low HDL",
+        "Lipid metabolism imbalance",
+        "Fatty liver (lipid-related)",
+        "Family history of lipid issues",
+        "Cholesterol-associated risks",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps reduce bad cholesterol (LDL) and triglyceride levels",
+        "Supports an increase in good cholesterol (HDL)",
+        "Improves fat metabolism and digestion",
+        "Supports liver health and reduces fatty liver risk",
+        "Helps improve heart and blood vessel health",
+        "Supports healthy weight management",
+        "Encourages better energy levels and overall wellbeing",
+        "Helps lower long-term risks associated with high cholesterol through lifestyle correction",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "blood-pressure-stress-regulation-program",
+    metaData: {
+      title: "Blood Pressure & Stress Regulation Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Blood Pressure & Stress Regulation Program",
+    description: [
+      "Ideal for those experiencing elevated or stress-sensitive blood pressure, this program helps restore internal calm and improve daily rhythm through gentle routine refinement and a tranquil environment.",
+    ],
+    image: [
+      "/experiences-at-naad/4-1.png",
+      "/experiences-at-naad/3-1.png",
+      "/experiences-at-naad/bp-22.webp",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Essential hypertension",
+        "Prehypertension",
+        "Lifestyle-related BP elevation",
+        "Stress-induced BP imbalance",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps lower and stabilize blood pressure naturally",
+        "Calms the mind and reduces stress and anxiety",
+        "Supports better sleep and mental relaxation",
+        "Improves heart and blood vessel health",
+        "Helps regulate daily routine and body rhythm",
+        "Reduces stress-related symptoms like headache, restlessness, and fatigue",
+        "Supports overall emotional balance and wellbeing",
+        "Encourages long-term blood pressure control through lifestyle improvement",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Ayurveda & Naturopathy treatments",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "migraine-headache-management-program",
+    metaData: {
+      title: "Migraine & Headache Management Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Migraine & Headache Management Program",
+    description: [
+      "Crafted for individuals who experience recurring migraines, tension headaches, or sensory-triggered discomfort, this program supports the release of tension and promotes a calmer, clearer headspace.",
+    ],
+    image: [
+      "/experiences-at-naad/2-11.jpg",
+      "/experiences-at-naad/migrane-1.jpg",
+      "/experiences-at-naad/Rectangle-22491.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Migraine (with/without aura)",
+        "Chronic headaches",
+        "Tension headaches",
+        "Postural headaches",
+        "Stress-induced headaches",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps reduce the frequency and intensity of migraines and headaches",
+        "Relieves head, neck, and shoulder tension",
+        "Helps calm the nervous system and reduce stress",
+        "Improves sleep quality and mental relaxation",
+        "Helps improve focus, clarity, and day-to-day comfort",
+        "Promotes long-term headache control through lifestyle balance",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatment",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "respiratory-function-enhancement-program",
+    metaData: {
+      title: "Respiratory Function Enhancement Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Respiratory Function Enhancement Program",
+    description: [
+      "Designed for individuals with respiratory sensitivity, allergies, or reduced breath capacity, this program enhances breath clarity and lung strength through mindful routines and nourishing environments.",
+    ],
+    image: [
+      "/experiences-at-naad/3-15-rotated.jpg",
+      "/experiences-at-naad/res.jpg",
+      "/experiences-at-naad/yoga1.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Allergic rhinitis",
+        "Sinus-related breathing difficulty",
+        "Post-viral airway sensitivity",
+        "Pollution related respiratory issues",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps improve breathing comfort and airflow",
+        "Reduces nasal blockage, sinus congestion, and allergies",
+        "Supports better lung strength and breathing capacity",
+        "Helps reduce cough, irritation, and airway sensitivity",
+        "Improves oxygen intake, supporting better energy levels",
+        "Helps the body adapt better to pollution and environmental triggers",
+        "Promotes relaxation and calmer breathing patterns",
+        "Supports long-term respiratory health and overall wellbeing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "spine-health-management-program",
+    metaData: {
+      title: "Spine Health Management Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Spine Health Management Program",
+    description: [
+      "This program supports those dealing with cervical, lumbar, or postural discomfort by improving alignment, reducing pressure, and enhancing spinal stability.",
+    ],
+    image: [
+      "/experiences-at-naad/1-16-rotated.jpg",
+      "/experiences-at-naad/4-16.jpg",
+      "/experiences-at-naad/s3.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Cervical spondylosis",
+        "Lumbar spondylosis",
+        "Slip disc (non-surgical)",
+        "Sciatica (supportive)",
+        "Postural back pain",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps reduce neck, back, and lower back pain",
+        "Relieves stiffness and pressure along the spine",
+        "Improves posture and spinal alignment",
+        "Strengthens muscles that support the spine",
+        "Helps reduce nerve-related discomfort like tingling or radiating pain",
+        "Improves flexibility and ease of movement",
+        "Makes sitting, standing, and daily activities more comfortable",
+        "Supports long-term spine health and mobility",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "sports-injury-mobility-support-program",
+    metaData: {
+      title: "Sports Injury & Mobility Support Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Sports Injury & Mobility Support Program",
+    description: [
+      "This program encourages balanced recovery from overuse, strain, or mobility restriction, helping restore smoother movement and functional ease.",
+    ],
+    image: [
+      "/experiences-at-naad/4-17.jpg",
+      "/experiences-at-naad/2-18.jpg",
+      "/experiences-at-naad/Sports-injury-1.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Muscle strain",
+        "Joint discomfort",
+        "Overuse injuries",
+        "Reduced mobility",
+        "Performance fatigue",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps relieve muscle strain and soreness",
+        "Supports faster recovery from injuries",
+        "Improves joint movement and flexibility",
+        "Restores strength and coordination",
+        "Reduces stiffness and fatigue",
+        "Helps prevent repeat injuries",
+        "Supports safe return to physical activity",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "womens-health-hormonal-balance-program",
+    metaData: {
+      title: "Women’s Health & Hormonal Balance Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Women’s Health & Hormonal Balance Program",
+    description: [
+      "A comprehensive wellness program thoughtfully designed to support women through key hormonal phases including menstrual irregularities, premenopausal transitions, and menopausal changes. This program focuses on restoring hormonal harmony, enhancing vitality, and promoting a sense of emotional and physical balance. It is ideal for women experiencing cycle disturbances, metabolic shifts, or stress-related hormonal fluctuations.",
+    ],
+    image: [
+      "/experiences-at-naad/salt-cave-1-1.jpg",
+      "/experiences-at-naad/book-reading-.jpg",
+      "/experiences-at-naad/WOMEN_HEALTH.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Hormonal imbalance",
+        "PCOS-related symptoms",
+        "Irregular or painful menstrual cycles",
+        "Premenopausal transitions",
+        "Menopausal symptoms and discomfort",
+        "Hormone-related metabolic challenges",
+        "Stress-induced endocrine imbalance",
+        "Mood variability linked to hormonal shifts",
+        "Cycle-related fatigue and discomfort",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports hormonal balance and cycle regularity",
+        "Reduces menstrual pain and discomfort",
+        "Helps manage PCOS-related symptoms",
+        "Reduces mood swings and emotional stress",
+        "Supports premenopausal and menopausal comfort",
+        "Improves energy and metabolism",
+        "Promotes overall women’s wellbeing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Internal Ayurvedic medicines (if required)",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "weight-management-lifestyle-improvement-program",
+    metaData: {
+      title: "Weight Management & Lifestyle Improvement Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Weight Management & Lifestyle Improvement Program",
+    description: [
+      "This program promotes mindful, long-term weight balance by supporting metabolic health, emotional clarity, and sustainable lifestyle patterns.",
+    ],
+    image: [
+      "/experiences-at-naad/weight.jpg",
+      "/experiences-at-naad/1-19.jpg",
+      "/experiences-at-naad/weight-2.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Overweight / obesity",
+        "Slow metabolism",
+        "PCOS-related weight challenges",
+        "Fatty liver (lifestyle-related)",
+        "Hormonal imbalance",
+        "Metabolic syndrome",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports gradual and healthy weight loss",
+        "Improves metabolism and digestion",
+        "Helps control cravings and emotional eating",
+        "Supports hormonal balance",
+        "Improves energy and stamina",
+        "Encourages healthy lifestyle habits",
+        "Helps maintain long-term weight balance",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "elder-care-healthy-ageing-program",
+    metaData: {
+      title: "Elder Care & Healthy Ageing Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Elder Care & Healthy Ageing Program",
+    description: [
+      "This program supports seniors experiencing age-related changes in mobility, vitality, memory, and overall functioning. It focuses on enhancing physical strength, stability, metabolic rhythm, and emotional wellbeing for dignified and healthy ageing.",
+    ],
+    image: [
+      "/experiences-at-naad/4-8.jpg",
+      "/experiences-at-naad/3-8.jpg",
+      "/experiences-at-naad/2-7.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Age-related mobility issues",
+        "Joint stiffness and chronic pain",
+        "Osteoarthritis (age-related)",
+        "General weakness and low stamina",
+        "Ageing-related metabolic slowdown",
+        "Post-retirement lifestyle imbalance",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Improves mobility, balance, and walking comfort",
+        "Reduces joint pain and stiffness",
+        "Supports strength and stamina",
+        "Improves digestion and metabolism in ageing",
+        "Supports memory and mental clarity",
+        "Reduces fatigue and weakness",
+        "Encourages independent and active ageing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "post-stroke-healing-functional-revival-program",
+    metaData: {
+      title: "Post-Stroke Healing & Functional Revival Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Post-Stroke Healing & Functional Revival Program",
+    description: [
+      "Designed to support individuals recovering from stroke, this program focuses on improving neuromuscular coordination, stability, mobility, and daily functional capacity. It nurtures the body’s natural healing potential while reducing secondary complications.",
+    ],
+    image: [
+      "/experiences-at-naad/Post-Stroke-Healing-Functional-Revival-Program.jpg",
+      "/experiences-at-naad/1-11.jpg",
+      "/experiences-at-naad/KHOPDI.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Post-stroke muscle weakness",
+        "Partial paralysis (hemiplegia)",
+        "Impaired balance and coordination",
+        "Neuromuscular stiffness",
+        "Spasticity",
+        "Reduced cognitive clarity",
+        "Post-stroke fatigue",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports recovery of muscle strength",
+        "Improves balance and coordination",
+        "Reduces stiffness and spasticity",
+        "Supports nerve function and mobility",
+        "Improves daily functional ability",
+        "Reduces fatigue",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "surgical-recovery-restorative-wellness-program",
+    metaData: {
+      title: "Surgical Recovery & Restorative Wellness Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Surgical Recovery & Restorative Wellness Program",
+    description: [
+      "A structured restorative program created to support healing after major or minor surgery. It enhances recovery speed, reduces inflammation, improves strength, and helps the body regain stability and functional movement.",
+    ],
+    image: [
+      "/experiences-at-naad/3-19.jpg",
+      "/experiences-at-naad/Surgery-1.jpg",
+      "/experiences-at-naad/yoga-new-.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Reduced mobility after prolonged bed rest",
+        "Post-surgical weakness",
+        "Chronic postoperative stiffness",
+        "Lifestyle imbalance during recovery",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports faster post-surgical healing",
+        "Reduces pain, swelling, and stiffness",
+        "Improves strength and mobility",
+        "Supports digestion and metabolism",
+        "Improves energy and confidence",
+        "Promotes smooth and safe recovery",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "cancer-rehabilitation-immunity-support-program",
+    metaData: {
+      title: "Cancer Rehabilitation & Immunity Support Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Cancer Rehabilitation & Immunity Support Program",
+    description: [
+      "This comprehensive supportive-care program is thoughtfully designed for individuals recovering from cancer treatments such as chemotherapy, radiation, surgery, or immunotherapy. It focuses on restoring strength, uplifting emotional wellbeing, supporting digestion, and improving overall vitality. The program aims to reduce treatment-related side effects through deeply nurturing, non-invasive holistic care.",
+    ],
+    image: [
+      "/experiences-at-naad/Cancer-2-1.jpg",
+      "/experiences-at-naad/2-1.png",
+      "/experiences-at-naad/3-2.png",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Post-chemotherapy weakness & fatigue",
+        "Post-radiation inflammation & stiffness",
+        "Cancer-related nutritional depletion",
+        "Low immunity & recurrent infections",
+        "Neuropathy or nerve sensitivity from treatments",
+        "Sleep disturbances & treatment-related anxiety",
+        "Digestive disturbances (nausea, constipation, loss of appetite)",
+        "Post-cancer metabolic imbalance",
+        "Muscle wasting & reduced mobility",
+        "Emotional stress during survivorship phase",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports immunity and vitality",
+        "Reduces fatigue, weakness, and body pain",
+        "Improves digestion and appetite",
+        "Supports sleep and emotional wellbeing",
+        "Helps ease transition into normal life",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "pre-pregnancy-post-delivery-wellness-support-program",
+    metaData: {
+      title: "Pre-Pregnancy & Post-Delivery Wellness Support Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Pre-Pregnancy & Post-Delivery Wellness Support Program",
+    description: [
+      "This nurturing and carefully curated program is designed to support women during two crucial reproductive phases, pre-conception and post-partum recovery. It focuses on enhancing reproductive strength, hormonal balance, mental calm, core stability, and overall vitality. For new mothers, it also supports lactation, emotional resilience, and gradual physical restoration.",
+    ],
+    image: [
+      "/experiences-at-naad/5-9.jpg",
+      "/experiences-at-naad/2-13.jpg",
+      "/experiences-at-naad/41.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Hormonal imbalance affecting conception",
+        "Irregular ovulation or menstrual cycles",
+        "Stress-related fertility challenges",
+        "Nutritional deficiency affecting reproductive health",
+        "Pre-conception metabolic imbalance",
+        "Post-delivery weakness & fatigue",
+        "Back pain & pelvic floor instability",
+        "Sleep rhythm disturbance",
+        "Mental and emotional well-being support needs",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Supports hormonal balance and fertility health",
+        "Helps regulate ovulation and menstrual cycles",
+        "Improves nutrition and body strength",
+        "Reduces stress affecting conception",
+        "Prepares the body for a healthy pregnancy",
+        "Restores strength and energy after delivery",
+        "Supports back, core, and pelvic health",
+        "Helps manage fatigue and weakness",
+        "Supports emotional balance",
+        "Encourages gradual return to normal health",
+        "Supports lactation and maternal wellbeing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Fitness & activity access",
+        "Customized healing diet",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+  {
+    slug: "gut-health-digestive-wellness-program",
+    metaData: {
+      title: "Gut Health & Digestive Wellness Program",
+      description: "",
+      keyWords: "",
+    },
+    title: "Gut Health & Digestive Wellness Program",
+    description: [
+      "This program supports individuals experiencing persistent digestive imbalances, sluggish metabolism, or gut-related discomfort. It aims to improve digestive fire (Agni), enhance nutrient absorption, calm gut inflammation, and restore a healthy Gut–Brain connection for overall wellbeing.",
+    ],
+    image: [
+      "/experiences-at-naad/Gut-Health-Digestive-Wellness-Program.jpg",
+      "/experiences-at-naad/Gut-health-1.jpg",
+      "/experiences-at-naad/4-9.jpg",
+    ],
+    medicalConditions: {
+      title: "Medical Conditions Addressed",
+      conditions: [
+        "Gastritis / GERD / Acidity",
+        "Irritable Bowel Syndrome (IBS)",
+        "Chronic constipation or loose motions",
+        "Bloating, gas, abdominal discomfort",
+        "Indigestion and poor nutrient assimilation",
+        "Anxiety, stress-related digestive issues",
+        "Food intolerance or hyperacidity",
+        "Loss of appetite / irregular food habits",
+      ],
+    },
+    benefits: {
+      title: "Benefits",
+      benefits: [
+        "Helps improve digestion and appetite",
+        "Reduces common problems like gas, bloating, acidity, and constipation",
+        "Supports better absorption of nutrients from food, giving more energy and strength",
+        "Helps improve bowel regularity and gut cleanliness",
+        "Supports better mind–gut connection, helping reduce stress-related digestive issues",
+        "Improves metabolism and helps the body process food more efficiently",
+        "Promotes overall stomach comfort, lightness, and day-to-day digestive wellbeing",
+      ],
+    },
+    includes: {
+      title: "Includes",
+      benefits: [
+        "Body composition analysis",
+        "Doctor consultation (Ayurveda & Naturopathy)",
+        "Ayurveda & Naturopathy treatments",
+        "Internal Ayurvedic medicines (if required)",
+        "Yoga & Meditation",
+        "Yogic kriyas (as advised)",
+        "Customized healing diet",
+        "Fitness & activity access",
+      ],
+    },
+    cta: {
+      label: "Book Now",
+      href: "/booking-form/",
+    },
+  },
+];

@@ -5,16 +5,6 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
 
   
-  images:{
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'naadwellness.com',
-        port: '',
-        pathname: '/**',
-      },
-    ]
-  }
 };
 
 export default nextConfig;

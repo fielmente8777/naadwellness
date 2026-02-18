@@ -8,7 +8,7 @@ const Footer = () => {
   switch (pathName) {
     case "/thank-you/":
       return null;
-    case "/":
+    case "/landing-page/":
       return <LandingFooter />;
     default:
       return <WebSiteFooter />;

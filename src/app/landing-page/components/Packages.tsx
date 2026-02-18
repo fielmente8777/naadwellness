@@ -25,7 +25,7 @@ const Packages: React.FC<packagesNaadType> = ({ title, packagesData }) => {
   return (
     <SectionWithContainer>
       <div className="flex max-md:flex-col gap-6 justify-between overflow-hidden">
-        <SectionHeading title={title} wrapperClassName="md:pb-12 pb-6" />
+        <SectionHeading title={title} wrapperClassName="md:pb-12 pb-6" fontPrimary />
         <div className="flex md:items-center gap-4 max-md:flex-col h-fit">
           {buttons.map((item, index) => (
             <button

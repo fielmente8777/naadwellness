@@ -9,7 +9,7 @@ const Rooms: React.FC<RoomsType> = ({ title, rooms, cta }) => {
   return (
     <Section className="md:space-y-10 space-y-6">
       <Container className="flex items-center justify-between">
-        <SectionHeading title={title} />
+        <SectionHeading title={title} fontPrimary />
         <div className="flex items-center gap-4">
           <button className="rooms-section-next text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">
             <SlideBtnIcon />
