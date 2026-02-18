@@ -1,21 +1,43 @@
+"use client";
+import { useState } from "react";
+
 interface AccordionProps {
   question: string;
   answer: string;
 }
 
 const Accordion: React.FC<AccordionProps> = ({ question, answer }) => {
+  const [isOpen, setIsOpen] = useState(false);
+  const [isPinned, setIsPinned] = useState(false);
+
   return (
-    <div className="group border-b border-[#EBE3E0] py-4 cursor-pointer">
-      <div className="flex justify-between items-center">
+    <div className="border-b border-[#EBE3E0] py-4 cursor-pointer">
+      <div
+        className="flex justify-between items-center"
+        onClick={() => {
+          setIsPinned((prev) => !prev);
+          setIsOpen(true);
+        }}
+        onMouseEnter={() => {
+          if (!isPinned) setIsOpen(true);
+        }}
+        onMouseLeave={() => {
+          if (!isPinned) setIsOpen(false);
+        }}
+      >
         <h3 className="text-dark text-base">{question}</h3>
-        <DropDownIcon className="transition-transform duration-300 group-hover:rotate-180" />
+        <DropDownIcon
+          className={`transition-transform duration-300 ease-in-out ${isOpen ? "rotate-0" : "rotate-180"}`}
+        />
       </div>
 
       {/* Height animation wrapper */}
-      <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500 ease-in-out">
+      <div
+        className={`grid ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"} transition-all duration-500 ease-in-out`}
+      >
         <div className="overflow-hidden">
           <p
-            className="mt-3 text-[#757575] text-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            className={`mt-3 text-[#757575] text-sm bold-color ${isOpen ? "opacity-100" : "opacity-0"} transition-opacity duration-300 ease-in-out`}
             dangerouslySetInnerHTML={{ __html: answer }}
           />
         </div>

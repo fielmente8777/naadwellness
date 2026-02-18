@@ -1,9 +1,12 @@
+import TextBanner from "@/components/Banner/TextBanner";
 import BookingForm from "@/components/forms/BookingForm";
 import { Container } from "@/components/sectionComponants";
 import { SectionHeading } from "@/components/typography";
+import { contact } from "@/utils/constent";
+import { FillLocationIcon } from "@/utils/icons";
 import { Metadata } from "next";
-import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
-
+import Link from "next/link";
+import { FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 
 export const metadata: Metadata = {
   title: "Contact Us – naad",
@@ -16,24 +19,45 @@ export const metadata: Metadata = {
     description: "",
     url: "https://naadwellness.com/contact-us/",
     siteName: "Naad Wellness",
-   
+
     images: [
       {
         url: "https://naadwellness.com/contact-us/og-image.png",
         width: 800,
         height: 600,
         alt: "Naad Wellness",
-      }
-    ]
+      },
+    ],
   },
 };
 
+const ContactUsPageData = [
+  ...contact.phone.map((phone) => ({
+    title: "Contact number",
+    href: `tel:${phone}`,
+    label: phone,
+    icon: <FiPhone />,
+  })),
+  {
+    title: "Email",
+    href: `mailto:${contact.email}`,
+    label: contact.email,
+    icon: <FiMail />,
+  },
+  {
+    title: "Address",
+    href: contact.addressLink,
+    label: contact.address,
+    icon: <FiMapPin />,
+  },
+];
+
 export default function ContactUsPage() {
   return (
-    <main className="bg-background">
-      <SectionHeading title="Contact Us" textCenter wrapperClassName="py-6" />
+    <main className="">
+      <TextBanner title="Contact Us" />
 
-      <section className="relative py-16 bg-background2 overflow-hidden">
+      <section className="relative py-16 overflow-hidden">
         {/* Background Watermark */}
         <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
           <div className="w-150 h-[600px] rounded-full border-[60px] border-primary" />
@@ -42,54 +66,31 @@ export default function ContactUsPage() {
         <Container className="relative grid md:grid-cols-2 gap-10">
           {/* LEFT SIDE - Contact Info */}
           <div className="bg-white/30 md:p-8 max-md:px-4 h-fit max-md:py-6 rounded-xl border border-gray-200 space-y-6 max-md:order-2">
-            {/* Phone */}
-            <div className="flex gap-4 items-start">
-              <div className="p-3 rounded-full bg-[#f3ebe7]">
-                <FiPhone className="text-primary" />
+            {ContactUsPageData.map((item, index) => (
+              <div className="flex gap-4 items-start" key={index}>
+                <div className="p-3 rounded-full bg-[#f3ebe7] text-primary">
+                  {item.icon}
+                </div>
+                <div>
+                  <p className="text-sm text-gray-500 font-medium">
+                    {item.title}
+                  </p>
+                  <Link href={item.href} className="text-dark font-medium">
+                    {item.label}
+                  </Link>
+                  {index === ContactUsPageData.length - 1 && (
+                    <Link
+                      href={contact.addressLink}
+                      className="flex items-center mt-2 gap-2 text-primary text-base underline"
+                    >
+                      <FillLocationIcon color="#7B584F" /> Show on Maps
+                    </Link>
+                  )}
+                </div>
               </div>
-              <div>
-                <p className="text-sm text-gray-500">Contact number</p>
-                <p className="font-medium">+91-124-6030400</p>
-              </div>
-            </div>
-
-            <div className="flex gap-4 items-start">
-              <div className="p-3 rounded-full bg-[#f3ebe7]">
-                <FiPhone className="text-primary" />
-              </div>
-              <div>
-                <p className="text-sm text-gray-500">Contact number</p>
-                <p className="font-medium">+91-8222959646</p>
-              </div>
-            </div>
-
-            {/* Email */}
-            <div className="flex gap-4 items-start">
-              <div className="p-3 rounded-full bg-[#f3ebe7]">
-                <FiMail className="text-primary" />
-              </div>
-              <div>
-                <p className="text-sm text-gray-500">Email</p>
-                <p className="font-medium">namaste@naadwellness.com</p>
-              </div>
-            </div>
+            ))}
 
             {/* Address */}
-            <div className="flex gap-4 items-start">
-              <div className="p-3 rounded-full bg-[#f3ebe7]">
-                <FiMapPin className="text-primary" />
-              </div>
-              <div>
-                <p className="text-sm text-gray-500">Address</p>
-                <p className="font-medium leading-relaxed">
-                  Naad Marg, Ansal Sushant City, Sector 62, Kundli, Delhi NCR
-                  131028, India
-                </p>
-                <button className="mt-3 text-primary text-sm underline">
-                  Show on Maps
-                </button>
-              </div>
-            </div>
           </div>
 
           {/* RIGHT SIDE - Booking Form */}

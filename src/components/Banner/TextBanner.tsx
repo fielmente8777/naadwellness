@@ -8,7 +8,7 @@ const TextBanner: React.FC<{
 }> = ({ title, description }) => {
   return (
     <SectionWithContainer
-      sectionClassName="bg-background2 py-4 relative"
+      sectionClassName="bg-background py-4 relative"
       containerClassName="space-y-3 md:space-y-5 max-w-3xl! "
     >
       <SectionHeading title={title} textCenter level={1} />

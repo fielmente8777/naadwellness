@@ -9,7 +9,7 @@ const MemberCard: React.FC<TeamType["members"][0]> = ({
 }) => {
   return (
     <div
-      className={`w-full relative md:aspect-[4/4.8] aspect-4/4 overflow-hidden group ${description ? "rounded-lg" : "rounded-3xl"}`}
+      className={`w-full relative md:aspect-[4/4.8] aspect-[4/5.2] overflow-hidden group ${description ? "rounded-lg" : "rounded-3xl"}`}
     >
       <Image src={src} alt={name} className={`object-cover `} fill />
       {description && (
@@ -18,7 +18,7 @@ const MemberCard: React.FC<TeamType["members"][0]> = ({
       {description && (
         <div className="absolute z-20 inset-x-8 bottom-4 flex flex-col gap-2 justify-between text-white group-hover:opacity-0 transition-all duration-700 ease-in-out">
           <p className="text-sm font-semibold uppercase">{role}</p>
-          <h3 className="text-lg md:text-3xl secondary-font">
+          <h3 className="text-3xl secondary-font">
             {name}
           </h3>
         </div>

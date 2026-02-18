@@ -50,7 +50,7 @@ const WebSiteFooter = () => {
                   <li key={suIndex}>
                     {item.href ? (
                       <Link
-                        target="_blank"
+                        target={item.href.includes("https") ? "_blank" : "_self"}
                         rel="noopener noreferrer"
                         href={item.href}
                         className="flex items-center gap-2 text-white text-base"

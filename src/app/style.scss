@@ -146,6 +146,13 @@
   // line-height: 1;
 }
 
+.bold-color {
+  strong {
+    color: var(--dark);
+    padding-inline: 2px;
+  }
+}
+
 input:focus {
   outline: none;
   box-shadow: none;
@@ -171,6 +178,7 @@ input:focus {
     z-index: 200;
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center center;
   }
 
   /* Desktop vertical lines */
@@ -196,16 +204,16 @@ input:focus {
     &::before {
       background-image: url("/home-page/divide2.png");
       width: 100%;
-      height: 20px;
+      height: 24px;
       left: 0;
     }
 
     &::after {
-      top: 31.8%;
+      top: 32%;
     }
 
     &::before {
-      top: 66.2%; 
+      top: 66.4%;
     }
   }
 }

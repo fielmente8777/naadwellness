@@ -87,7 +87,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
 
   return (
     <div className="relative after:content-[''] after:absolute after:inset-0 after:z-[-2] after:bg-white/40 md:p-8 max-md:px-4 max-md:py-4 rounded-xl border border-gray-200">
-      <h3 className="text-xl font-semibold mb-6 text-primary">
+      <h3 className="text-2xl font-semibold secondary-font mb-6 text-primary">
         Booking Inquiry
       </h3>
 

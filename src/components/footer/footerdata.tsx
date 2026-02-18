@@ -106,7 +106,7 @@ export const websiteFooterData: WebsiteFooterData = {
         { label: "About us", href: "/about-us" },
         { label: "Media Coverage", href: "/media-coverage" },
         { label: "Gallery", href: "/gallery" },
-        { label: "Terms & conditions", href: "/terms-and-conditions" },
+        { label: "Terms & conditions", href: "/centre-policy" },
         { label: "contact us", href: "/contact-us" },
       ],
     },

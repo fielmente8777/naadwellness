@@ -55,11 +55,11 @@ const VideoBanner: React.FC<BannerProps> = ({
       {hasContent && (
         <div className="absolute inset-0 z-20 flex flex-col gap-6 items-center justify-center text-center text-white px-6">
           {title && (
-            <h1 className="text-3xl md:text-5xl font-semibold">{title}</h1>
+            <h1 className="text-3xl md:text-6xl font-semibold secondary-font ">{title}</h1>
           )}
 
           {subtitle && (
-            <p className="mt-3 text-sm md:text-lg opacity-90">{subtitle}</p>
+            <p className="mt-3 text-sm md:text-xl">{subtitle}</p>
           )}
 
           {buttonText && <PopUpFormBtn cta={buttonText} />}
@@ -69,7 +69,7 @@ const VideoBanner: React.FC<BannerProps> = ({
               target="_blank"
               rel="noopener noreferrer"
               href={href ?? "#"}
-              className="mt-4 text-sm opacity-80 flex items-center"
+              className="mt-4 text-sm flex items-center"
             >
               <span>
                 <FillLocationIcon />

@@ -13,8 +13,11 @@ const FourPillars: React.FC<PillarsType> = ({ title, pillars, src }) => {
           <PillarsCards key={index} {...pillar} />
         ))}
       </div>
-      <div className="w-full relative aspect-[4/1.6]">
+      <div className="w-full relative md:block hidden aspect-[4/1.6]" >
         <Image src={src} alt="pillars" fill className="object-cover" />
+      </div>
+      <div className="w-full relative md:hidden aspect-[4/5.6]" >
+        <Image src="/Four-Pillars.jpg" alt="pillars" fill className="object-cover" />
       </div>
     </SectionWithContainer>
   );
