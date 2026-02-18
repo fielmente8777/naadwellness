@@ -258,11 +258,11 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
             onChange={handleChange}
             className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
           >
-            {[1, 2, 3, 4, 5].map((num) => (
-              <option key={num} value={num}>
-                {num}
-              </option>
-            ))}
+            {[...Array(10)].map((_, i) => (
+  <option key={i + 1} value={i + 1}>
+    {i + 1}
+  </option>
+))}
           </select>
         </div>
 
