@@ -79,7 +79,10 @@ export default function HealingProgrammes({ title, programmes }: Props) {
 
               {/* CTA */}
               <Link
-                href={`/product/${item.name.toLowerCase().replace(" ", "-")}`}
+                href={`/product/${item.name.toLowerCase()
+                  .trim()
+                  .replace(/[^a-z0-9]+/g, "-")
+                  .replace(/^-+|-+$/g, "")}`}
                 className="inline-flex items-center gap-2 text-sm text-[#6F4E45] mt-4 hover:underline"
               >
                 Read more →
