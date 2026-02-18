@@ -357,7 +357,7 @@ export const landingPageData = {
 
   testimonialData: {
     title: "Guest <i>Experiences</i>",
-    src: "/test.jpeg",
+    src: "/gallery/therpaies_gallery2.jpg",
     testimonials: [
       {
         text: "I came for a short detox after months of poor sleep. The doctor consultation was detailed, therapies were planned properly, and the routine helped me feel lighter within a few days.",

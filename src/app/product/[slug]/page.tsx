@@ -3,12 +3,13 @@ import { CommonData } from "@/components/sectionComponants/CommonData";
 import FindYou from "@/components/sectionComponants/FindYou";
 import { SectionHeading } from "@/components/typography";
 import Includes from "./components/Includes";
-import { SlugPageData } from "./components/slugpageData";
+// import { SlugPageData } from "./components/slugpageData";
 import Link from "next/link";
 import { BackIcon } from "@/utils/PageIcons";
 import Faq from "@/components/sectionComponants/Faq";
 import WebSiteTestimonial from "@/components/sectionComponants/WebSiteTestimonial";
 import ImageThumbSlider from "@/components/sliders/ImageThumbSlider";
+import { SlugPageData } from "./components/data";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -35,6 +36,18 @@ export async function generateMetadata({ params }: Params) {
     openGraph: {
       title: page?.metaData.title,
       description: page?.metaData.description,
+      url: `https://naadwellness.com/product/${page?.slug}/`,
+      siteName: "Naad Wellness",
+      locale: "en-US",
+      type: "website",
+      images: [
+        {
+          url: `https://naadwellness.com/product/${page?.slug}/og-image.png`,
+          width: 800,
+          height: 600,
+          alt: "Naad Wellness",
+        },
+      ],
     },
   };
 }
@@ -57,9 +70,9 @@ const page = async (props: Params) => {
 
   return (
     <main className="background">
-      <SectionWithContainer sectionClassName="bg-white">
+      <SectionWithContainer defaultPadding={false} sectionClassName="bg-white lg:py-16" containerClassName="px-0!">
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-          <div className="flex flex-col gap-6 md:gap-10">
+          <div className="flex flex-col gap-10 max-md:order-2 max-md:px-4 max-md:pb-8">
             <Link
               href="/experiences-at-naad/"
               className="text-sm text-dark font-medium flex items-center "

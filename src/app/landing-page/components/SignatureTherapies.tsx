@@ -43,7 +43,7 @@ const SignatureTherapies: React.FC<SignatureTherapiesDataType> = ({
                 />
               </div>
               <div className="w-full flex flex-col justify-center space-y-6">
-                <SectionHeading title={title} />
+                <SectionHeading title={title} fontPrimary />
                 <div className="w-12 aspect-square relative">
                   <Image
                     src={therapie.icon}

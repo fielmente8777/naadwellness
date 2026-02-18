@@ -6,6 +6,7 @@ import { BlogSlugPageData } from "./components/BlogSlugPageData";
 import BlogCard from "@/components/cards/BlogCard";
 import Link from "next/link";
 import ShareButtons from "./components/ShareButtons";
+import Image from "next/image";
 
 interface Params {
   params: Promise<{ slug: string }>;
@@ -19,29 +20,21 @@ export async function generateStaticParams() {
   }));
 }
 
-
-
 function getPrevNext(slug: string) {
   const index = BlogSlugPageData.findIndex((p) => p.slug === slug);
 
   return {
     prev: index > 0 ? BlogSlugPageData[index - 1] : null,
     next:
-      index < BlogSlugPageData.length - 1
-        ? BlogSlugPageData[index + 1]
-        : null,
+      index < BlogSlugPageData.length - 1 ? BlogSlugPageData[index + 1] : null,
   };
 }
 
-
 function getRandomPosts(currentSlug: string, count = 2) {
-  return BlogSlugPageData
-    .filter((p) => p.slug !== currentSlug)
+  return BlogSlugPageData.filter((p) => p.slug !== currentSlug)
     .sort(() => 0.5 - Math.random())
     .slice(0, count);
 }
-
-
 
 export async function generateMetadata({ params }: Params) {
   const pages = await params;
@@ -69,7 +62,6 @@ const page = async (props: Params) => {
   const { prev, next } = getPrevNext(params.slug);
   const relatedPosts = getRandomPosts(params.slug);
 
-
   if (!pageProps) {
     return (
       <main className="max_screen_width py-10">
@@ -83,7 +75,7 @@ const page = async (props: Params) => {
   return (
     <main className="background">
       <SectionWithContainer defaultPadding={false} containerClassName=" py-10">
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-6 md:gap-8">
           <SectionHeading
             title={pageProps.title}
             level={1}
@@ -93,6 +85,14 @@ const page = async (props: Params) => {
           <p className="text-dark text-center">
             {pageProps.publishedAt} | Naad Wellness
           </p>
+          <div className="w-full relative aspect-[4/2.1] max-w-5xl mx-auto overflow-hidden">
+            <Image
+              src={pageProps.image}
+              alt={pageProps.title}
+              fill
+              className="object-cover rounded-xl"
+            />
+          </div>
           <div
             className=" mt-4 blog-data"
             dangerouslySetInnerHTML={{ __html: pageProps.content }}
@@ -100,23 +100,24 @@ const page = async (props: Params) => {
         </div>
       </SectionWithContainer>
       <SectionWithContainer>
-
         <div className="flex justify-between border-t py-6 text-sm italic max_width text-[#000066] border-[#000066]">
           {prev ? (
             <Link href={`/${prev.slug}`} className="underline">
               Previous
             </Link>
-          ) : <span />}
+          ) : (
+            <span />
+          )}
 
           {next ? (
             <Link href={`/${next.slug}`} className="underline">
               Next
             </Link>
-          ) : <span />}
+          ) : (
+            <span />
+          )}
         </div>
-        <ShareButtons
-          url={`https://naadwellness.com/${params.slug}`}
-        />
+        <ShareButtons url={`https://naadwellness.com/${params.slug}`} />
         <SectionHeading title="Related Posts" textCenter />
         <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-10 max_width mt-10">
           {relatedPosts.map((post) => (

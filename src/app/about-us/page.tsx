@@ -9,6 +9,32 @@ import FindYou from "@/components/sectionComponants/FindYou";
 import Faq from "@/components/sectionComponants/Faq";
 import Journal from "../(home)/components/Journal";
 import { homePageData } from "../(home)/components/homepagedata";
+import { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "About Us - naad",
+  description: "",
+  alternates: {
+    canonical: "https://naadwellness.com/about-us/",
+  },
+  openGraph: {
+    title: "About Us - naad",
+    description: "",
+    url: "https://naadwellness.com/about-us/",
+    siteName: "Naad Wellness",
+   
+    images: [
+      {
+        url: "https://naadwellness.com/about-us/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+};
+
 
 export default function AboutUs() {
   return (

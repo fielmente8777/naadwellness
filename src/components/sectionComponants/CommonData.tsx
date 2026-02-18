@@ -88,7 +88,7 @@ export const CommonData = {
   },
 
   findYou: {
-    src: "/finds-you.jpg",
+    src: "/finds-you.png",
     title: `A sanctuary for the soul, Where stillness finds you.`,
     links: [
       {

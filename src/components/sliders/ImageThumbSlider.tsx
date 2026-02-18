@@ -16,14 +16,14 @@ const ImageThumbSlider: React.FC<ImageThumbSliderProps> = ({ image }) => {
   const [thumbsSwiper, setThumbsSwiper] = useState<SwiperType | null>(null);
   const { handleImagePopup } = useWebContext();
   return (
-    <div className="space-y-6">
+    <div className="md:space-y-6 space-y-4">
       {/* ===================== MAIN SLIDER ===================== */}
       <div className="">
         <SwiperCarousel
           data={image}
           slidesPerView={1}
           loop
-          modules={[Navigation, Thumbs]}
+          modules={[Navigation, Thumbs, Autoplay]}
           autoplay={{ delay: 2500 }}
           speed={1500}
           thumbs={{
@@ -40,7 +40,7 @@ const ImageThumbSlider: React.FC<ImageThumbSliderProps> = ({ image }) => {
                 src={src}
                 alt={src}
                 fill
-                className="object-cover rounded-lg"
+                className="object-cover md:rounded-lg"
                 onClick={() => handleImagePopup(index as number, image)}
               />
             </div>
@@ -48,7 +48,7 @@ const ImageThumbSlider: React.FC<ImageThumbSliderProps> = ({ image }) => {
         />
       </div>
       {/* ===================== THUMBS ===================== */}
-      <div className="">
+      <div className="max-md:px-4">
         <SwiperCarousel
           data={image}
           onSwiper={setThumbsSwiper}

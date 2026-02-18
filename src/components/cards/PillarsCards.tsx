@@ -17,29 +17,23 @@ const PillarsCards: React.FC<PillarsType["pillars"][0]> = ({
     setPillarPopupData(popUpData);
   };
   return (
-    <div className="grid md:grid-cols-[1fr_1.5fr] grid-cols-1 gap-10 items-center">
-      <div className="w-full md:aspect-4/5 aspect-[4/4.2] relative">
-        <Image src={src} alt={title} fill className="object-cover object-center rounded-md" />
-
-        <div className="md:block hidden absolute -right-11 w-10 h-full top-0 ">
-          <div className="w-full h-full relative">
-            <Image
-              src="/home-page/divide.png"
-              alt="quote"
-              fill
-              className="w-full h-full object-contain"
-            />
-          </div>
-        </div>
+    <div className="grid md:grid-cols-[1fr_1.5fr] grid-cols-1 md:gap-8 gap-6 items-center">
+      <div className="w-full md:aspect-4/5 aspect-[4/4.2] relative bg-pillar">
+        <Image
+          src={src}
+          alt={title}
+          fill
+          className="object-cover object-center rounded-md"
+        />
       </div>
-
-      <div className="space-y-.5 p-4">
+      
+      <div className="space-y-.5 p-3 ">
         <h3 className="text-3xl text-primary primary-font">{title}</h3>
         <p className="text-base text-primary">{subtitle}</p>
         <p className="text-base text-dark mt-2.5">{description}</p>
         <button
           onClick={openPillarPopup}
-          className="text-primary italic text-base primary-font flex items-center gap-2 mt-2.5"
+          className="text-primary font-semibold italic text-base primary-font flex items-center gap-2 mt-2.5"
         >
           {cta}{" "}
           <span>

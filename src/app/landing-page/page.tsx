@@ -8,6 +8,33 @@ import Packages from "./components/Packages";
 import Rooms from "./components/Rooms";
 import WellnessLed from "./components/WellnessLed";
 import Testimonial from "@/components/sectionComponants/Testimonial";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
+  description:
+    "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
+  alternates: {
+    canonical: "https://naadwellness.com/landing-page",
+  },
+  openGraph: {
+    title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
+    description:
+      "aad Wellness is a luxury wellness retreat near Delhi NCR offering Ayurveda, yoga, meditation and personalised healing programs for mind and body.",
+    url: "https://naadwellness.com/landing-page",
+    siteName: "Naad Wellness",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "https://naadwellness.com/landing-page/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+};
 
 export default function LandingPage() {
   return (

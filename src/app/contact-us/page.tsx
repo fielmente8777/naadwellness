@@ -1,7 +1,32 @@
 import BookingForm from "@/components/forms/BookingForm";
 import { Container } from "@/components/sectionComponants";
 import { SectionHeading } from "@/components/typography";
+import { Metadata } from "next";
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi";
+
+
+export const metadata: Metadata = {
+  title: "Contact Us – naad",
+  description: "",
+  alternates: {
+    canonical: "https://naadwellness.com/contact-us/",
+  },
+  openGraph: {
+    title: "Contact Us – naad",
+    description: "",
+    url: "https://naadwellness.com/contact-us/",
+    siteName: "Naad Wellness",
+   
+    images: [
+      {
+        url: "https://naadwellness.com/contact-us/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+};
 
 export default function ContactUsPage() {
   return (

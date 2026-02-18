@@ -1,7 +1,32 @@
 import BookingForm from "@/components/forms/BookingForm";
 import { Container, Section } from "@/components/sectionComponants";
+import { Metadata } from "next";
 import Image from "next/image";
-import React from "react";
+
+
+export const metadata: Metadata = {
+  title: "Booking Form – naad",
+  description: "",
+  alternates: {
+    canonical: "https://naadwellness.com/booking-form/",
+  },
+  openGraph: {
+    title: "Booking Form – naad",
+    description: "",
+    url: "https://naadwellness.com/booking-form/",
+    siteName: "Naad Wellness",
+   
+    images: [
+      {
+        url: "https://naadwellness.com/booking-form/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+};
+
 
 const page = () => {
   return (

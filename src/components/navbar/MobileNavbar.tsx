@@ -81,7 +81,7 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
         </div>
 
         <ul className="flex items-center gap-6 w-full">
-          {websiteFooterData?.lists[2]?.links?.slice(1).map((link, index) => (
+          {websiteFooterData?.lists[2]?.links?.slice(0).map((link, index) => (
             <li key={index}>
               {link.href && (
                 <Link

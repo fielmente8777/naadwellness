@@ -22,7 +22,7 @@ const Testimonial: React.FC<TestimonialType> = ({
       </div>
 
       <div className="md:pl-8 max-w-xl md:space-y-8 space-y-10">
-        <SectionHeading title={title} />
+        <SectionHeading title={title} fontPrimary />
         <div className="w-full relative md:aspect-4/3 aspect-square max-md:block hidden">
           <Image src={src} alt={title} fill className="object-cover" />
         </div>

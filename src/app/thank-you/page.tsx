@@ -1,6 +1,34 @@
 import LinkButton from "@/components/buttons/LinkButton";
 import { SectionWithContainer } from "@/components/sectionComponants";
+import { Metadata } from "next";
 import Image from "next/image";
+
+export const metadata: Metadata = {
+  title: "Thank you – naad",
+  description: "",
+  alternates: {
+    canonical: "https://naadwellness.com/thank-you/",
+  },
+  openGraph: {
+    title: "Thank you – naad",
+    description: "",
+    url: "https://naadwellness.com/thank-you/",
+    siteName: "Naad Wellness",
+   
+    images: [
+      {
+        url: "https://naadwellness.com/thank-you/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+  robots: {
+    index: false,
+    follow: false,
+  }
+};
 
 const page = () => {
   return (

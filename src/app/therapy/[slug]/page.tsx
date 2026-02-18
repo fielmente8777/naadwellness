@@ -33,6 +33,13 @@ export async function generateMetadata({ params }: Params) {
     openGraph: {
       title: page?.metaData.title,
       description: page?.metaData.description,
+      images: [
+        {
+          url: `https://naadwellness.com/therapy/${page?.slug}/og-image.png`,
+          width: 800,
+          height: 600,
+        },
+      ],
     },
   };
 }
@@ -55,9 +62,9 @@ const page = async (props: Params) => {
 
   return (
     <main className="background">
-      <SectionWithContainer>
+      <SectionWithContainer defaultPadding={false} sectionClassName="bg-white lg:py-16" containerClassName="px-0!">
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-          <div className="flex flex-col gap-6">
+          <div className="flex flex-col gap-10 max-md:order-2 max-md:px-4 max-md:pb-8">
             <Link
               href="/therapies/"
               className="text-sm text-dark font-medium flex items-center "
@@ -99,7 +106,7 @@ const page = async (props: Params) => {
               alt={pageProps.title}
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              className="object-cover rounded-lg"
+              className="object-cover md:rounded-lg"
             />
           </div>
         </div>

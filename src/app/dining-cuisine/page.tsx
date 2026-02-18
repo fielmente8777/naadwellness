@@ -7,6 +7,33 @@ import { diningCuisinePageData } from "./components/diningpagedata";
 import { Container, Section } from "@/components/sectionComponants";
 import Image from "next/image";
 import CommonSlider2 from "@/components/sliders/CommonSlider2";
+import { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "Dining & Cuisine – naad",
+  description: "",
+  alternates: {
+    canonical: "https://naadwellness.com/dining-cuisine/",
+  },
+  openGraph: {
+    title: "Dining & Cuisine – naad",
+    description: "",
+    url: "https://naadwellness.com/dining-cuisine/",
+    siteName: "Naad Wellness",
+   
+    images: [
+      {
+        url: "https://naadwellness.com/dining-cuisine/og-image.png",
+        width: 800,
+        height: 600,
+        alt: "Naad Wellness",
+      }
+    ]
+  },
+};
+
+
 
 export default function DiningAndCuisine() {
   
