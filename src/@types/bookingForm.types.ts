@@ -9,7 +9,8 @@ export interface BookingFormData {
   guests: string;
   healthIssue: string;
   extraInfo: string;
-  villa?: string; // For Form2
+  villa?: string; 
+  time: string;
 }
 
 export interface FormErrors {
@@ -23,11 +24,12 @@ export interface FormErrors {
   healthIssue?: string;
   extraInfo?: string;
   villa?: string;
+  time?: string;
 }
 
 export interface UseBookingFormProps {
   createdFrom: string;
   includeProgram?: boolean;
-  includeVilla?: boolean; // For Form2
+  includeVilla?: boolean; 
   onSubmitSuccess?: () => void;
 }

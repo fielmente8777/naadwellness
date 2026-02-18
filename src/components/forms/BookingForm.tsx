@@ -30,6 +30,21 @@ const CalendarIcon = () => (
   </svg>
 );
 
+const time = [
+  "9:30am – 10:30am",
+  "10:30am – 11:30am",
+  "11:30am – 12:30pm",
+  "12:30pm – 1:30pm",
+  "1:30pm – 2:30pm",
+  "2:30pm – 3:30pm",
+  "3:30pm – 4:30pm",
+  "4:30pm – 5:30pm",
+  "5:30pm – 6:30pm",
+  "6:30pm – 7:30pm",
+  "7:30pm – 8:30pm",
+  "8:30pm – 9:30pm",
+];
+
 const BookingForm = ({ onSuccess }: BookingFormProps) => {
   const { isOpenPopUpForm, setIsOpenPopUpForm } = useWebContext();
   const [startDate, setStartDate] = useState<Date | null>(null);
@@ -115,7 +130,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
               Contact Number
             </label>
             <input
-              type="text"
+              type="tel"
               placeholder="+91 - 9999999999"
               name="phone"
               value={formData.phone}
@@ -190,27 +205,50 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
           </div>
         </div>
 
-        {/* Program */}
-        <div>
-          <label className="text-xs text-dark uppercase">Program</label>
-          <select
-            name="program"
-            value={formData.program}
-            onChange={handleChange}
-            className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
-          >
-            <option value="">Select a program</option>
-            {experiencesList.map((experience) => (
-              <option key={experience.name} value={experience.name}>
-                {experience.name}
-              </option>
-            ))}
-          </select>
-          {errors.program && (
-            <p className="text-red-500 text-sm mt-1">{errors.program}</p>
-          )}
+        <div className="grid md:grid-cols-2 gap-4">
+          {/* Program */}
+          <div>
+            <label className="text-xs text-dark uppercase">Program</label>
+            <select
+              name="program"
+              value={formData.program}
+              onChange={handleChange}
+              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            >
+              <option value="">Select a program</option>
+              {experiencesList.map((experience) => (
+                <option key={experience.name} value={experience.name}>
+                  {experience.name}
+                </option>
+              ))}
+            </select>
+            {errors.program && (
+              <p className="text-red-500 text-sm mt-1">{errors.program}</p>
+            )}
+          </div>
+          {/* Preferred time to call  */}
+          <div>
+            <label className="text-xs text-dark uppercase">
+              Preferred time to call
+            </label>
+            <select
+              name="time"
+              value={formData.time}
+              onChange={handleChange}
+              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            >
+              <option value="">Select preferred time</option>
+              {time.map((t, index) => (
+                <option key={index} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+            {errors.program && (
+              <p className="text-red-500 text-sm mt-1">{errors.time}</p>
+            )}
+          </div>
         </div>
-
         {/* Guests */}
         <div>
           <label className="text-xs text-dark uppercase">No of Guests</label>

@@ -19,6 +19,7 @@ const initialFormData: BookingFormData = {
   healthIssue: "",
   extraInfo: "",
   villa: "",
+  time: "",
 };
 
 export const useUnifiedBookingForm = ({
@@ -102,9 +103,13 @@ export const useUnifiedBookingForm = ({
       newErrors.program = "Please select a program";
       isValid = false;
     }
+    if (includeProgram && !formData.time) {
+      newErrors.time = "Please select preferred time";
+      isValid = false;
+    }
 
     if (includeVilla && !formData.villa) {
-      newErrors.villa = "Please select a villa/package";
+      newErrors.villa = "Please select a package";
       isValid = false;
     }
 
@@ -167,7 +172,9 @@ export const useUnifiedBookingForm = ({
       if (formData.program)
         descriptionParts.push(`Program: ${formData.program}`);
       if (formData.villa)
-        descriptionParts.push(`Villa/Package: ${formData.villa}`);
+        descriptionParts.push(`wellness Package: ${formData.villa}`);
+      if (formData.time)
+        descriptionParts.push(`Preferred Time: ${formData.time}`);
       if (formData.guests) descriptionParts.push(`Guests: ${formData.guests}`);
       if (formData.healthIssue)
         descriptionParts.push(`Health Issue: ${formData.healthIssue}`);
