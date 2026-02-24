@@ -2,4 +2,5 @@
 User-agent: *
 Disallow:
 
+
 Sitemap: https://www.naadwellness.com/sitemap.xml
