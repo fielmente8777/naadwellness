@@ -24,10 +24,7 @@ const WebSiteFooter = () => {
             </div>
             <NewsLetter />
             {websiteFooterData.description.map((item, index) => (
-              <p
-                className="text-white text-[0.854rem]"
-                key={index}
-              >
+              <p className="text-white text-[0.854rem]" key={index}>
                 {item}
               </p>
             ))}
@@ -50,13 +47,18 @@ const WebSiteFooter = () => {
                   <li key={suIndex}>
                     {item.href ? (
                       <Link
-                        target={item.href.includes("https") ? "_blank" : "_self"}
+                        target={
+                          item.href.includes("https") ? "_blank" : "_self"
+                        }
                         rel="noopener noreferrer"
                         href={item.href}
                         className="flex items-center gap-2 text-white text-base"
                       >
                         {item.icon && (
-                          <span className="text-xl">{item.icon}</span>
+                          <span className="text-xl">
+                            {item.icon}
+                            <span className="sr-only">{item.label}</span>
+                          </span>
                         )}
                         {!item.icon && <span>{item.label}</span>}
                       </Link>

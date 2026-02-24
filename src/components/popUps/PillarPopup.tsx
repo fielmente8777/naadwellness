@@ -27,7 +27,7 @@ const PillarPopup = () => {
 
   return (
     <section
-      className={`fixed max-lg:px-4 inset-0 flex backdrop-blur-xs items-center justify-center z-50 duration-700 ease-in-out transform transition-all ${isOpenPillarPopup ? "visible opacity-100 scale-100" : "invisible opacity-0 scale-95"}`}
+      className={`fixed max-lg:px-4 inset-0 flex backdrop-blur-xs items-center justify-center z-999999 duration-700 ease-in-out transform transition-all ${isOpenPillarPopup ? "visible opacity-100 scale-100" : "invisible opacity-0 scale-95"}`}
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           setIsOpenPillarPopup(false);
@@ -43,10 +43,10 @@ const PillarPopup = () => {
         </button>
         {pillarPopupData && (
           <div className="space-y-4">
-            <h2 className="md:text-3xl text-2xl primary-font text-primary uppercase">
+            <h2 className="md:text-4xl text-2xl primary-font text-primary uppercase">
               {pillarPopupData.title}
             </h2>
-            <p className="text-base text-dark">{pillarPopupData.description}</p>
+            <p className="text-base md:text-lg text-dark">{pillarPopupData.description}</p>
           </div>
         )}
       </div>

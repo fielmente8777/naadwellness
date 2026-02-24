@@ -49,8 +49,9 @@ const NewsLetter = () => {
       <button
         type="button"
         onClick={handleNewsletter}
-        className="cursor-pointer"
+        className="cursor-pointer aspect-4/6 flex items-center justify-end"
       >
+        <span className="sr-only">Subscribe</span>
         <RightArrow />
       </button>
     </div>
