@@ -11,11 +11,13 @@ const Rooms: React.FC<RoomsType> = ({ title, rooms, cta }) => {
       <Container className="flex items-center justify-between">
         <SectionHeading title={title} fontPrimary />
         <div className="flex items-center gap-4">
-          <button className="rooms-section-next text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">
+          <button className="rooms-section-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">
             <SlideBtnIcon />
+            <span className="sr-only">Previous</span>
           </button>
-          <button className="rooms-section-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95">
+          <button className="rooms-section-next text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 ">
             <SlideBtnIcon />
+            <span className="sr-only">Next</span>
           </button>
         </div>
       </Container>

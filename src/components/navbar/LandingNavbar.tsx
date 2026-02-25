@@ -29,10 +29,8 @@ const LandingNavbar = () => {
             href={`tel:${contact.phone[0]}`}
             className="w-fit border-secondary flex items-center gap-2 text-secondary text-lg md:px-8 md:py-2 p-4 transition-all duration-300 ease-in-out hover:scale-95 rounded-full hover:shadow-lg"
           >
-            <span className="max-md:hidden">Book Now</span>
-            <span className="max-md:hidden">
-              <ArrowIcon />
-            </span>
+            <span className="sr-only">Book Now</span>
+
             <span className="md:hidden">
               <FillCallIcon size={30} />
             </span>

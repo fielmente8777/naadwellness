@@ -63,11 +63,13 @@ const SignatureTherapies: React.FC<SignatureTherapiesDataType> = ({
                     className="w-fit text-primary rounded-full"
                   />
                   <div className="flex items-center gap-4">
-                    <button className="therapies-next text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">
+                    <button className="therapies-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">
                       <SlideBtnIcon />
+                      <span className="sr-only">Previous</span>
                     </button>
-                    <button className="therapies-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95">
+                    <button className="therapies-next text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95">
                       <SlideBtnIcon />
+                      <span className="sr-only">Next</span>
                     </button>
                   </div>
                 </div>

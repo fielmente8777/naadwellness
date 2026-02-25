@@ -36,9 +36,11 @@ const RoomCard: React.FC<RoomsType["rooms"][0]> = ({ images, roomName }) => {
         <div className="flex gap-2 max-md:order-1 max-md:self-end">
           <button className={`rooms-prev-${roomName.replace(/\s+/g, "-")} px-5 py-2 bg-dark text-white rounded-full active:scale-95 hover:bg-white hover:text-dark rotate-180`}>
             <SlideBtnIcon />
+            <span className="sr-only">Previous</span>
           </button>
           <button className={`rooms-next-${roomName.replace(/\s+/g, "-")} px-5 py-2 bg-dark text-white rounded-full active:scale-95 hover:bg-white hover:text-dark`}>
             <SlideBtnIcon />
+            <span className="sr-only">Next</span>
           </button>
         </div>
       </div>
