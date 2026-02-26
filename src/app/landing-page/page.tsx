@@ -12,6 +12,7 @@ import { Metadata } from "next";
 import CommonSlider from "@/components/sliders/CommonSlider";
 import { homePageData } from "../(home)/components/homepagedata";
 
+
 export const metadata: Metadata = {
   title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
   description:
