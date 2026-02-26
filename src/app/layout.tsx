@@ -117,6 +117,7 @@ export default function RootLayout({
         className={`${cormorant.variable} ${montserrat.variable} ${cormorantInfant.variable} antialiased`}
         suppressHydrationWarning={true}
       >
+        
         {/* <!-- Google Tag Manager (noscript) --> */}
         <noscript>
           <iframe
@@ -128,6 +129,8 @@ export default function RootLayout({
           ></iframe>
         </noscript>
         {/* <!-- End Google Tag Manager (noscript) --> */}
+
+        
         <WebProvider>
           <div className="gtranslate_wrapper" style={{ display: "none" }}></div>
           <NavBar />
