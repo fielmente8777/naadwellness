@@ -52,7 +52,7 @@ export const footerData: FooterData = {
     "A luxury wellness retreat near Delhi blending Ayurveda, Naturopathy, Yoga and Meditation for true balance and renewal.",
   cta: {
     label: "Book Now",
-    href: "#",
+    href: contact.WhatsappCta,
   },
   lists: [
     {

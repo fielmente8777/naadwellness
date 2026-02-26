@@ -60,7 +60,9 @@ const SignatureTherapies: React.FC<SignatureTherapiesDataType> = ({
                   <LinkButton
                     href={cta.href}
                     label={cta.label}
-                    className="w-fit text-primary rounded-full"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-fit text-primary rounded-full uppercase"
                   />
                   <div className="flex items-center gap-4">
                     <button className="therapies-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">

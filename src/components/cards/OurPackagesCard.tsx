@@ -39,7 +39,9 @@ const OurPackagesCard: FC<packagesNaadType["packagesData"][0]> = ({
         <div className="md:col-span-1">
           <Link
             href={cta.href}
-            className="bg-transparent border text-primary px-6 py-2.5 rounded-full flex items-center font-semibold gap-6 md:w-fit w-full justify-center hover:bg-primary hover:text-white transition"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-transparent border uppercase text-primary px-6 py-2.5 rounded-full flex items-center font-semibold gap-6 md:w-fit w-full justify-center hover:bg-primary hover:text-white transition"
           >
             {cta.label}
             <span aria-label="arrow">

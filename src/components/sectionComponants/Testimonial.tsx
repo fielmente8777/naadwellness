@@ -31,7 +31,9 @@ const Testimonial: React.FC<TestimonialType> = ({
           <LinkButton
             href={cta.href}
             label={cta.label}
-            className="text-primary rounded-full"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary rounded-full uppercase"
           />
           <div className="flex items-center gap-4">
             <button className="testimonials-prev text-primary border px-5 py-2 rounded-full hover:bg-white active:scale-95 rotate-180">

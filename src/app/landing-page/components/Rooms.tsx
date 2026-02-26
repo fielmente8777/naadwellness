@@ -29,7 +29,9 @@ const Rooms: React.FC<RoomsType> = ({ title, rooms, cta }) => {
         <LinkButton
           href={cta.href}
           label={cta.label}
-          className="md:w-fit mx-auto text-primary rounded-full w-full flex justify-center"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="md:w-fit mx-auto text-primary uppercase rounded-full w-full flex justify-center"
         />
       </div>
     </Section>

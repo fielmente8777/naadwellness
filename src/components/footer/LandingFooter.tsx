@@ -29,7 +29,9 @@ const LandingFooter = () => {
             <LinkButton
               href={footerData.cta.href}
               label={footerData.cta.label}
-              className="md:w-fit w-full flex justify-center text-white rounded-full max-md:mx-auto"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="md:w-fit w-full flex justify-center text-white uppercase rounded-full max-md:mx-auto"
             />
           </div>
 

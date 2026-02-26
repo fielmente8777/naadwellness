@@ -19,7 +19,9 @@ const WellnessLed: React.FC<TeamType> = ({ title, members, cta }) => {
           <LinkButton
             href={cta.href}
             label={cta.label}
-            className="md:w-fit w-full flex justify-center mx-auto text-primary rounded-full"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="md:w-fit w-full uppercase flex justify-center mx-auto text-primary rounded-full"
           />
         </div>
       )}
