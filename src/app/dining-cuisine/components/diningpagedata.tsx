@@ -34,7 +34,7 @@ export const diningCuisinePageData = {
           label: phone,
         })),
         {
-          href: "contact-us",
+          href: "/contact-us",
           label: "Inquire now",
         },
       ],

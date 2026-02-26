@@ -6,6 +6,7 @@ import PopUpForm from "@/components/popUps/PopUpForm";
 import { WebProvider } from "@/context-api/WebContext";
 import type { Metadata } from "next";
 import { Cormorant, Cormorant_Infant, Montserrat } from "next/font/google";
+import Image from "next/image";
 import "./globals.css";
 import "./style.scss";
 import Whatsapp from "@/components/ContactButton/WhatsApp";
@@ -31,14 +32,16 @@ const cormorantInfant = Cormorant_Infant({
 });
 
 export const metadata: Metadata = {
-  title: "naad",
-  description: "",
+  title: "Luxury Wellness Retreat Near Delhi | NAAD Wellness India",
+  description:
+    "NAAD Wellness is a luxury holistic retreat near Delhi in Sonipat offering Ayurveda, Naturopathy, Yoga, Meditation & personalised healing programs for mind, body & wellbeing.",
   alternates: {
     canonical: "https://naadwellness.com",
   },
   openGraph: {
-    title: "naad",
-    description: "",
+    title: "Luxury Wellness Retreat Near Delhi | NAAD Wellness India",
+    description:
+      "NAAD Wellness is a luxury holistic retreat near Delhi in Sonipat offering Ayurveda, Naturopathy, Yoga, Meditation & personalised healing programs for mind, body & wellbeing.",
     url: "https://naadwellness.com",
     siteName: "Naad Wellness",
     locale: "en-US",
@@ -99,6 +102,31 @@ export default function RootLayout({
           src="https://cdn.gtranslate.net/widgets/latest/float.js"
           strategy="afterInteractive"
         />
+
+        {/* <!-- Meta Pixel Code --> */}
+        <Script id="facebook-pixel" strategy="afterInteractive">
+          {`!function(f,b,e,v,n,t,s)
+            {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+            if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+            n.queue=[];t=b.createElement(e);t.async=!0;
+            t.src=v;s=b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t,s)}(window, document,'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+            fbq('init', '8959179287451223');
+            fbq('track', 'PageView');`}
+        </Script>
+        <noscript>
+          <Image
+            height={1}
+            width={1}
+            style={{ display: "none" }}
+            src="https://www.facebook.com/tr?id=8959179287451223&ev=PageView&noscript=1"
+            alt="Facebook pixel"
+          />
+        </noscript>
+        {/* <!-- End Meta Pixel Code --> */}
+
         {/* <!-- Google Tag Manager --> */}
         <Script
           id="gtm-script"
@@ -117,7 +145,6 @@ export default function RootLayout({
         className={`${cormorant.variable} ${montserrat.variable} ${cormorantInfant.variable} antialiased`}
         suppressHydrationWarning={true}
       >
-        
         {/* <!-- Google Tag Manager (noscript) --> */}
         <noscript>
           <iframe
@@ -130,7 +157,6 @@ export default function RootLayout({
         </noscript>
         {/* <!-- End Google Tag Manager (noscript) --> */}
 
-        
         <WebProvider>
           <div className="gtranslate_wrapper" style={{ display: "none" }}></div>
           <NavBar />

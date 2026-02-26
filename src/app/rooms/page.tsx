@@ -6,14 +6,14 @@ import RoomsCards from "./components/RoomsCards";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Rooms - naad",
-  description: "",
+  title: "Wellness Accommodation & Healing Stay | NAAD Wellness Retreat",
+  description: "Experience peaceful wellness-centric stays designed for rejuvenation, rest and therapeutic healing near Delhi.",
   alternates: {
     canonical: "https://naadwellness.com/rooms/",
   },
   openGraph: {
-    title: "Rooms - naad",
-    description: "",
+    title: "Wellness Accommodation & Healing Stay | NAAD Wellness Retreat",
+    description: "Experience peaceful wellness-centric stays designed for rejuvenation, rest and therapeutic healing near Delhi.",
     url: "https://naadwellness.com/rooms/",
     siteName: "Naad Wellness",
    

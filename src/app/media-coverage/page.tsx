@@ -5,15 +5,16 @@ import Press from "./components/Press";
 import { Metadata } from "next";
 
 
+
 export const metadata: Metadata = {
-  title: "Media Coverage – naad",
-  description: "",
+  title: "NAAD Wellness in the Press | Media Features",
+  description: "Explore media coverage, press features and recognition of NAAD Wellness and its transformative healing philosophy.",
   alternates: {
     canonical: "https://naadwellness.com/media-coverage/",
   },
   openGraph: {
-    title: "Media Coverage – naad",
-    description: "",
+    title: "NAAD Wellness in the Press | Media Features",
+    description: "Explore media coverage, press features and recognition of NAAD Wellness and its transformative healing philosophy.",
     url: "https://naadwellness.com/media-coverage/",
     siteName: "Naad Wellness",
    

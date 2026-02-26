@@ -12,15 +12,16 @@ import { homePageData } from "../(home)/components/homepagedata";
 import { Metadata } from "next";
 
 
+
 export const metadata: Metadata = {
-  title: "About Us - naad",
-  description: "",
+  title: "About NAAD Wellness | Holistic Healing Retreat & Experts",
+  description: "Learn about NAAD Wellness, its Ayurvedic philosophy, expert practitioners and integrated approach to holistic health.",
   alternates: {
     canonical: "https://naadwellness.com/about-us/",
   },
   openGraph: {
-    title: "About Us - naad",
-    description: "",
+    title: "About NAAD Wellness | Holistic Healing Retreat & Experts",
+    description: "Learn about NAAD Wellness, its Ayurvedic philosophy, expert practitioners and integrated approach to holistic health.",
     url: "https://naadwellness.com/about-us/",
     siteName: "Naad Wellness",
    

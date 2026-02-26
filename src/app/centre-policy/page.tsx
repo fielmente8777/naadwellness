@@ -3,15 +3,16 @@ import { policyPageData } from "./policyPageData";
 import { Metadata } from "next";
 
 
+
 export const metadata: Metadata = {
-  title: "Centre Policy – naad",
-  description: "",
+  title: "Terms of Stay | NAAD Wellness Retreat Policies",
+  description: "Review guest policies, booking terms and participation guidelines for NAAD Wellness retreat programs.",
   alternates: {
     canonical: "https://naadwellness.com/centre-policy/",
   },
   openGraph: {
-    title: "Centre Policy – naad",
-    description: "",
+    title: "Terms of Stay | NAAD Wellness Retreat Policies",
+    description: "Review guest policies, booking terms and participation guidelines for NAAD Wellness retreat programs.",
     url: "https://naadwellness.com/centre-policy/",
     siteName: "Naad Wellness",
    

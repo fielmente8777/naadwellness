@@ -1,22 +1,22 @@
 import TextBanner from "@/components/Banner/TextBanner";
 import BookingForm from "@/components/forms/BookingForm";
 import { Container } from "@/components/sectionComponants";
-import { SectionHeading } from "@/components/typography";
 import { contact } from "@/utils/constent";
 import { FillLocationIcon } from "@/utils/icons";
 import { Metadata } from "next";
 import Link from "next/link";
 import { FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 
+
 export const metadata: Metadata = {
-  title: "Contact Us – naad",
-  description: "",
+  title: "Contact NAAD Wellness | Retreat Near Delhi India",
+  description: "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
   alternates: {
     canonical: "https://naadwellness.com/contact-us/",
   },
   openGraph: {
-    title: "Contact Us – naad",
-    description: "",
+    title: "Contact NAAD Wellness | Retreat Near Delhi India",
+    description: "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
     url: "https://naadwellness.com/contact-us/",
     siteName: "Naad Wellness",
 

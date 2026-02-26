@@ -6,14 +6,14 @@ import TherapiesGallery from "./components/TherapiesGallery";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Therapies - naad",
-  description: "",
+  title: "Ayurvedic & Holistic Therapies | NAAD Wellness India",
+  description: "Explore personalised therapy options including Ayurveda, naturopathy, yoga treatments and evidence-based healing solutions.",
   alternates: {
     canonical: "https://naadwellness.com/therapies/",
   },
   openGraph: {
-    title: "Therapies - naad",
-    description: "",
+    title: "Ayurvedic & Holistic Therapies | NAAD Wellness India",
+    description: "Explore personalised therapy options including Ayurveda, naturopathy, yoga treatments and evidence-based healing solutions.",
     url: "https://naadwellness.com/therapies/",
     siteName: "Naad Wellness",
    

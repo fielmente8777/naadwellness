@@ -9,6 +9,8 @@ import Rooms from "./components/Rooms";
 import WellnessLed from "./components/WellnessLed";
 import Testimonial from "@/components/sectionComponants/Testimonial";
 import { Metadata } from "next";
+import CommonSlider from "@/components/sliders/CommonSlider";
+import { homePageData } from "../(home)/components/homepagedata";
 
 export const metadata: Metadata = {
   title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
@@ -31,8 +33,8 @@ export const metadata: Metadata = {
         width: 800,
         height: 600,
         alt: "Naad Wellness",
-      }
-    ]
+      },
+    ],
   },
 };
 
@@ -50,6 +52,16 @@ export default function LandingPage() {
       <Packages {...landingPageData.packagesNaadData} />
       <Rooms {...landingPageData.stayData} />
       <WellnessLed {...landingPageData.teamData} />
+      <CommonSlider
+        {...homePageData.PressFeatures}
+        wrapperSliderClassName="demo "
+        sectionClassName="bg-background2"
+      />
+      <CommonSlider
+        {...homePageData.partners}
+        wrapperSliderClassName="demo"
+        sectionClassName="bg-[#E9E7E2]"
+      />
       <Testimonial {...landingPageData.testimonialData} />
     </main>
   );

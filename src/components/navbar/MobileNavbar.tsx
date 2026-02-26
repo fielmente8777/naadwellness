@@ -53,54 +53,63 @@ const MobileNavbar = ({ isOpen, onClose }: MobileNavbarProps) => {
 
       {/* Sidebar */}
       <aside
-        className={`fixed top-0 left-0 h-full w-80 bg-[#8B6B5C] z-50 p-8 flex flex-col gap-7
-        transform transition-transform duration-300 ease-in-out overflow-y-auto 
+        className={`fixed top-0 left-0 h-full w-80 md:w-90  z-50 transform transition-transform duration-300 ease-in-out bg-[#7c5a50]
         ${isOpen ? "translate-x-0" : "-translate-x-full"}`}
       >
-        {/* Header */}
-        <div className="flex gap-4 items-center">
-          {/* <span className="text-white text-xl font-semibold">NAAD</span> */}
-
-          <IoClose
-            size={28}
-            className="text-white cursor-pointer"
-            onClick={onClose}
-          />
-          <Link href="/" className="relative w-18 aspect-[4/1.45] block">
-            <Image src="/logo.png" alt="logo" fill className="object-contain" />
-          </Link>
-        </div>
-
-        {/* Links */}
-        <div className="flex flex-col gap-5 text-white text-base">
-          {navLinks.map((link, index) => (
-            <Link key={index} href={link.href} onClick={onClose}>
-              {link.label}
+        <div className="menu-item flex flex-col gap-8 max-md:p-8 pl-16 pr-10 py-4  overflow-y-auto ">
+          {/* Header */}
+          <div className="flex gap-4 items-center">
+            <IoClose
+              size={28}
+              className="text-white cursor-pointer"
+              onClick={onClose}
+            />
+            <Link href="/" className="relative w-18 aspect-[4/1.45] block">
+              <Image
+                src="/logo.png"
+                alt="logo"
+                fill
+                className="object-contain"
+              />
             </Link>
-          ))}
+          </div>
+
+          {/* Links */}
+          <div className="flex flex-col gap-6 text-white text-base">
+            {navLinks.map((link, index) => (
+              <Link
+                key={index}
+                href={link.href}
+                onClick={onClose}
+                className="text-sm"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+
+          <ul className="flex items-center gap-6 w-full">
+            {websiteFooterData?.lists[2]?.links?.slice(0).map((link, index) => (
+              <li key={index}>
+                {link.href && (
+                  <Link
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {link.icon}
+                    <span className="sr-only">{link.label}</span>
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          {/* Footer */}
+          <p className=" text-white text-sm">
+            Copyright © {currentYear} Naad Wellness, Inc. All Rights Reserved.
+          </p>
         </div>
-
-        <ul className="flex items-center gap-6 w-full">
-          {websiteFooterData?.lists[2]?.links?.slice(0).map((link, index) => (
-            <li key={index}>
-              {link.href && (
-                <Link
-                  href={link.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {link.icon}
-                  <span className="sr-only">{link.label}</span>
-                </Link>
-              )}
-            </li>
-          ))}
-        </ul>
-
-        {/* Footer */}
-        <p className=" text-white text-sm">
-          Copyright © {currentYear} Naad Wellness, Inc. All Rights Reserved.
-        </p>
       </aside>
     </>
   );

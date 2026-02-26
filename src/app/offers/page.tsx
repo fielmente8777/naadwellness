@@ -6,14 +6,14 @@ import OffersGrid from "./components/OffersGrid";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Offers - naad",
-  description: "",
+  title: "Wellness Retreat Offers & Special Packages | NAAD Wellness",
+  description: "Explore seasonal wellness retreat offers and customised packages for detox, stress relief, healing and rejuvenation.",
   alternates: {
     canonical: "https://naadwellness.com/offers/",
   },
   openGraph: {
-    title: "Offers - naad",
-    description: "",
+    title: "Wellness Retreat Offers & Special Packages | NAAD Wellness",
+    description: "Explore seasonal wellness retreat offers and customised packages for detox, stress relief, healing and rejuvenation.",
     url: "https://naadwellness.com/offers/",
     siteName: "Naad Wellness",
    

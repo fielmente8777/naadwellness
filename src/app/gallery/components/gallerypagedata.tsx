@@ -1,8 +1,8 @@
 export const galleryPageData = {
   heroSection: {
-    title: "Therapies",
+    title: "Gallery",
     description:
-      "Our goal is to guide you on a holistic wellness journey, fostering spiritual awakening, physical wellness, and mental well-being.",
+      "Take a moment to explore our gallery, and get a real feel of what your time at Naad Wellness could look like, the spaces you’ll unwind in, and the moments waiting for you.",
   },
 
   galleryData: [

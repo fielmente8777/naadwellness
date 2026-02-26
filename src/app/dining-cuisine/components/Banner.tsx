@@ -68,7 +68,7 @@ const Banner: React.FC<BannerProps> = ({
           />
           <div className="grid grid-cols-1 md:grid-cols-[1fr_auto]">
             <div className="flex flex-col gap-2 mt-3">
-              {contactSection.links.slice(0, 3).map((link, index) => (
+              {contactSection.links.slice(0, 4).map((link, index) => (
                 <Link
                   key={index}
                   href={link.href}
@@ -83,8 +83,8 @@ const Banner: React.FC<BannerProps> = ({
             <LinkButton
               arrowIcon={false}
               className="rounded-full mt-3 bg-primary text-white border-none italic secondary-font px-12 h-fit"
-              href={contactSection.links[3].href}
-              label={contactSection.links[3].label}
+              href={contactSection.links[4].href}
+              label={contactSection.links[4].label}
             />
           </div>
         </div>

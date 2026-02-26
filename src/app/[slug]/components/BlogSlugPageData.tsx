@@ -342,7 +342,7 @@ export const BlogSlugPageData = [
     metaData: {
       title: "Detox After Diwali Smog: 5 Natural Ways to Cleanse Your Body",
       description:
-        "Diwali leaves us all with a whole bunch of glowing memories, laughter and corners in our home with sweet boxes stacked high up to the ceiling. When the lights fade and smog sets in, the following days can feel heavy, both outside and within, leaving many of us feeling bloated, tired or just off. That’s [&hellip;]",
+        "Diwali leaves us all with a whole bunch of glowing memories, laughter and corners in our home with sweet boxes stacked high up to the ceiling. When the lights fade and smog sets in, the following days can feel heavy, both outside and within, leaving many of us feeling bloated, tired or just off. ",
       keyWords: "",
     },
     title: "Detox After Diwali Smog: 5 Natural Ways to Cleanse Your Body",
@@ -701,7 +701,7 @@ export const BlogSlugPageData = [
   {
     slug: "satvik-destination-wedding-venue-for-2025",
     metaData: {
-      title: "Sacred &#038; Simple: Satvik Destination Wedding Venue for 2025",
+      title: "Sacred & Simple: Satvik Destination Wedding Venue for 2025",
       description:
         "For years, Indian weddings were all about being big and loud. The band, the baraat, the endless buffets, and late nights filled with ear piercing noise, that’s what we grew up seeing. But in 2025, things are changing. Couples today don’t just want a flashy event, they want something meaningful. That’s where a satvik destination [&hellip;]",
       keyWords: "",

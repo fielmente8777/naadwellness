@@ -10,15 +10,16 @@ import CommonSlider2 from "@/components/sliders/CommonSlider2";
 import { Metadata } from "next";
 
 
+
 export const metadata: Metadata = {
-  title: "Dining & Cuisine – naad",
-  description: "",
+  title: "Sattvic & Wellness Cuisine | NAAD Wellness Dining Experience",
+  description: "Enjoy wholesome Ayurvedic-inspired sattvic cuisine supporting your wellness therapies and nutritional balance.",
   alternates: {
     canonical: "https://naadwellness.com/dining-cuisine/",
   },
   openGraph: {
-    title: "Dining & Cuisine – naad",
-    description: "",
+    title: "Sattvic & Wellness Cuisine | NAAD Wellness Dining Experience",
+    description: "Enjoy wholesome Ayurvedic-inspired sattvic cuisine supporting your wellness therapies and nutritional balance.",
     url: "https://naadwellness.com/dining-cuisine/",
     siteName: "Naad Wellness",
    

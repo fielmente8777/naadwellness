@@ -5,15 +5,16 @@ import { galleryPageData } from "./components/gallerypagedata";
 import GallerySection from "./components/GallerySection";
 import { Metadata } from "next";
 
+
 export const metadata: Metadata = {
-  title: "Gallery - naad",
-  description: "",
+  title: "Photo Gallery | NAAD Wellness Retreat India",
+  description: "Browse images of NAAD Wellness retreat spaces, therapies, accommodation and wellness experiences.",
   alternates: {
     canonical: "https://naadwellness.com/gallery/",
   },
   openGraph: {
-    title: "Gallery - naad",
-    description: "",
+    title: "Photo Gallery | NAAD Wellness Retreat India",
+    description: "Browse images of NAAD Wellness retreat spaces, therapies, accommodation and wellness experiences.",
     url: "https://naadwellness.com/gallery/",
     siteName: "Naad Wellness",
    
@@ -33,7 +34,7 @@ export default function GalleryPage() {
  
   return (
     <main className="background">
-      <TextBanner {...galleryPageData?.heroSection} />
+      <TextBanner {...galleryPageData?.heroSection} wrapperClassName="lg:px-16!" />
       <GallerySection galleryData={galleryPageData?.galleryData} />
       <FindYou {...CommonData.findYou} />
     </main>

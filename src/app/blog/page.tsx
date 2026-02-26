@@ -4,15 +4,17 @@ import BlogCard from "@/components/cards/BlogCard";
 import { SectionWithContainer } from "@/components/sectionComponants";
 import { Metadata } from "next";
 
+
+
 export const metadata: Metadata = {
-  title: "Blog – naad",
-  description: "",
+  title: "Wellness Blog | Ayurvedic Health & Lifestyle Insights",
+  description: "Read expert wellness articles, Ayurvedic health tips and lifestyle guidance for mindful living and wellbeing",
   alternates: {
     canonical: "https://naadwellness.com/blog/",
   },
   openGraph: {
-    title: "Blog – naad",
-    description: "",
+    title: "Wellness Blog | Ayurvedic Health & Lifestyle Insights",
+    description: "Read expert wellness articles, Ayurvedic health tips and lifestyle guidance for mindful living and wellbeing",
     url: "https://naadwellness.com/blog/",
     siteName: "Naad Wellness",
    
