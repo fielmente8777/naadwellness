@@ -1,6 +1,5 @@
 import VideoBanner from "@/components/Banner/VideoBanner";
 import { landingPageData } from "../landing-page/components/landingPageData";
-
 import { Container, Section } from "@/components/sectionComponants";
 import CareLedbyExperience from "@/components/sectionComponants/CareLedbyExperience";
 import { CommonData } from "@/components/sectionComponants/CommonData";
