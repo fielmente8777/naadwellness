@@ -18,7 +18,7 @@ const LandingNavbar = () => {
             target="_blank"
             rel="noopener noreferrer"
             label="Book Now"
-            className="bg-white text-primary rounded-full"
+            className="bg-white text-primary rounded-full uppercase"
           />
         </div>
 
