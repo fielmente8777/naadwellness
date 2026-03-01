@@ -1,22 +1,23 @@
 import TextBanner from "@/components/Banner/TextBanner";
 import BookingForm from "@/components/forms/BookingForm";
-import { Container } from "@/components/sectionComponants";
+import { Container, Section } from "@/components/sectionComponants";
 import { contact } from "@/utils/constent";
 import { FillLocationIcon } from "@/utils/icons";
 import { Metadata } from "next";
 import Link from "next/link";
-import { FiMail, FiMapPin, FiPhone } from "react-icons/fi";
-
+import { CallIcon, LocationIcon, MailIcon, WhatsAppIcon } from "./Icons";
 
 export const metadata: Metadata = {
   title: "Contact NAAD Wellness | Retreat Near Delhi India",
-  description: "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
+  description:
+    "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
   alternates: {
     canonical: "https://naadwellness.com/contact-us/",
   },
   openGraph: {
     title: "Contact NAAD Wellness | Retreat Near Delhi India",
-    description: "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
+    description:
+      "Get in touch for bookings, personalised programs and wellness retreat enquiries in Sonipat near Delhi.",
     url: "https://naadwellness.com/contact-us/",
     siteName: "Naad Wellness",
 
@@ -32,23 +33,23 @@ export const metadata: Metadata = {
 };
 
 const ContactUsPageData = [
-  ...contact.phone.map((phone) => ({
+  ...contact.phone.map((phone, i) => ({
     title: "Contact number",
     href: `tel:${phone}`,
     label: phone,
-    icon: <FiPhone />,
+    icon: i === 2 ? <WhatsAppIcon /> : <CallIcon />,
   })),
   {
     title: "Email",
     href: `mailto:${contact.email}`,
     label: contact.email,
-    icon: <FiMail />,
+    icon: <MailIcon />,
   },
   {
     title: "Address",
     href: contact.addressLink,
     label: contact.address,
-    icon: <FiMapPin />,
+    icon: <LocationIcon />,
   },
 ];
 
@@ -57,18 +58,15 @@ export default function ContactUsPage() {
     <main className="">
       <TextBanner title="Contact Us" />
 
-      <section className="relative py-16 overflow-hidden">
+      <Section className="overflow-hidden contact-us">
         {/* Background Watermark */}
-        <div className="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
-          <div className="w-150 h-[600px] rounded-full border-[60px] border-primary" />
-        </div>
 
-        <Container className="relative grid md:grid-cols-2 gap-10">
+        <Container className="grid md:grid-cols-2 gap-10">
           {/* LEFT SIDE - Contact Info */}
-          <div className="bg-white/30 md:p-8 max-md:px-4 h-fit max-md:py-6 rounded-xl border border-gray-200 space-y-6 max-md:order-2">
+          <div className="bg-white/30 md:p-8 max-md:px-4 h-fit max-md:py-6 rounded-xl border border-[#D9D9D9] backdrop-blur-xs shadow-inner space-y-6 max-md:order-2">
             {ContactUsPageData.map((item, index) => (
               <div className="flex gap-4 items-start" key={index}>
-                <div className="p-3 rounded-full bg-[#f3ebe7] text-primary">
+                <div className="p-3 rounded-full bg-[#EBE3E0] text-primary shadow-inner">
                   {item.icon}
                 </div>
                 <div>
@@ -96,7 +94,7 @@ export default function ContactUsPage() {
           {/* RIGHT SIDE - Booking Form */}
           <BookingForm />
         </Container>
-      </section>
+      </Section>
     </main>
   );
 }

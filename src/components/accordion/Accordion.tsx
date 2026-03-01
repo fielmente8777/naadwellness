@@ -11,9 +11,9 @@ const Accordion: React.FC<AccordionProps> = ({ question, answer }) => {
   const [isPinned, setIsPinned] = useState(false);
 
   return (
-    <div className="border-b border-[#EBE3E0] py-4 cursor-pointer">
+    <div className={`pt-4 cursor-pointer transition-all duration-300 ease-in-out ${isOpen ? "border-b border-[#EBE3E0]" : ""}`}>
       <div
-        className="flex justify-between items-center"
+        className="flex justify-between items-center border-b border-[#EBE3E0] pb-4"
         onClick={() => {
           setIsPinned((prev) => !prev);
           setIsOpen(true);
@@ -33,7 +33,7 @@ const Accordion: React.FC<AccordionProps> = ({ question, answer }) => {
 
       {/* Height animation wrapper */}
       <div
-        className={`grid ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"} transition-all duration-500 ease-in-out`}
+        className={`grid ${isOpen ? "grid-rows-[1fr] pb-3.5" : "grid-rows-[0fr]"} transition-all duration-500 ease-in-out`}
       >
         <div className="overflow-hidden">
           <p

@@ -34,7 +34,7 @@ export default function MediaCoveragePage() {
         <main className="background">
             <TextBanner {...mediaCoveragePageData.heroSection} />
             <Press {...mediaCoveragePageData.press} />
-            <CommonSlider2 perView={5} {...mediaCoveragePageData.influencerCoveragae} />
+            <CommonSlider2 perView={5} textCenter {...mediaCoveragePageData.influencerCoveragae} />
         </main>
     );
 }

@@ -19,7 +19,7 @@ const FindYou: React.FC<FindYouProps> = ({ src, title, links, cta }) => {
     <Section className="bg-white">
       <div className="w-full md:aspect-[4/1.6] aspect-[4/3.5] relative">
         <Image src={src} alt={title} fill className="object-cover" />
-        <div className="absolute inset-0 bg-black/40 z-10" />
+        <div className="absolute inset-0 bg-black/60 z-10" />
         <div className="absolute inset-0 flex items-center justify-center z-20">
           <Container className="max-w-xl! md:space-y-12 space-y-10">
             <h2 className="text-2xl md:text-5xl capitalize text-white primary-font max-w-4xl text-center mx-auto">

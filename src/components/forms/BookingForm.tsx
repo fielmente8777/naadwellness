@@ -2,9 +2,9 @@
 import { experiencesList } from "@/app/experiences-at-naad/components/experiencespagedata";
 import { useWebContext } from "@/context-api/WebContext";
 import { useUnifiedBookingForm } from "@/hooks/useUnifiedBookingForm";
+import { useState } from "react";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
-import { useState } from "react";
 
 interface BookingFormProps {
   onSuccess?: () => void;
@@ -101,7 +101,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
   today.setHours(0, 0, 0, 0);
 
   return (
-    <div className="relative after:content-[''] after:absolute after:inset-0 after:z-[-2] after:bg-white/40 md:p-8 max-md:px-4 max-md:py-4 rounded-xl border border-gray-200">
+    <div className="relative shadow-inner after:content-[''] after:absolute after:inset-0 after:z-[-2] after:bg-white/40 after:backdrop-blur-xs md:p-8 max-md:px-4 max-md:py-4 rounded-xl border border-[#D9D9D9]">
       <h3 className="text-2xl font-semibold secondary-font mb-6 text-primary">
         Booking Inquiry
       </h3>
@@ -109,14 +109,14 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
       <form className="space-y-5" onSubmit={handleSubmit}>
         {/* Full Name */}
         <div>
-          <label className="text-xs text-dark uppercase">Full Name</label>
+          <label className="text-xs text-[#1e1e1e] uppercase">Full Name</label>
           <input
             type="text"
             placeholder="John Doe"
             name="fullName"
             value={formData.fullName}
             onChange={handleChange}
-            className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
           />
           {errors.fullName && (
             <p className="text-red-500 text-sm mt-1">{errors.fullName}</p>
@@ -126,7 +126,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
         {/* Contact + Email */}
         <div className="grid md:grid-cols-2 gap-4">
           <div>
-            <label className="text-xs text-dark uppercase">
+            <label className="text-xs text-[#1e1e1e] uppercase">
               Contact Number
             </label>
             <input
@@ -135,7 +135,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
               name="phone"
               value={formData.phone}
               onChange={handleChange}
-              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
             />
             {errors.phone && (
               <p className="text-red-500 text-sm mt-1">{errors.phone}</p>
@@ -143,14 +143,14 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
           </div>
 
           <div>
-            <label className="text-xs text-dark uppercase">Email</label>
+            <label className="text-xs text-[#1e1e1e] uppercase">Email</label>
             <input
               type="email"
               placeholder="doe@gmail.com"
               name="email"
               value={formData.email}
               onChange={handleChange}
-              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
             />
             {errors.email && (
               <p className="text-red-500 text-sm mt-1">{errors.email}</p>
@@ -161,7 +161,9 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
         {/* Dates with React DatePicker */}
         <div className="grid md:grid-cols-2 gap-4">
           <div>
-            <label className="text-xs text-dark uppercase">Check-in Date</label>
+            <label className="text-xs text-[#1e1e1e] uppercase">
+              Check-in Date
+            </label>
             <div className="relative mt-1">
               <DatePicker
                 selected={startDate}
@@ -170,19 +172,19 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
                 startDate={startDate}
                 endDate={endDate}
                 minDate={today}
-                placeholderText="Select check-in date"
+                placeholderText="mm/dd/yyyy"
                 dateFormat="dd/MM/yyyy"
-                className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"
-                wrapperClassName="w-full"
+                className="w-full px-4 py-3 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"
+                wrapperClassName="w-full bg-white"
               />
-              <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+              {/* <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
                 <CalendarIcon />
-              </div>
+              </div> */}
             </div>
           </div>
 
           <div>
-            <label className="text-xs text-dark uppercase">
+            <label className="text-xs text-[#1e1e1e] uppercase">
               Check-out Date
             </label>
             <div className="relative mt-1">
@@ -193,14 +195,14 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
                 startDate={startDate}
                 endDate={endDate}
                 minDate={startDate || today}
-                placeholderText="Select check-out date"
+                placeholderText="dd/MM/yyyy"
                 dateFormat="dd/MM/yyyy"
                 className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"
-                wrapperClassName="w-full"
+                wrapperClassName="w-full bg-white"
               />
-              <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
+              {/* <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-gray-400">
                 <CalendarIcon />
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -208,12 +210,12 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
         <div className="grid md:grid-cols-2 gap-4">
           {/* Program */}
           <div>
-            <label className="text-xs text-dark uppercase">Program</label>
+            <label className="text-xs text-[#1e1e1e] uppercase">Program</label>
             <select
               name="program"
               value={formData.program}
               onChange={handleChange}
-              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full mt-1 px-4 py-3 bg-white rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
             >
               <option value="">Select a program</option>
               {experiencesList.map((experience) => (
@@ -228,14 +230,14 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
           </div>
           {/* Preferred time to call  */}
           <div>
-            <label className="text-xs text-dark uppercase">
+            <label className="text-xs text-[#1e1e1e] uppercase">
               Preferred time to call
             </label>
             <select
               name="time"
               value={formData.time}
               onChange={handleChange}
-              className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+              className="w-full mt-1 bg-white px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
             >
               <option value="">Select preferred time</option>
               {time.map((t, index) => (
@@ -251,24 +253,26 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
         </div>
         {/* Guests */}
         <div>
-          <label className="text-xs text-dark uppercase">No of Guests</label>
+          <label className="text-xs text-[#1e1e1e] uppercase">
+            No of Guests
+          </label>
           <select
             name="guests"
             value={formData.guests}
             onChange={handleChange}
-            className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            className="w-full mt-1 bg-white px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
           >
             {[...Array(10)].map((_, i) => (
-  <option key={i + 1} value={i + 1}>
-    {i + 1}
-  </option>
-))}
+              <option key={i + 1} value={i + 1}>
+                {i + 1}
+              </option>
+            ))}
           </select>
         </div>
 
         {/* Health Issue */}
         <div>
-          <label className="text-xs text-dark uppercase">
+          <label className="text-xs text-[#1e1e1e] uppercase">
             Any Health Issue?
           </label>
           <textarea
@@ -276,13 +280,13 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
             value={formData.healthIssue}
             onChange={handleChange}
             rows={3}
-            className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            className="w-full mt-1 bg-white px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
           />
         </div>
 
         {/* Extra Info */}
         <div>
-          <label className="text-xs text-dark uppercase">
+          <label className="text-xs text-[#1e1e1e] uppercase">
             Anything else we should know?
           </label>
           <textarea
@@ -290,7 +294,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
             value={formData.extraInfo}
             onChange={handleChange}
             rows={3}
-            className="w-full mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
+            className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
           />
         </div>
 

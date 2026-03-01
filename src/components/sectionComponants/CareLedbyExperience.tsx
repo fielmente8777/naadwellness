@@ -1,7 +1,7 @@
 import { TeamType } from "@/@types/type";
-import SectionWithContainer from "./SectionWithContainer";
-import { SectionHeading } from "../typography";
 import MemberCard from "../cards/MemberCard";
+import { SectionHeading } from "../typography";
+import SectionWithContainer from "./SectionWithContainer";
 
 const CareLedbyExperience: React.FC<TeamType> = ({ title, members }) => {
   return (
