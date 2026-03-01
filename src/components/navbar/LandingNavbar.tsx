@@ -21,7 +21,6 @@ const LandingNavbar = () => {
             className="bg-white text-primary rounded-full uppercase"
           />
         </div>
-
         <div className="md:hidden block">
           <Link
             target="_blank"
