@@ -10,6 +10,7 @@ import { contact } from "@/utils/constent";
 
 const initialFormData: BookingFormData = {
   fullName: "",
+  countryCode: "+91",
   phone: "",
   email: "",
   checkIn: "",
@@ -145,10 +146,10 @@ export const useUnifiedBookingForm = ({
       [field]: value,
     }));
 
-    if (errors[field]) {
+    if (errors[field as keyof FormErrors]) {
       setErrors((prev) => {
         const newErrors = { ...prev };
-        delete newErrors[field];
+        delete newErrors[field as keyof FormErrors];
         return newErrors;
       });
     }
@@ -187,7 +188,7 @@ export const useUnifiedBookingForm = ({
           Domain: contact.formDomain,
           email: formData.email,
           Name: formData.fullName,
-          Contact: formData.phone,
+          Contact: formData.countryCode + formData.phone,
           Description: descriptionParts.join("\n"),
           check_in: formData.checkIn,
           check_out: formData.checkOut,

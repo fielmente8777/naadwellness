@@ -63,6 +63,11 @@ export default function LandingPage() {
         wrapperSliderClassName="demo"
         sectionClassName="bg-[#E9E7E2]"
       />
+      <SectionWithContainer containerClassName="border border-primary bg-[#f5f1ef] md:rounded-3xl p-0!">
+        <div className="md:rounded-3xl md:py-3 bg-white px-0">
+          <Form2 rounded />
+        </div>
+      </SectionWithContainer>
       <Testimonial {...landingPageData.testimonialData} />
     </main>
   );

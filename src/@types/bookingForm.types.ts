@@ -1,6 +1,7 @@
 // types/bookingForm.types.ts
 export interface BookingFormData {
   fullName: string;
+  countryCode: string;
   phone: string;
   email: string;
   checkIn: string;

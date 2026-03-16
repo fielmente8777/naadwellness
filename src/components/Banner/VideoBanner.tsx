@@ -28,7 +28,7 @@ const VideoBanner: React.FC<BannerProps> = ({
 
   return (
     <section
-      className={`max_screen_width md:aspect-[4/1.85]  relative overflow-hidden  ${!hasContent ? "md:rounded-b-[56px] rounded-b-[48px] aspect-square" : "aspect-4/9"}`}
+      className={`max_screen_width md:aspect-[4/1.95]  relative overflow-hidden  ${!hasContent ? "md:rounded-b-[56px] rounded-b-[48px] aspect-square" : "aspect-4/9"}`}
     >
       {/* Video */}
       <LazyLoadedVideo

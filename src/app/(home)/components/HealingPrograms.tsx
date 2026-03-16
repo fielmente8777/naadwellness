@@ -30,7 +30,7 @@ interface Props {
 
 export default function HealingProgrammes({ title, programmes }: Props) {
   return (
-    <Section className="py-20 bg-[#F5F2EF] relative">
+    <Section className="relative healing-programmes">
       <Container className="max-w-7xl mx-auto px-6">
         {/* Title */}
         
