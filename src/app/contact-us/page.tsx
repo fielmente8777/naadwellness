@@ -7,6 +7,7 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { CallIcon, LocationIcon, MailIcon, WhatsAppIcon } from "./Icons";
 
+
 export const metadata: Metadata = {
   title: "Contact NAAD Wellness | Retreat Near Delhi India",
   description:
