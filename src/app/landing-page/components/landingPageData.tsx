@@ -335,7 +335,7 @@ export const landingPageData = {
     title: "Wellness, Led by <i>Experience</i>",
     members: [
       {
-        name: "Dr. Hrishikesh Ashok",
+        name: "Dr. Hrishikesh Ashok,",
         role: "Chief Ayurveda Consultant",
         src: "/Hrishikesh-Ashok.jpg",
       },
@@ -345,7 +345,7 @@ export const landingPageData = {
         src: "/Sekh-Sahajan.jpg",
       },
       {
-        name: "Dr. Sreelakshmi K",
+        name: "Dr. Sreelakshmi K,",
         role: "Senior Ayurveda Consultant",
         src: "/Sreelakshmi.jpg",
       },
