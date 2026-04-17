@@ -5,7 +5,7 @@ import { Autoplay } from "swiper/modules";
 
 const BannerSlider = ({ images }: { images: string[] }) => {
   return (
-    <div className="w-full px-8">
+    <div className="w-full px-8 md:hidden">
       <SwiperCarousel
         data={images}
         slidesPerView={1}
