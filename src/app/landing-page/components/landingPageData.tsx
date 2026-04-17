@@ -16,7 +16,7 @@ export const landingPageData = {
 
   signatureTherapiesData: {
     title: "Our Signature <i>Therapies</i>",
-    cta: { label: "Book Now", href: contact.WhatsappCta },
+    cta: { label: "Book Now", href: contact.callCta },
     therapies: [
       {
         src: "/Abhyanga.jpg",
@@ -81,7 +81,7 @@ export const landingPageData = {
           "A brief immersive reset to restore energy, clarity, and daily rhythm.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -92,7 +92,7 @@ export const landingPageData = {
           "A gentle rejuvenation retreat to restore vitality and inner balance.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -103,7 +103,7 @@ export const landingPageData = {
           "A calming retreat to ease stress, quiet the mind, and restore emotional balance.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -114,7 +114,7 @@ export const landingPageData = {
           "A cleansing journey to support digestion, detoxification, and renewed energy.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -125,7 +125,7 @@ export const landingPageData = {
           "Deep Ayurvedic immersion using sensory therapies and dosha-specific treatments.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -136,7 +136,7 @@ export const landingPageData = {
           "A restorative beauty retreat to enhance natural glow and skin vitality.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Experiential Packages",
       },
@@ -149,7 +149,7 @@ export const landingPageData = {
           "Supports joint comfort, flexibility, and ease of movement.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -160,7 +160,7 @@ export const landingPageData = {
           "Helps regulate blood sugar and support metabolic balance.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -171,7 +171,7 @@ export const landingPageData = {
           "Supports healthy cholesterol levels and lipid metabolism.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -182,7 +182,7 @@ export const landingPageData = {
           "Encourages balanced blood pressure through stress and lifestyle support.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -193,7 +193,7 @@ export const landingPageData = {
           "Helps ease recurring headaches and migraine-related tension.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -203,7 +203,7 @@ export const landingPageData = {
         description: "Supports clearer breathing and improved lung function.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -214,7 +214,7 @@ export const landingPageData = {
           "Improves spinal alignment, stability, and postural comfort.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -225,7 +225,7 @@ export const landingPageData = {
           "Aids recovery from strain while restoring mobility and strength.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -236,7 +236,7 @@ export const landingPageData = {
           "Supports hormonal harmony across key phases of women’s health.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -247,7 +247,7 @@ export const landingPageData = {
           "Encourages sustainable weight balance and healthier routines.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -258,7 +258,7 @@ export const landingPageData = {
           "Supports mobility, vitality, and overall wellbeing in ageing.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -269,7 +269,7 @@ export const landingPageData = {
           "Supports functional recovery, balance, and coordination after stroke.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -280,7 +280,7 @@ export const landingPageData = {
           "Assists healing by restoring strength and mobility post-surgery.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -291,7 +291,7 @@ export const landingPageData = {
           "Supports strength, immunity, and wellbeing after cancer treatment.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -301,7 +301,7 @@ export const landingPageData = {
         description: "Supports reproductive health and postnatal recovery.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -312,7 +312,7 @@ export const landingPageData = {
           "Restores digestive balance while supporting long-term gut health.",
         cta: {
           label: "Book Now",
-          href: contact.WhatsappCta,
+          href: contact.callCta,
         },
         packageType: "Medical Packages",
       },
@@ -327,7 +327,7 @@ export const landingPageData = {
     })),
     cta: {
       label: "Book Now",
-      href: contact.WhatsappCta,
+      href: contact.callCta,
     },
   },
 
@@ -352,7 +352,7 @@ export const landingPageData = {
     ],
     cta: {
       label: "Book Now",
-      href: contact.WhatsappCta,
+      href: contact.callCta,
     },
   },
 
@@ -404,7 +404,7 @@ export const landingPageData = {
 
     cta: {
       label: "Book Now",
-      href: contact.WhatsappCta,
+      href: contact.callCta,
     },
   },
 };
