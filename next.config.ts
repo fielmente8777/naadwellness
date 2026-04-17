@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   trailingSlash: true,
 
+  
   images: {
     remotePatterns: [
       {
