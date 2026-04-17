@@ -5,7 +5,7 @@ import SwiperCarousel from "./SwiperCarousel";
 import { SectionHeading } from "../typography";
 import { Autoplay, FreeMode, Pagination } from "swiper/modules";
 interface Props {
-  title: string;
+  title?: string;
   images: {
     src: string;
     alt: string;

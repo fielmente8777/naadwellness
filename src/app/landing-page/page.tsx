@@ -1,17 +1,17 @@
 import VideoBanner from "@/components/Banner/VideoBanner";
-import LandingAbout from "./components/LandingAbout";
-import { SectionWithContainer } from "@/components/sectionComponants";
 import Form2 from "@/components/forms/Form2";
-import { landingPageData } from "./components/landingPageData";
-import SignatureTherapies from "./components/SignatureTherapies";
-import Packages from "./components/Packages";
-import Rooms from "./components/Rooms";
-import WellnessLed from "./components/WellnessLed";
+import { SectionWithContainer } from "@/components/sectionComponants";
 import Testimonial from "@/components/sectionComponants/Testimonial";
-import { Metadata } from "next";
 import CommonSlider from "@/components/sliders/CommonSlider";
+import { Metadata } from "next";
 import { homePageData } from "../(home)/components/homepagedata";
-
+import Experience from "./components/Experience";
+import FeelEffortless from "./components/FeelEffortless";
+import LandingAbout from "./components/LandingAbout";
+import { landingPageData } from "./components/landingPageData";
+import Rooms from "./components/Rooms";
+import DoLessAndFeelMore from "./components/DoLessAndFeelMore";
+import Banner from "./components/Banner";
 
 export const metadata: Metadata = {
   title: "Naad Wellness | Luxury Ayurveda & Wellness Retreat Near Delhi NCR",
@@ -37,38 +37,56 @@ export const metadata: Metadata = {
       },
     ],
   },
+  authors: [{ name: "Naad Wellness", url: "https://naadwellness.in" }],
+  robots: {
+    index: true,
+    follow: true,
+    nocache: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      noimageindex: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    }
+  },
 };
 
 export default function LandingPage() {
   return (
-    <main className="bg-background">
-      <VideoBanner {...landingPageData.bannerData} />
-      <LandingAbout {...landingPageData.about} />
+    <main className="background">
+      <Banner {...landingPageData.bannerData} />
+      {/* <VideoBanner {...landingPageData.bannerData} /> */}
       <SectionWithContainer containerClassName="border border-primary md:rounded-3xl p-0!">
         <div className="md:rounded-3xl md:py-3 bg-white px-0">
           <Form2 rounded />
         </div>
       </SectionWithContainer>
-      <SignatureTherapies {...landingPageData.signatureTherapiesData} />
-      <Packages {...landingPageData.packagesNaadData} />
+      <LandingAbout {...landingPageData.about} />
+      <FeelEffortless {...landingPageData.feelEffortless} />
+      {/* <SignatureTherapies {...landingPageData.signatureTherapiesData} /> */}
+      {/* <Packages {...landingPageData.packagesNaadData} /> */}
+      <Experience {...landingPageData.experienceData} />
       <Rooms {...landingPageData.stayData} />
-      <WellnessLed {...landingPageData.teamData} />
+      {/* <WellnessLed {...landingPageData.teamData} /> */}
+      <DoLessAndFeelMore {...landingPageData.doLessAndFeelMoreData} />
       <CommonSlider
         {...homePageData.PressFeatures}
         wrapperSliderClassName="demo "
         sectionClassName="bg-background2"
       />
+      <Testimonial {...landingPageData.testimonialData} />
       <CommonSlider
         {...homePageData.partners}
         wrapperSliderClassName="demo"
-        sectionClassName="bg-[#E9E7E2]"
+        sectionClassName="bg-[#e9e7e2] border-b-[0.5px] border-primary"
       />
       <SectionWithContainer containerClassName="border border-primary bg-[#f5f1ef] md:rounded-3xl p-0!">
         <div className="md:rounded-3xl md:py-3 bg-white px-0">
           <Form2 rounded />
         </div>
       </SectionWithContainer>
-      <Testimonial {...landingPageData.testimonialData} />
     </main>
   );
 }
