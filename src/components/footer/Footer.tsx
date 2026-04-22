@@ -10,6 +10,8 @@ const Footer = () => {
       return null;
     case "/landing-page/":
       return <LandingFooter />;
+    case "/leisure-lp/":
+      return <LandingFooter />;
     default:
       return <WebSiteFooter />;
   }

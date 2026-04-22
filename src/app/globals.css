@@ -18,13 +18,13 @@
 
 
 body {
-  font-family: var(--font-montserrat), sans-serif;
+  font-family: var(--font-montserrat);
 }
 
 .primary-font {
-  font-family: var(--font-cormorant), sans-serif;
+  font-family: var(--font-cormorant);
 }
 
 .secondary-font {
-  font-family: var(--font-cormorantInfant), sans-serif;
+  font-family: var(--font-cormorantInfant);
 }

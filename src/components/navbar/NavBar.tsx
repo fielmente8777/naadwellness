@@ -9,9 +9,11 @@ const NavBar = () => {
       return null;
     case "/landing-page/":
       return null;
+    case "/leisure-lp/":
+      return null;
     default:
       return <WebSiteNavbar />;
   }
-}
+};
 
 export default NavBar;

@@ -43,7 +43,10 @@ const WebSiteNavbar = () => {
                 <CiMenuBurger size={25} color="#fff" />
               </div>
 
-              <Link href="/" className="block md:w-28 w-22 relative aspect-[4/1.45]">
+              <Link
+                href="/"
+                className="block md:w-28 w-22 relative aspect-[4/1.45]"
+              >
                 <Image
                   src="/logo.png"
                   alt="logo"
@@ -65,7 +68,11 @@ const WebSiteNavbar = () => {
           </Container>
         </nav>
       </header>
-
+      <div
+        className={`mt-16 ${
+          pathName === "/" ? "hidden" : "block"
+        }`}
+      />
       <MobileNavbar isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
     </>
   );

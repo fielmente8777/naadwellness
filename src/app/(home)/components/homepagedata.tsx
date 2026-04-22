@@ -46,7 +46,7 @@ export const homePageData = {
     images: mediaCoveragePageData.press.images,
   },
   partners: {
-    title: "Partners",
+    // title: "Partners",
     images: [
       {
         src: "/partners/Artboard-1-100.jpg",

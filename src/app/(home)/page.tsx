@@ -15,12 +15,16 @@ import { homePageData } from "./components/homepagedata";
 import Journal from "./components/Journal";
 
 export default function Home() {
-  
+  const video = {
+    src: "https://eazotel-client-webp-images.s3.ap-south-1.amazonaws.com/Naad-Wellness/naad-web-V_2-1.mp4",
+    poster: "/bnr.jpg",
+  };
+
   return (
     <main className="background">
       <div className="">
         <VideoBanner
-          video={landingPageData.bannerData.video}
+          video={video}
           title="Welcome To Naad"
           subtitle="India’s Top Wellness Destination"
           buttonText="Curate My Stay"
