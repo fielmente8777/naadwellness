@@ -117,7 +117,8 @@ const LandingFooter = () => {
           ))}
 
           <div className="w-full md:rounded-3xl rounded-xl overflow-hidden max-md:aspect-4/3">
-            <LazyLoadedMap src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.7984438035096!2d77.1217087!3d28.9099391!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390dac15b171de69%3A0xd2104059b356617d!2sNaad%20Wellness!5e1!3m2!1sen!2sin!4v1776876015120!5m2!1sen!2sin"      />
+            <LazyLoadedMap src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.7984438035096!2d77.1217087!3d28.9099391!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390dac15b171de69%3A0xd2104059b356617d!2sNaad%20Wellness!5e1!3m2!1sen!2sin!4v1776876015120!5m2!1sen!2sin" />
+        </div>
         </div>
       </Container>
       <div className="bg-white h-0.5 w-full max_width" />
