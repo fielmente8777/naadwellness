@@ -1,19 +1,18 @@
+import Call from "@/components/ContactButton/Call";
+import Whatsapp from "@/components/ContactButton/WhatsApp";
 import Footer from "@/components/footer/Footer";
-import MarginTop from "@/components/MarginTop";
 import NavBar from "@/components/navbar/NavBar";
+import ImagePopUp from "@/components/popUps/ImagePopUp";
 import PillarPopup from "@/components/popUps/PillarPopup";
 import PopUpForm from "@/components/popUps/PopUpForm";
 import { WebProvider } from "@/context-api/WebContext";
+import { contact } from "@/utils/constent";
 import type { Metadata } from "next";
 import { Cormorant, Cormorant_Infant, Montserrat } from "next/font/google";
 import Image from "next/image";
+import Script from "next/script";
 import "./globals.css";
 import "./style.scss";
-import Whatsapp from "@/components/ContactButton/WhatsApp";
-import { contact } from "@/utils/constent";
-import Call from "@/components/ContactButton/Call";
-import ImagePopUp from "@/components/popUps/ImagePopUp";
-import Script from "next/script";
 
 const cormorant = Cormorant({
   variable: "--font-cormorant",
@@ -160,7 +159,7 @@ export default function RootLayout({
         <WebProvider>
           <div className="gtranslate_wrapper" style={{ display: "none" }}></div>
           <NavBar />
-          <MarginTop />
+          {/* <MarginTop /> */}
           {children}
           <Footer />
           <PillarPopup />

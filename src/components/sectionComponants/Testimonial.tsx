@@ -15,7 +15,7 @@ const Testimonial: React.FC<TestimonialType> = ({
   return (
     <Section
       defaultPadding={false}
-      className="bg-background2 grid md:grid-cols-2 grid-cols-1 items-center max-md:px-4 max-md:gap-4 max-md:py-12"
+      className="bg-background2 border-y-[0.5px] border-primary grid md:grid-cols-2 grid-cols-1 items-center max-md:px-4 max-md:gap-4 max-md:py-12"
     >
       <div className="w-full relative md:aspect-4/3 aspect-square md:block hidden">
         <Image src={src} alt={title} fill className="object-cover" />

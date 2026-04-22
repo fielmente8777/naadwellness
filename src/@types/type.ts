@@ -12,6 +12,7 @@ export interface SignatureTherapiesDataType {
   }[];
 }
 
+
 export interface RoomsType {
   title: string;
   rooms: {
@@ -112,4 +113,17 @@ export interface BlogType {
   author: string;
   image: string;
   content: string;
+}
+
+export interface ExperienceProps {
+  title: string;
+  description: string;
+  cards: {
+    title: string;
+    image: string;
+  }[];
+  cta: {
+    label: string;
+    href: string;
+  };
 }
