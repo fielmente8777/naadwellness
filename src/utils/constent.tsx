@@ -15,7 +15,7 @@ export const contact = {
   WhatsappCta: `https://wa.me/+919700376000?text=${enCodeText}`,
   formDomain: "naadwellness",
 
-  callCta : "tel:01246030400",
+  callCta : "tel:+918222959646",
   // formDomain: "sumittest11157821", //for testing
 };
 
