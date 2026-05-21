@@ -115,7 +115,6 @@ export const CommonData = {
         </strong>
         or call on 
         <strong>
-          <a href="tel:+911246030400" target="_blank" rel="noopener noreferrer" >+91-124-6030400</a>, 
           <a href="tel:+918222959646" target="_blank" rel="noopener noreferrer" >+91 82229 59646</a>
         </strong>
         with your requirement for <strong>wellness package / medical treatment</strong> and making reservation.

@@ -5,7 +5,7 @@ export const experiencesList = [
     duration: "3 Nights",
     description:
       "A brief immersive reset to restore energy, clarity, and daily rhythm.",
-
+    pageLink: "the-naad-experience",
     priceINR: 16500,
     originalPriceINR: 17000,
     currency: "INR",
@@ -20,7 +20,7 @@ export const experiencesList = [
     duration: "5/7/10/14 Nights",
     description:
       "A gentle rejuvenation retreat to restore vitality and inner balance.",
-
+    pageLink: "punarnava",
     priceINR: 22000,
     originalPriceINR: 22500,
     currency: "INR",
@@ -35,7 +35,7 @@ export const experiencesList = [
     duration: "5/7/10 Nights",
     description:
       "A calming retreat to ease stress, quiet the mind, and restore emotional balance.",
-
+    pageLink: "de-stress-at-naad",
     priceINR: 22000,
     originalPriceINR: 22500,
     currency: "INR",
@@ -50,7 +50,7 @@ export const experiencesList = [
     duration: "5/7/10 Nights",
     description:
       "A cleansing journey to support digestion, detoxification, and renewed energy.",
-
+    pageLink: "detox-at-naad",
     priceINR: 22000,
     originalPriceINR: 22500,
     currency: "INR",
@@ -65,7 +65,7 @@ export const experiencesList = [
     duration: "5/10/14 Nights",
     description:
       "Deep Ayurvedic immersion using sensory therapies and dosha-specific treatments.",
-
+    pageLink: "the-india-experience",
     priceINR: 22000,
     originalPriceINR: 22500,
     currency: "INR",
@@ -80,7 +80,7 @@ export const experiencesList = [
     duration: "5/7/10 Nights",
     description:
       "A restorative beauty retreat to enhance natural glow and skin vitality.",
-
+    pageLink: "nikhaar-by-naad",
     priceINR: 22000,
     originalPriceINR: 22500,
     currency: "INR",
@@ -97,7 +97,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports joint comfort, flexibility, and ease of movement.",
-
+    pageLink: "musculoskeletal-pain-and-flexibility-management-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -112,7 +112,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Helps regulate blood sugar and support metabolic balance.",
-
+    pageLink: "diabetes-metabolic-regulation-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -127,7 +127,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports healthy cholesterol levels and lipid metabolism.",
-
+    pageLink: "cholesterol-management-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -142,7 +142,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Encourages balanced blood pressure through stress and lifestyle support.",
-
+    pageLink: "blood-pressure-stress-regulation-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -157,7 +157,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Helps ease recurring headaches and migraine-related tension.",
-
+    pageLink: "migraine-headache-management-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -172,7 +172,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports clearer breathing and improved lung function.",
-
+    pageLink: "respiratory-function-enhancement-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -187,7 +187,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Improves spinal alignment, stability, and postural comfort.",
-
+    pageLink: "spine-health-management-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -202,7 +202,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Aids recovery from strain while restoring mobility and strength.",
-
+    pageLink: "sports-injury-mobility-support-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -217,7 +217,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports hormonal harmony across key phases of women’s health.",
-
+    pageLink: "womens-health-hormonal-balance-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -232,7 +232,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Encourages sustainable weight balance and healthier routines.",
-
+    pageLink: "weight-management-lifestyle-improvement-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -247,7 +247,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports mobility, vitality, and overall wellbeing in ageing.",
-
+    pageLink: "elder-care-healthy-ageing-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -262,7 +262,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports functional recovery, balance, and coordination after stroke.",
-
+    pageLink: "post-stroke-healing-functional-revival-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -277,7 +277,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Assists healing by restoring strength and mobility post-surgery.",
-
+    pageLink: "surgical-recovery-restorative-wellness-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -292,7 +292,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports strength, immunity, and wellbeing after cancer treatment.",
-
+    pageLink: "cancer-rehabilitation-immunity-support-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -307,7 +307,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Supports reproductive health and postnatal recovery.",
-
+    pageLink: "pre-pregnancy-post-delivery-wellness-support-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",
@@ -322,7 +322,7 @@ export const experiencesList = [
     duration: "7/10/14/21/28 Nights",
     description:
       "Restores digestive balance while supporting long-term gut health.",
-
+    pageLink: "gut-health-digestive-wellness-program",
     priceINR: 28000,
     originalPriceINR: 29000,
     currency: "INR",

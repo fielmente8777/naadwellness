@@ -165,7 +165,7 @@ export default function RootLayout({
           <PillarPopup />
           <PopUpForm />
           <ImagePopUp />
-          <Whatsapp whatsAppNumber={contact.phone[2]} />
+          <Whatsapp />
           <Call callNumber={contact.phone[1]} />
           {/* <!-- Eazbot Script (Next.js) --> */}
           <Script id="chatbot-config" strategy="afterInteractive">

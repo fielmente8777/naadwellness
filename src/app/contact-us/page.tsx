@@ -38,7 +38,7 @@ const ContactUsPageData = [
     title: "Contact number",
     href: `tel:${phone}`,
     label: phone,
-    icon: i === 2 ? <WhatsAppIcon /> : <CallIcon />,
+    icon: i === 1 ? <WhatsAppIcon /> : <CallIcon />,
   })),
   {
     title: "Email",

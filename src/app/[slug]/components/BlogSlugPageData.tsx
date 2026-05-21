@@ -2108,7 +2108,7 @@ export const BlogSlugPageData = [
 
 <p>Connect with our team to learn more or schedule a visit.</p>
 
-<p>📞 Call: <a href="tel:+91-124-6030400"><strong><em>+91-124-6030400</em></strong></a>, <a href="tel:8222959646"><strong>+91-8222959646</strong></a><a href="tel:"> </a>| 📧 Email: <a href="mailto:frontoffice@naadwellness.com"><strong><em>frontoffice@naadwellness.com</em></strong></a> , <strong><a href="mailto:namaste@naadwellness.com">namaste@naadwellness.com</a></strong></p>
+<p>📞 Call:  <a href="tel:8222959646"><strong>+91-8222959646</strong></a><a href="tel:"> </a>| 📧 Email: <a href="mailto:frontoffice@naadwellness.com"><strong><em>frontoffice@naadwellness.com</em></strong></a> , <strong><a href="mailto:namaste@naadwellness.com">namaste@naadwellness.com</a></strong></p>
 `,
   },
   {

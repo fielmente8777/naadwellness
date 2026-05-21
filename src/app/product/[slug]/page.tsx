@@ -26,6 +26,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Params) {
   const pages = await params;
   const page = await SlugPageData.find((page) => page.slug === pages.slug);
+  if (!page) {
+    return {
+      title: "Therapy not found | NAAD Wellness",
+      description: "The therapy you are looking for does not exist.",
+    };
+  }
   return {
     title: page?.metaData.title,
     description: page?.metaData.description,

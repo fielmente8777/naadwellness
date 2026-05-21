@@ -23,6 +23,12 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Params) {
   const pages = await params;
   const page = await SlugPageData.find((page) => page.slug === pages.slug);
+  if (!page) {
+    return {
+      title: "Therapy not found | NAAD Wellness",
+      description: "The therapy you are looking for does not exist.",
+    };
+  }
   return {
     title: page?.metaData.title,
     description: page?.metaData.description,
@@ -62,7 +68,11 @@ const page = async (props: Params) => {
 
   return (
     <main className="background">
-      <SectionWithContainer defaultPadding={false} sectionClassName="bg-white lg:py-16" containerClassName="px-0!">
+      <SectionWithContainer
+        defaultPadding={false}
+        sectionClassName="bg-white lg:py-16"
+        containerClassName="px-0!"
+      >
         <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
           <div className="flex flex-col gap-10 max-md:order-2 max-md:px-4 max-md:pb-8">
             <Link

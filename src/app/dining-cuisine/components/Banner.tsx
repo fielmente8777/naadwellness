@@ -83,8 +83,8 @@ const Banner: React.FC<BannerProps> = ({
             <LinkButton
               arrowIcon={false}
               className="rounded-full mt-3 bg-primary text-white border-none italic secondary-font px-12 h-fit"
-              href={contactSection.links[4].href}
-              label={contactSection.links[4].label}
+              href={contactSection.links[3].href}
+              label={contactSection.links[3].label}
             />
           </div>
         </div>

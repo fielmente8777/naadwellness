@@ -9,6 +9,7 @@ interface Experience {
   name: string;
   duration: string;
   description: string;
+  pageLink: string;
   cta: {
     label: string;
     href: string;
@@ -94,11 +95,7 @@ export default function ExperiencesGrid({ experiences }: ExperiencesGridProps) {
               </p>
 
               <Link
-                href={`/product/${item.name
-                  .toLowerCase()
-                  .trim()
-                  .replace(/[^a-z0-9]+/g, "-")
-                  .replace(/^-+|-+$/g, "")}`}
+                href={`/product/${item.pageLink}`}
                 className="mt-5 bg-[#EFE9E5] secondary-font italic font-medium text-[#6F4E45] text-base py-2 rounded-full text-center hover:bg-[#E5DCD6] transition"
               >
                 {item.cta.label}

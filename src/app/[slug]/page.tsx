@@ -39,12 +39,19 @@ function getRandomPosts(currentSlug: string, count = 2) {
 export async function generateMetadata({ params }: Params) {
   const pages = await params;
   const page = await BlogSlugPageData.find((page) => page.slug === pages.slug);
+
+  if (!page) {
+    return {
+      title: "Blog Post not found | NAAD Wellness",
+      description: "The blog post you are looking for does not exist.",
+    };
+  }
   return {
     title: page?.metaData.title,
     description: page?.metaData.description,
     keywords: page?.metaData.keyWords,
     alternate: {
-      canonical: `https://naadwellness.com/therapy/${page?.slug}/`,
+      canonical: `https://naadwellness.com/blog/${page?.slug}/`,
     },
     openGraph: {
       title: page?.metaData.title,

@@ -15,6 +15,7 @@ interface Programme {
   name: string;
   duration: string;
   description: string;
+ pageLink: string;
   cta: {
     label: string;
     href: string;
@@ -33,7 +34,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
     <Section className="relative healing-programmes">
       <Container className="max-w-7xl mx-auto px-6">
         {/* Title */}
-        
+
         <SectionHeading title={title} textCenter wrapperClassName="mb-12" />
 
         {/* Swiper */}
@@ -64,7 +65,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
 
               {/* Category */}
               <p className="text-xs tracking-widest text-[#9C7C6E] mt-4 uppercase">
-                {item.packageType.replace(" Packages", "")}
+                {(item.packageType || "").replace(" Packages", "")}
               </p>
 
               {/* Title */}
@@ -79,10 +80,7 @@ export default function HealingProgrammes({ title, programmes }: Props) {
 
               {/* CTA */}
               <Link
-                href={`/product/${item.name.toLowerCase()
-                  .trim()
-                  .replace(/[^a-z0-9]+/g, "-")
-                  .replace(/^-+|-+$/g, "")}`}
+                href={`/product/${item.pageLink}`}
                 className="inline-flex items-center gap-2 text-sm text-[#6F4E45] mt-4 hover:underline"
               >
                 Read more →

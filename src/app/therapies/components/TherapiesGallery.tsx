@@ -5,6 +5,7 @@ interface Therapy {
   title: string;
   description: string;
   image?: string;
+  slug: string;
 }
 
 interface Props {
@@ -21,13 +22,7 @@ export default function TherapiesGallery({ therapies }: Props) {
             <div key={index} className="group">
               {/* Image */}
               <Link
-                href={`/therapy/${therapy.title
-                  .normalize("NFD")
-                  .replace(/[\u0300-\u036f]/g, "")
-                  .toLowerCase()
-                  .trim()
-                  .replace(/[^a-z0-9]+/g, "-")
-                  .replace(/^-+|-+$/g, "")}`}
+                href={`/therapy/${therapy.slug}`}
                 className="relative block w-full aspect-square overflow-hidden rounded-xl"
               >
                 <Image

@@ -251,7 +251,7 @@ export const SlugPageData = [
   },
   // ---------------- Medical Packages ----------------
   {
-    slug: "musculoskeletal-pain-flexibility-management-program",
+    slug: "musculoskeletal-pain-and-flexibility-management-program",
     metaData: {
       title: "Musculoskeletal Pain & Flexibility Management Program",
       description: "",
