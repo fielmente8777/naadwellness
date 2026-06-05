@@ -4,7 +4,9 @@ Please share details about suitable packages, availability, and next steps.
 Thank you.`);
 export const contact = {
   email: "namaste@naadwellness.com",
-  phone: [ "+91 82229 59646","+91 97003 76000"],
+  phone: ["+91 82229 59646",
+    // "+91 97003 76000"
+  ],
   address: "Naad Marg, Ansal Sushant City, Sector 62, Kundli, Delhi NCR 131028, India",
   addressLink: "https://maps.app.goo.gl/wHAAjT7joffNqRC87",
   socialMedia: {
@@ -15,7 +17,7 @@ export const contact = {
   WhatsappCta: `https://wa.me/+918222959646?text=${enCodeText}`,
   formDomain: "naadwellness",
 
-  callCta : "tel:+918222959646",
+  callCta: "tel:+918222959646",
   // formDomain: "sumittest11157821", //for testing
 };
 
