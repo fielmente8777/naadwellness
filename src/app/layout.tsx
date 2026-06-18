@@ -126,6 +126,19 @@ export default function RootLayout({
         </noscript>
         {/* <!-- End Meta Pixel Code --> */}
 
+        {/* <!-- Google tag (gtag.js) --> */}
+        <Script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-R05K2XBR48"
+        ></Script>
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'G-R05K2XBR48');`}
+        </Script>
+
         {/* <!-- Google Tag Manager --> */}
         <Script
           id="gtm-script"
