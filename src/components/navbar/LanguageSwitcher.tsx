@@ -6,17 +6,24 @@ import { IoIosArrowDown } from "react-icons/io";
 import useClickOutside from "@/hooks/useClickOutside";
 
 /* ---------- helpers ---------- */
-const getCookieLang = (allowed: string[]) => {
-  if (typeof document === "undefined") return "en";
+declare global {
+  interface Window {
+    doGTranslate?: (langPair: string) => void;
+  }
+}
 
-  const match = document.cookie
-    .split("; ")
-    .find((c) => c.startsWith("googtrans="));
-
-  if (!match) return "en";
-
-  const lang = match.split("/").pop();
-  return lang && allowed.includes(lang) ? lang : "en";
+// GTranslate (float.js) stores the active language in localStorage
+const getStoredLang = (allowed: string[]) => {
+  if (typeof window === "undefined") return "en";
+  try {
+    const stored = JSON.parse(
+      localStorage.getItem("__GT_TRANSLATE_LANGS") || "null"
+    );
+    const lang = stored?.tgtLang;
+    return typeof lang === "string" && allowed.includes(lang) ? lang : "en";
+  } catch {
+    return "en";
+  }
 };
 
 const LanguageSwitcher = () => {
@@ -43,7 +50,7 @@ const LanguageSwitcher = () => {
 
   /* ✅ Lazy initialization (NO effect, NO warning) */
   const [selectedLanguage, setSelectedLanguage] = useState(() =>
-    getCookieLang(allowedLangs)
+    getStoredLang(allowedLangs)
   );
   const [openDropdown, setOpenDropdown] = useState(false);
 
@@ -54,30 +61,32 @@ const LanguageSwitcher = () => {
     const lang = pendingLangRef.current;
     pendingLangRef.current = null;
 
-    // cookies
-    document.cookie = `googtrans=/en/${lang}; path=/; max-age=31536000`;
-    document.cookie = `googtrans=/en/${lang}; domain=.${window.location.hostname}; path=/; max-age=31536000`;
+    // stop GTranslate's browser-language auto-detect from overriding the user's choice
+    try {
+      localStorage.setItem("gt_autoswitch", "1");
+    } catch {}
 
-    // trigger GTranslate
+    // trigger GTranslate ("en|en" restores the original page)
+    const tryTranslate = () => {
+      if (typeof window.doGTranslate === "function") {
+        window.doGTranslate(`en|${lang}`);
+        return true;
+      }
+      return false;
+    };
+
+    if (tryTranslate()) return;
+
+    // float.js may not be loaded yet – retry for up to 10s
     const interval = setInterval(() => {
-      const select = document.querySelector(
-        ".goog-te-combo"
-      ) as HTMLSelectElement | null;
-
-      if (select) {
-        select.value = lang;
-        select.dispatchEvent(new Event("change"));
-        clearInterval(interval);
-      }
+      if (tryTranslate()) clearInterval(interval);
     }, 100);
+    const timeout = setTimeout(() => clearInterval(interval), 10000);
 
-    // fallback reload
-    setTimeout(() => {
+    return () => {
       clearInterval(interval);
-      if (!document.documentElement.className.includes("translated")) {
-        window.location.reload();
-      }
-    }, 2000);
+      clearTimeout(timeout);
+    };
   }, [selectedLanguage]);
 
   const changeLanguage = (lang: string) => {
