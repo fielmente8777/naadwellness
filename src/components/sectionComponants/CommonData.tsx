@@ -64,11 +64,11 @@ export const CommonData = {
     title: "Care, Led by Experience",
     members: [
       {
-        role: "Chief Ayurveda Consultant",
-        name: "Dr. Hrishikesh Ashok",
-        src: "/Hrishikesh-Ashok.jpg",
+        role: "A lifestyle correction expert",
+        name: "Dr. Pragya",
+        src: "/Dr. Pragya.jpg",
         description:
-          "A fifth generation Ayurvedic doctor with more than 10 years of clinical experience, Dr. Hrishikesh specialises in Panchakarma and sports rehabilitation. He holds an MS in Ayurvedic surgery from SSR Ayurveda Medical College & Hospital and is a graduate of JSS Ayurveda Medical College & Hospital.",
+          "She has worked with Dabur, Kapiva & ministry of Ayush . Clinical practice from past 7 years . Specialised in Gynaecology health & panchkarma therapies.",
       },
       {
         role: "Head Chef",
@@ -78,11 +78,11 @@ export const CommonData = {
           "The 'Millet Chef', chef Sahajan brings over 16 years of culinary experience and specialises in the 'tridosha' form of cooking, based on the principles of Ayurveda. He uses fresh seasonal produce, including herbs from Naad’s kitchen garden to create delectable wellness cuisines.",
       },
       {
-        role: "Sr. Ayurveda Consultant",
-        name: "Dr. Sreelakshmi K",
-        src: "/Sreelakshmi.jpg",
+        role: "Ayurveda Consultant",
+        name: "Dr. Shalini Goswami",
+        src: "/Dr. Shalini Goswami.jpg",
         description:
-          "An MD from SSR Ayurveda Medical College and a graduate of the JSS Ayurveda Medical College, Dr. Sreelakshmi has over five years of professional experience, specialising in gynaecological health and Panchakarma therapies. She has worked with leading Ayurvedic hospitals.",
+          "Dr. Shalini Goswami holds a Bachelor of Ayurvedic Medicine and Surgery (BAMS) degree and has clinical experience in Ayurvedic healthcare and emergency medicine. Her areas of specialization include Naadi Pariksha (Pulse Diagnosis), Panchakarma Therapies, Gynecological Disorders, Infertility, and Lifestyle Disorders. With a result-oriented and patient-centered approach, she is dedicated to promoting holistic wellness through traditional Ayurvedic principles and personalized healthcare guidance.",
       },
     ],
   },
