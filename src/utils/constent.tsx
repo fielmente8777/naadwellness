@@ -4,14 +4,14 @@ Please share details about suitable packages, availability, and next steps.
 Thank you.`);
 export const contact = {
   email: "namaste@naadwellness.com",
-<<<<<<< HEAD
-  phone: [ "+91 82229 59646"],
-=======
-  phone: ["+91 82229 59646",
+
+  phone: [
+    "+91 82229 59646",
     // "+91 97003 76000"
   ],
->>>>>>> 6617255297ca6c7f92aba7aee553b33223f614c6
-  address: "Naad Marg, Ansal Sushant City, Sector 62, Kundli, Delhi NCR 131028, India",
+
+  address:
+    "Naad Marg, Ansal Sushant City, Sector 62, Kundli, Delhi NCR 131028, India",
   addressLink: "https://maps.app.goo.gl/wHAAjT7joffNqRC87",
   socialMedia: {
     facebook: "https://www.facebook.com/NaadWellness/",
