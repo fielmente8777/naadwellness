@@ -63,6 +63,7 @@ export const CommonData = {
   careTeamSection: {
     title: "Care, Led by Experience",
     members: [
+      
       {
         role: "A lifestyle correction expert",
         name: "Dr. Pragya",
