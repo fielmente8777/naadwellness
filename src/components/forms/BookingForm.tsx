@@ -2,6 +2,7 @@
 import { experiencesList } from "@/app/experiences-at-naad/components/experiencespagedata";
 import { useWebContext } from "@/context-api/WebContext";
 import { useUnifiedBookingForm } from "@/hooks/useUnifiedBookingForm";
+import { useRouter } from "next/navigation";
 import { useState } from "react";
 import DatePicker from "react-datepicker";
 import "react-datepicker/dist/react-datepicker.css";
@@ -47,6 +48,7 @@ const time = [
 
 const BookingForm = ({ onSuccess }: BookingFormProps) => {
   const { isOpenPopUpForm, setIsOpenPopUpForm } = useWebContext();
+  const router = useRouter();
   const [startDate, setStartDate] = useState<Date | null>(null);
   const [endDate, setEndDate] = useState<Date | null>(null);
 
@@ -64,15 +66,24 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
     onSubmitSuccess: () => {
       if (isOpenPopUpForm) setIsOpenPopUpForm(false);
       if (onSuccess) onSuccess();
-      window.open("/thank-you", "_blank");
+      router.push("/thank-you/");
     },
   });
+
+  // Format as YYYY-MM-DD in the visitor's local time. (toISOString() converts to
+  // UTC, which shifts the date back by one day for IST visitors.)
+  const toLocalDateString = (date: Date) => {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, "0");
+    const d = String(date.getDate()).padStart(2, "0");
+    return `${y}-${m}-${d}`;
+  };
 
   // Handle date change for check-in
   const handleCheckInChange = (date: Date | null) => {
     setStartDate(date);
     if (date) {
-      const formattedDate = date.toISOString().split("T")[0];
+      const formattedDate = toLocalDateString(date);
       setFieldValue("checkIn", formattedDate);
 
       // If check-out date is before check-in date, clear it
@@ -89,7 +100,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
   const handleCheckOutChange = (date: Date | null) => {
     setEndDate(date);
     if (date) {
-      const formattedDate = date.toISOString().split("T")[0];
+      const formattedDate = toLocalDateString(date);
       setFieldValue("checkOut", formattedDate);
     } else {
       setFieldValue("checkOut", "");
@@ -114,6 +125,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
             type="text"
             placeholder="John Doe"
             name="fullName"
+            autoComplete="name"
             value={formData.fullName}
             onChange={handleChange}
             className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
@@ -133,6 +145,8 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
               type="tel"
               placeholder="+91 - 9999999999"
               name="phone"
+              autoComplete="tel-national"
+              inputMode="numeric"
               value={formData.phone}
               onChange={handleChange}
               className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
@@ -148,6 +162,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
               type="email"
               placeholder="doe@gmail.com"
               name="email"
+              autoComplete="email"
               value={formData.email}
               onChange={handleChange}
               className="w-full bg-white mt-1 px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-1 focus:ring-primary"
@@ -246,7 +261,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
                 </option>
               ))}
             </select>
-            {errors.program && (
+            {errors.time && (
               <p className="text-red-500 text-sm mt-1">{errors.time}</p>
             )}
           </div>
@@ -302,6 +317,7 @@ const BookingForm = ({ onSuccess }: BookingFormProps) => {
         <button
           type="submit"
           disabled={isSubmitting}
+          aria-busy={isSubmitting}
           className="bg-primary w-full text-white px-8 py-3 rounded-full mt-4 hover:opacity-90 transition disabled:opacity-50"
         >
           {isSubmitting ? (

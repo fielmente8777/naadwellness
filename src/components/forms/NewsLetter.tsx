@@ -1,60 +1,108 @@
 "use client";
-import { contact } from "@/utils/constent";
-import { useState } from "react";
+import { useRef, useState } from "react";
+
+const NEWSLETTER_API = "https://gian-1eve.onrender.com/newsletter/subscribe";
+const REQUEST_TIMEOUT_MS = 20000;
+
+type Status = { type: "success" | "error"; text: string } | null;
 
 const NewsLetter = () => {
-  const host = "https://eazotel.eazotel.com/api/dashboard/editnewsletter";
-
   const [email, setEmail] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [status, setStatus] = useState<Status>(null);
+  // Synchronous lock so a double click / Enter can't subscribe twice.
+  const lockRef = useRef(false);
 
-  const handleNewsletter = async () => {
-    if (!email) return;
+  const handleNewsletter = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (lockRef.current) return;
 
-    const data = {
-      Domain: contact.formDomain,
-      email,
-    };
+    const value = email.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+      setStatus({ type: "error", text: "Please enter a valid email address." });
+      return;
+    }
+
+    lockRef.current = true;
+    setIsSubmitting(true);
+    setStatus(null);
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
 
     try {
-      const response = await fetch(host, {
+      const res = await fetch(NEWSLETTER_API, {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(data),
+        headers: { "Content-Type": "application/json" },
+        signal: controller.signal,
+        body: JSON.stringify({ site: window.location.hostname, email: value }),
       });
+      const body = await res.json().catch(() => null);
 
-      if (!response.ok) {
-        throw new Error(`Request failed: ${response.status}`);
+      if (body?.success) {
+        setStatus({ type: "success", text: "Thank you for subscribing!" });
+        setEmail("");
+      } else {
+        setStatus({
+          type: "error",
+          text:
+            body?.error?.message || "Something went wrong. Please try again.",
+        });
       }
-
-      const result = await response.json();
-      console.log("Newsletter subscribed:", result);
-
-      setEmail("");
     } catch (error) {
       console.error("Newsletter error:", error);
+      setStatus({
+        type: "error",
+        text: "Something went wrong. Please try again.",
+      });
+    } finally {
+      clearTimeout(timeoutId);
+      lockRef.current = false;
+      setIsSubmitting(false);
     }
   };
 
   return (
-    <div className="flex border-b border-white/50">
-      <input
-        type="email"
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-        className="w-full px-1 py-2 outline-none focus-outline-none bg-transparent placeholder:text-white/70 text-white"
-        placeholder="Enter email here*"
-      />
-      <button
-        type="button"
-        onClick={handleNewsletter}
-        className="cursor-pointer aspect-4/6 flex items-center justify-end"
+    <form onSubmit={handleNewsletter}>
+      <div className="flex border-b border-white/50">
+        <input
+          type="email"
+          name="email"
+          required
+          autoComplete="email"
+          value={email}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            if (status) setStatus(null);
+          }}
+          className="w-full px-1 py-2 outline-none focus-outline-none bg-transparent placeholder:text-white/70 text-white"
+          placeholder="Enter email here*"
+          aria-label="Email address"
+        />
+        <button
+          type="submit"
+          disabled={isSubmitting}
+          aria-busy={isSubmitting}
+          className="cursor-pointer aspect-4/6 flex items-center justify-end disabled:opacity-60"
+        >
+          <span className="sr-only">Subscribe</span>
+          {isSubmitting ? (
+            <span className="block w-3.5 h-3.5 border-2 border-white border-t-transparent rounded-full animate-spin" />
+          ) : (
+            <RightArrow />
+          )}
+        </button>
+      </div>
+      <p
+        role="status"
+        aria-live="polite"
+        className={`text-sm mt-2 min-h-5 ${
+          status?.type === "error" ? "text-red-200" : "text-white"
+        }`}
       >
-        <span className="sr-only">Subscribe</span>
-        <RightArrow />
-      </button>
-    </div>
+        {status?.text}
+      </p>
+    </form>
   );
 };
 

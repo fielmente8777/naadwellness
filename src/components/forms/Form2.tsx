@@ -11,6 +11,7 @@ import {
   FillPhoneIcon,
   UserIcon,
 } from "@/utils/icons";
+import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
 
 interface QuickBookingFormProps {
@@ -29,9 +30,9 @@ const Form2: React.FC<QuickBookingFormProps> = ({
   );
 
   const [isVillaDropdownOpen, setIsVillaDropdownOpen] = useState(false);
-  const [countryCode, setCountryCode] = useState("+91");
   const villaDropDownRef = useRef<HTMLDivElement | null>(null);
   const { setIsOpenPopUpForm2, isOpenPopUpForm2 } = useWebContext();
+  const router = useRouter();
   const {
     formData,
     errors,
@@ -46,7 +47,7 @@ const Form2: React.FC<QuickBookingFormProps> = ({
     onSubmitSuccess: () => {
       if (isOpenPopUpForm2) setIsOpenPopUpForm2(false);
       if (onSuccess) onSuccess();
-      window.open("/thank-you", "_blank");
+      router.push("/thank-you/");
     },
   });
 
@@ -55,6 +56,10 @@ const Form2: React.FC<QuickBookingFormProps> = ({
       setIsVillaDropdownOpen(false);
     }
   });
+
+  // Country code lives in the shared form state so it is sent with the lead
+  // (previously it was kept locally and every lead went out as +91).
+  const countryCode = formData.countryCode;
 
   const handleVillaSelect = (villa: string) => {
     setFieldValue("villa", villa);
@@ -77,6 +82,7 @@ const Form2: React.FC<QuickBookingFormProps> = ({
         <input
           type="text"
           name="fullName"
+          autoComplete="name"
           aria-label="Full Name*"
           placeholder="Full Name"
           onChange={handleChange}
@@ -101,7 +107,7 @@ const Form2: React.FC<QuickBookingFormProps> = ({
           <select
             aria-label="Country Code"
             value={countryCode}
-            onChange={(e) => setCountryCode(e.target.value)}
+            onChange={(e) => setFieldValue("countryCode", e.target.value)}
             className="text-dark placeholder:text-[#9C9C9C] focus:outline-none w-full bg-transparent"
             style={{ width: `${countryCode.length * 2}ch` }}
           >
@@ -115,6 +121,8 @@ const Form2: React.FC<QuickBookingFormProps> = ({
           <input
             type="tel"
             name="phone"
+            autoComplete="tel-national"
+            inputMode="numeric"
             aria-label="Phone Number*"
             placeholder="Ph Number"
             onChange={handleChange}
@@ -140,6 +148,7 @@ const Form2: React.FC<QuickBookingFormProps> = ({
           <input
             type="email"
             name="email"
+            autoComplete="email"
             aria-label="Email Id*"
             placeholder="Email ID"
             onChange={handleChange}
@@ -221,6 +230,7 @@ const Form2: React.FC<QuickBookingFormProps> = ({
           aria-label="Book Now"
           className="text-center bg-primary py-4 w-full h-full text-white md:rounded-full hover:bg-primary duration-300 transition-all ease-in-out capitalize disabled:opacity-50"
           disabled={isSubmitting}
+          aria-busy={isSubmitting}
         >
           {isSubmitting ? (
             <span className="border-t-2 border-white w-6 h-6 rounded-full animate-spin mx-auto block" />

@@ -1,5 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
-import axios from "axios";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { useDebounce } from "./useDebounce";
 import {
   BookingFormData,
@@ -7,6 +6,13 @@ import {
   UseBookingFormProps,
 } from "@/@types/bookingForm.types";
 import { contact } from "@/utils/constent";
+
+const LEAD_API_URL = "https://nexon.eazotel.com/eazotel/addcontacts";
+const REQUEST_TIMEOUT_MS = 20000;
+// Same person (email + phone) re-submitting within this window is treated as a
+// duplicate: no new lead is created, they are simply taken to the thank-you page.
+const DUPLICATE_WINDOW_MS = 10 * 60 * 1000;
+const LAST_LEAD_KEY = "naad_last_lead";
 
 const initialFormData: BookingFormData = {
   fullName: "",
@@ -23,6 +29,37 @@ const initialFormData: BookingFormData = {
   time: "",
 };
 
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const PHONE_RE = /^[0-9]{10,15}$/;
+
+const validateEmail = (email: string): boolean => EMAIL_RE.test(email.trim());
+const validatePhone = (phone: string): boolean => PHONE_RE.test(phone.trim());
+
+const leadFingerprint = (data: BookingFormData) =>
+  `${data.email.trim().toLowerCase()}|${data.countryCode}${data.phone.trim()}`;
+
+const isRecentDuplicate = (fingerprint: string): boolean => {
+  try {
+    const raw = sessionStorage.getItem(LAST_LEAD_KEY);
+    if (!raw) return false;
+    const { fp, at } = JSON.parse(raw) as { fp: string; at: number };
+    return fp === fingerprint && Date.now() - at < DUPLICATE_WINDOW_MS;
+  } catch {
+    return false;
+  }
+};
+
+const rememberLead = (fingerprint: string) => {
+  try {
+    sessionStorage.setItem(
+      LAST_LEAD_KEY,
+      JSON.stringify({ fp: fingerprint, at: Date.now() })
+    );
+  } catch {
+    // storage unavailable (private mode etc.) — the in-memory lock still applies
+  }
+};
+
 export const useUnifiedBookingForm = ({
   createdFrom,
   includeProgram = false,
@@ -34,27 +71,33 @@ export const useUnifiedBookingForm = ({
   const [formData, setFormData] = useState<BookingFormData>(initialFormData);
   const [errors, setErrors] = useState<FormErrors>({});
 
+  // Synchronous lock: state updates are async, so a fast double-click (or
+  // Enter + click) could fire two requests before `isSubmitting` re-renders.
+  const submitLockRef = useRef(false);
+  const successTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(
+    () => () => {
+      if (successTimerRef.current) clearTimeout(successTimerRef.current);
+    },
+    []
+  );
+
   const debouncedEmail = useDebounce(formData.email, 500);
   const debouncedPhone = useDebounce(formData.phone, 500);
 
-  const validateEmail = (email: string): boolean =>
-    /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-
-  const validatePhone = (phone: string): boolean => {
-    const re = /^[0-9]{10,15}$/;
-    return re.test(phone);
-  };
-
   // Debounced Email Validation
   useEffect(() => {
-    if (debouncedEmail && !validateEmail(debouncedEmail)) {
-      setErrors((prev) => ({
-        ...prev,
-        email: "Invalid email format",
-      }));
-    } else if (debouncedEmail && validateEmail(debouncedEmail)) {
+    if (!debouncedEmail) return;
+    if (!validateEmail(debouncedEmail)) {
+      setErrors((prev) =>
+        prev.email ? prev : { ...prev, email: "Invalid email format" }
+      );
+    } else {
       setErrors((prev) => {
-        const { email, ...rest } = prev;
+        if (!prev.email) return prev;
+        const rest = { ...prev };
+        delete rest.email;
         return rest;
       });
     }
@@ -62,14 +105,16 @@ export const useUnifiedBookingForm = ({
 
   // Debounced Phone Validation
   useEffect(() => {
-    if (debouncedPhone && !validatePhone(debouncedPhone)) {
-      setErrors((prev) => ({
-        ...prev,
-        phone: "Phone must be 10-15 digits",
-      }));
-    } else if (debouncedPhone && validatePhone(debouncedPhone)) {
+    if (!debouncedPhone) return;
+    if (!validatePhone(debouncedPhone)) {
+      setErrors((prev) =>
+        prev.phone ? prev : { ...prev, phone: "Phone must be 10-15 digits" }
+      );
+    } else {
       setErrors((prev) => {
-        const { phone, ...rest } = prev;
+        if (!prev.phone) return prev;
+        const rest = { ...prev };
+        delete rest.phone;
         return rest;
       });
     }
@@ -77,99 +122,105 @@ export const useUnifiedBookingForm = ({
 
   const validateForm = useCallback((): boolean => {
     const newErrors: FormErrors = {};
-    let isValid = true;
 
     if (!formData.fullName.trim()) {
       newErrors.fullName = "Full name is required";
-      isValid = false;
     }
 
     if (!formData.phone.trim()) {
       newErrors.phone = "Phone number is required";
-      isValid = false;
     } else if (!validatePhone(formData.phone)) {
       newErrors.phone = "Phone must be 10-15 digits";
-      isValid = false;
     }
 
     if (!formData.email.trim()) {
       newErrors.email = "Email is required";
-      isValid = false;
     } else if (!validateEmail(formData.email)) {
       newErrors.email = "Invalid email format";
-      isValid = false;
     }
 
     if (includeProgram && !formData.program) {
       newErrors.program = "Please select a program";
-      isValid = false;
     }
     if (includeProgram && !formData.time) {
       newErrors.time = "Please select preferred time";
-      isValid = false;
     }
 
     if (includeVilla && !formData.villa) {
       newErrors.villa = "Please select a package";
-      isValid = false;
     }
 
     setErrors(newErrors);
-    return isValid;
+    return Object.keys(newErrors).length === 0;
   }, [formData, includeProgram, includeVilla]);
 
-  const handleChange = (
-    e: React.ChangeEvent<
-      HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
-    >
-  ) => {
-    const { name, value } = e.target;
+  const clearFieldError = useCallback((field: keyof FormErrors) => {
+    setErrors((prev) => {
+      if (!prev[field]) return prev;
+      const next = { ...prev };
+      delete next[field];
+      return next;
+    });
+  }, []);
 
-    setFormData((prev) => ({
-      ...prev,
-      [name]: value,
-    }));
+  const handleChange = useCallback(
+    (
+      e: React.ChangeEvent<
+        HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+      >
+    ) => {
+      const { name, value } = e.target;
+      setFormData((prev) => ({ ...prev, [name]: value }));
+      clearFieldError(name as keyof FormErrors);
+    },
+    [clearFieldError]
+  );
 
-    // Clear error for this field
-    if (errors[name as keyof FormErrors]) {
-      setErrors((prev) => {
-        const newErrors = { ...prev };
-        delete newErrors[name as keyof FormErrors];
-        return newErrors;
-      });
-    }
-  };
+  const setFieldValue = useCallback(
+    (field: keyof BookingFormData, value: string) => {
+      setFormData((prev) => ({ ...prev, [field]: value }));
+      clearFieldError(field as keyof FormErrors);
+    },
+    [clearFieldError]
+  );
 
-  const setFieldValue = (field: keyof BookingFormData, value: string) => {
-    setFormData((prev) => ({
-      ...prev,
-      [field]: value,
-    }));
-
-    if (errors[field as keyof FormErrors]) {
-      setErrors((prev) => {
-        const newErrors = { ...prev };
-        delete newErrors[field as keyof FormErrors];
-        return newErrors;
-      });
-    }
-  };
-
-  const resetForm = () => {
+  const resetForm = useCallback(() => {
     setFormData(initialFormData);
     setErrors({});
+  }, []);
+
+  const finishSuccess = () => {
+    setSubmitSuccess(true);
+    resetForm();
+    onSubmitSuccess?.();
+    if (successTimerRef.current) clearTimeout(successTimerRef.current);
+    successTimerRef.current = setTimeout(() => setSubmitSuccess(false), 3000);
   };
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    // Block any second submission while one is in flight.
+    if (submitLockRef.current) return;
     if (!validateForm()) return;
 
+    const fingerprint = leadFingerprint(formData);
+
+    // Already sent this exact lead a moment ago (e.g. back button + resubmit).
+    if (isRecentDuplicate(fingerprint)) {
+      finishSuccess();
+      return;
+    }
+
+    submitLockRef.current = true;
     setIsSubmitting(true);
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
 
     try {
       // Build description based on available fields
-      const descriptionParts = [];
+      const descriptionParts: string[] = [];
       if (formData.program)
         descriptionParts.push(`Program: ${formData.program}`);
       if (formData.villa)
@@ -177,42 +228,46 @@ export const useUnifiedBookingForm = ({
       if (formData.time)
         descriptionParts.push(`Preferred Time: ${formData.time}`);
       if (formData.guests) descriptionParts.push(`Guests: ${formData.guests}`);
-      if (formData.healthIssue)
-        descriptionParts.push(`Health Issue: ${formData.healthIssue}`);
-      if (formData.extraInfo)
-        descriptionParts.push(`Extra Info: ${formData.extraInfo}`);
+      if (formData.healthIssue.trim())
+        descriptionParts.push(`Health Issue: ${formData.healthIssue.trim()}`);
+      if (formData.extraInfo.trim())
+        descriptionParts.push(`Extra Info: ${formData.extraInfo.trim()}`);
 
-      const { data } = await axios.post(
-        "https://nexon.eazotel.com/eazotel/addcontacts",
-        {
+      const response = await fetch(LEAD_API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        signal: controller.signal,
+        body: JSON.stringify({
           Domain: contact.formDomain,
-          email: formData.email,
-          Name: formData.fullName,
-          Contact: formData.countryCode + formData.phone,
+          email: formData.email.trim(),
+          Name: formData.fullName.trim(),
+          Contact: formData.countryCode + formData.phone.trim(),
           Description: descriptionParts.join("\n"),
           check_in: formData.checkIn,
           check_out: formData.checkOut,
           created_from: createdFrom,
           source_url: window.location.href,
-        }
-      );
+        }),
+      });
 
-      if (data.Status) {
-        setSubmitSuccess(true);
-        resetForm();
+      if (!response.ok) {
+        throw new Error(`Request failed: ${response.status}`);
+      }
 
-        if (onSubmitSuccess) {
-          onSubmitSuccess();
-        }
+      const data = await response.json();
 
-        setTimeout(() => setSubmitSuccess(false), 3000);
+      if (data?.Status) {
+        rememberLead(fingerprint);
+        finishSuccess();
       } else {
-        alert(data.message || "Something went wrong!");
+        alert(data?.message || "Something went wrong!");
       }
     } catch (error) {
       console.error("Submission error:", error);
       alert("An error occurred. Please try again later.");
     } finally {
+      clearTimeout(timeoutId);
+      submitLockRef.current = false;
       setIsSubmitting(false);
     }
   };

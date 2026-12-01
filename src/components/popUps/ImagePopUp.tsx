@@ -214,6 +214,10 @@ const ImagePopUp = () => {
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
         >
+          {/* Only render (and fetch) the image while the popup is open — this
+              component is mounted on every page, and with `priority` it was
+              preloading an image on every page load. */}
+          {isOpenImagePopup && (
           <Image
             src={src}
             alt="Preview"
@@ -229,6 +233,7 @@ const ImagePopUp = () => {
               })`,
             }}
           />
+          )}
         </div>
       </div>
     </div>

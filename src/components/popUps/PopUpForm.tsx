@@ -1,11 +1,22 @@
 "use client";
 import { useWebContext } from "@/context-api/WebContext";
-import { useEffect } from "react";
+import dynamic from "next/dynamic";
+import { useEffect, useState } from "react";
 import { MdClose } from "react-icons/md";
-import BookingForm from "../forms/BookingForm";
+
+// The popup form (and react-datepicker with its CSS) is mounted on every page
+// but rarely opened, so its code is only downloaded the first time it opens.
+const BookingForm = dynamic(() => import("../forms/BookingForm"), {
+  ssr: false,
+});
 
 const PopUpForm = () => {
   const { isOpenPopUpForm, setIsOpenPopUpForm } = useWebContext();
+  // Mount the form the first time the popup opens, then keep it mounted so the
+  // close/open animation and any typed values are preserved.
+  const [hasOpened, setHasOpened] = useState(false);
+  if (isOpenPopUpForm && !hasOpened) setHasOpened(true);
+
   useEffect(() => {
     if (isOpenPopUpForm) {
       document.body.style.overflow = "hidden";
@@ -34,7 +45,7 @@ const PopUpForm = () => {
         >
           <MdClose />
         </button>
-        <BookingForm />
+        {hasOpened && <BookingForm />}
       </div>
     </section>
   );

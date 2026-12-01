@@ -71,7 +71,7 @@ export default function RootLayout({
       <head>
         <Script
           id="clarity"
-          strategy="beforeInteractive"
+          strategy="lazyOnload"
           type="text/javascript"
         >
           {`(function(c,l,a,r,i,t,y){
@@ -110,7 +110,7 @@ export default function RootLayout({
         {/* GTranslate widget script */}
         <Script
           src="https://cdn.gtranslate.net/widgets/latest/float.js"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
         {/* <!-- Meta Pixel Code --> */}
@@ -139,9 +139,9 @@ export default function RootLayout({
 
         {/* <!-- Google tag (gtag.js) --> */}
         <Script
-          async
           src="https://www.googletagmanager.com/gtag/js?id=G-R05K2XBR48"
-        ></Script>
+          strategy="afterInteractive"
+        />
         <Script id="google-analytics" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
@@ -192,7 +192,7 @@ export default function RootLayout({
           <Whatsapp />
           <Call callNumber={contact.phone[0]} />
           {/* <!-- Eazbot Script (Next.js) --> */}
-          <Script id="chatbot-config" strategy="afterInteractive">
+          <Script id="chatbot-config" strategy="lazyOnload">
             {`
             window.eazbotConfig = {
               ndid: "9d5cf417-e9d2-409b-bffa-aa5d3eef6e09",
@@ -202,7 +202,7 @@ export default function RootLayout({
           </Script>
           <Script
             src="https://cb-script.dyq28lyxrazm2.amplifyapp.com/widget/lead-chatbot.js"
-            strategy="afterInteractive"
+            strategy="lazyOnload"
           />
         </WebProvider>
       </body>

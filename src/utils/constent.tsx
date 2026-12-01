@@ -18,7 +18,7 @@ export const contact = {
     instagram: "https://www.instagram.com/naad_wellness/",
     linkedin: "https://in.linkedin.com/company/naadwellness",
   },
-  WhatsappCta: `https://wa.me/+918222959646?text=${enCodeText}`,
+  WhatsappCta: `https://wa.me/917056615555?text=${enCodeText}`,
   formDomain: "naadwellness",
 
   callCta: "tel:+918222959646",
