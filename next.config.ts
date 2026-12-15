@@ -47,6 +47,7 @@ const nextConfig: NextConfig = {
         destination: `${COM}/:file`,
         statusCode: 301 as const,
       },
+      
       // 4. Every other page → same path on .com
       {
         source: "/:path+/",
