@@ -7,7 +7,7 @@ import {
 } from "@/@types/bookingForm.types";
 import { contact } from "@/utils/constent";
 
-const LEAD_API_URL = "https://nexon.eazotel.com/eazotel/addcontacts";
+const LEAD_API_URL = "https://gn.eazotel.com/api/v1/public/leads";
 const REQUEST_TIMEOUT_MS = 20000;
 // Same person (email + phone) re-submitting within this window is treated as a
 // duplicate: no new lead is created, they are simply taken to the thank-you page.
@@ -238,15 +238,15 @@ export const useUnifiedBookingForm = ({
         headers: { "Content-Type": "application/json" },
         signal: controller.signal,
         body: JSON.stringify({
-          Domain: contact.formDomain,
+          domain: contact.formDomain,
           email: formData.email.trim(),
-          Name: formData.fullName.trim(),
-          Contact: formData.countryCode + formData.phone.trim(),
-          Description: descriptionParts.join("\n"),
-          check_in: formData.checkIn,
-          check_out: formData.checkOut,
-          created_from: createdFrom,
-          source_url: window.location.href,
+          name: formData.fullName.trim(),
+          phone: formData.countryCode + formData.phone.trim(),
+          message: descriptionParts.join("\n"),
+          checkIn: formData.checkIn,
+          checkOut: formData.checkOut,
+          source: createdFrom,
+          sourceUrl: window.location.href,
         }),
       });
 
@@ -256,7 +256,7 @@ export const useUnifiedBookingForm = ({
 
       const data = await response.json();
 
-      if (data?.Status) {
+      if (data?.success) {
         rememberLead(fingerprint);
         finishSuccess();
       } else {
